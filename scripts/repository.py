@@ -55,6 +55,10 @@ def check_github_url(address, repo, tag):
 
 def recommended(project):
     choice = project['recommended']
+    return resolve_choice(project, choice)
+
+
+def resolve_choice(project, choice):
     if choice is None:
         return None
     for release in project['releases']:
@@ -99,8 +103,13 @@ def validate(index):
                 upstream = artifact['upstream']
                 if upstream['type'] == 'github-release':
                     check_github_url(artifact['url'], upstream['repository'], upstream['tag'])
-        choice = recommended(project)
-        if choice and (not choice[1]['available'] or choice[1]['sha256'] in withdrawn):
+        choices = [recommended(project)]
+        for model, selection in project.get('recommendedByModel', {}).items():
+            choice = resolve_choice(project, selection)
+            if choice[1]['product'].split('_')[0] != model:
+                raise ValueError(f'Product does not match recommended model {model}')
+            choices.append(choice)
+        if any(choice and (not choice[1]['available'] or choice[1]['sha256'] in withdrawn) for choice in choices):
             raise ValueError(f"{project['id']}: recommended artifact is unavailable or withdrawn")
     if len(encode(index)) > MAX_INDEX_BYTES:
         raise ValueError('Index exceeds the repository size limit')
@@ -126,15 +135,22 @@ def build_index(root=ROOT):
 
 def legacy_component(project):
     choice = recommended(project)
-    if not choice:
-        return {'updated': project['updated'], 'firmwares': []}
+    rows = [catalog_row(project, *choice, project['id'])] if choice else []
+    for model, selection in project.get('recommendedByModel', {}).items():
+        release, artifact = resolve_choice(project, selection)
+        suffix = {'SMK-37 Pro': 'pro', 'SMK-37 Elite': 'elite'}[model]
+        row = catalog_row(project, release, artifact, f"{project['id']}-{suffix}")
+        row['name'] = f"{project['name']} ({model})"
+        rows.append(row)
+    return {'updated': project['updated'], 'firmwares': rows}
 
-    release, artifact = choice
+
+def catalog_row(project, release, artifact, entry_id):
     github = artifact['upstream']['type'] == 'github-release'
     upstream = artifact['upstream'] if github else {}
     kind = project['categories']
     row = {
-        'id': project['id'], 'name': project['name'], 'author': project['author'],
+        'id': entry_id, 'name': project['name'], 'author': project['author'],
         'kind': kind[0] if len(kind) == 1 else kind,
         'what': project['summary'], 'version': release['version'],
         **{key: project['links'][key] for key in ('site', 'card', 'editor', 'install')
@@ -145,7 +161,7 @@ def legacy_component(project):
     }
     if 'publishedAt' in release:
         row['published'] = release['publishedAt']
-    return {'updated': project['updated'], 'firmwares': [row]}
+    return row
 
 
 def export_legacy(index, check=False, root=ROOT):

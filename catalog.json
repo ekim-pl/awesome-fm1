@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18T17:06:54Z",
+  "updated": "2026-12-01T00:00:00Z",
   "firmwares": [
     {
       "id": "choralroot",
@@ -54,6 +54,42 @@
       "product": "FM-1_900",
       "size": 610076,
       "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "id": "smk37-stock-elite",
+      "name": "M-VAVE SMK-37 stock V16 (SMK-37 Elite)",
+      "author": "M-VAVE",
+      "kind": "stock",
+      "what": "Factory firmware for the SMK-37 Pro and Elite.",
+      "version": "V16",
+      "site": "https://github.com/m-vave/smk37_open",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://raw.githubusercontent.com/m-vave/smk37_open/b2d6bcbcd724adb13bcf85e44cfa16bb2c8153a8/sdk/firmware/SMK37-Elite-V16.fwsc",
+      "product": "SMK-37 Elite_016",
+      "size": 705236,
+      "sha256": "b2ee38abfef3ae922e4eecdb8a551e14345300ae6f270265feacd33b6ef99cb6",
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "id": "smk37-stock-pro",
+      "name": "M-VAVE SMK-37 stock V16 (SMK-37 Pro)",
+      "author": "M-VAVE",
+      "kind": "stock",
+      "what": "Factory firmware for the SMK-37 Pro and Elite.",
+      "version": "V16",
+      "site": "https://github.com/m-vave/smk37_open",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://raw.githubusercontent.com/m-vave/smk37_open/b2d6bcbcd724adb13bcf85e44cfa16bb2c8153a8/sdk/firmware/SMK37-Pro-V16.fwsc",
+      "product": "SMK-37 Pro_016",
+      "size": 705252,
+      "sha256": "2d98ce72530e71d617384963423820536f094501299e2cfec0a8d3c3fb6bcfb0",
       "chip": "unknown",
       "beta": false
     }

@@ -27,6 +27,12 @@ class RepositoryTests(unittest.TestCase):
     def project(self, name):
         return next(row for row in self.index['projects'] if row['id'] == name)
 
+    def test_smk_variants_have_stable_separate_rows(self):
+        rows = repository.legacy_component(self.project('smk37-stock'))['firmwares']
+        self.assertEqual({row['id']: row['product'] for row in rows}, {
+            'smk37-stock-pro': 'SMK-37 Pro_016', 'smk37-stock-elite': 'SMK-37 Elite_016'})
+        self.assertEqual(len({row['sha256'] for row in rows}), 2)
+
     def test_migration_preserves_legacy_install_entries(self):
         repository.export_legacy(self.index, check=True)
         with TemporaryDirectory() as directory:
