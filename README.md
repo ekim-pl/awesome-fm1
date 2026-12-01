@@ -59,6 +59,11 @@ Entries are unreviewed and may describe other devices, tools, unavailable projec
 
 ### Access the third-party feed
 
+Reviewed SMK-37 packages use the exact Pro or Elite product identity from each FWSC.
+A project can select each variant in `recommendedByModel` with its release and artifact ID.
+The flat catalog exports those choices as separate rows with stable `-pro` and `-elite`
+suffixes. The original FM-1 recommendation keeps its project ID.
+
 The raw discovery list is available at <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/third-party/catalog.json>. FM-1 Flasher cannot import it as a custom JSON catalog: its parser requires a valid `sha256` and `product` for every entry, and the discovery list includes entries without them. To explore a project in the app, add its GitHub repository or a direct package URL as a separate source when supported; see the [FM-1 Flasher source documentation](https://github.com/ekim-pl/android-fm1-flasher#catalog-providers-and-authentication).
 
 The [daily workflow](.github/workflows/third-party.yml) updates the file and commits changes to `main`; it can also be started manually. Locally, run:

@@ -51,14 +51,11 @@
         },
         "license": {"$ref": "#/$defs/text"},
         "updated": {"type": "string", "format": "date-time"},
-        "recommended": {
-          "type": ["object", "null"],
-          "required": ["release", "artifact"],
-          "additionalProperties": false,
-          "properties": {
-            "release": {"$ref": "#/$defs/text"},
-            "artifact": {"$ref": "#/$defs/id"}
-          }
+        "recommended": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/choice"}]},
+        "recommendedByModel": {
+          "type": "object",
+          "propertyNames": {"enum": ["SMK-37 Pro", "SMK-37 Elite"]},
+          "additionalProperties": {"$ref": "#/$defs/choice"}
         },
         "releases": {"type": "array", "maxItems": 5000, "items": {"$ref": "#/$defs/release"}},
         "withdrawals": {
@@ -90,6 +87,15 @@
         "artifacts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/artifact"}}
       }
     },
+    "choice": {
+      "type": "object",
+      "required": ["release", "artifact"],
+      "additionalProperties": false,
+      "properties": {
+        "release": {"$ref": "#/$defs/text"},
+        "artifact": {"$ref": "#/$defs/id"}
+      }
+    },
     "artifact": {
       "type": "object",
       "required": ["id", "format", "url", "size", "sha256", "product", "legacyChip", "upstream", "mutable", "available"],
@@ -100,7 +106,7 @@
         "url": {"$ref": "#/$defs/url"},
         "size": {"type": "integer", "minimum": 960, "maximum": 4194304},
         "sha256": {"$ref": "#/$defs/sha256"},
-        "product": {"type": "string", "pattern": "^FM-1_[0-9]{1,16}$"},
+        "product": {"type": "string", "pattern": "^(FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}$"},
         "legacyChip": {"enum": ["unknown", "old", "new"]},
         "mutable": {"type": "boolean"},
         "available": {"type": "boolean"},
