@@ -35,6 +35,16 @@ class RepositoryTests(unittest.TestCase):
             for name in ('catalog.json', 'catalogs/choralroot.json', 'catalogs/shrub.json', 'catalogs/sloop.json'):
                 self.assertEqual(repository.read(root / name), repository.read(repository.ROOT / name))
 
+    def test_legacy_github_row_uses_pinned_asset_resolution(self):
+        for project_id in ('choralroot', 'sloop', 'snoop37-pro', 'snoop37-elite'):
+            project = self.project(project_id)
+            _, artifact = repository.recommended(project)
+            row, = repository.legacy_component(project)['firmwares']
+            self.assertIsNone(row['pkg'])
+            self.assertEqual(row['asset'], artifact['upstream']['assetId'])
+        shrub, = repository.legacy_component(self.project('shrub'))['firmwares']
+        self.assertEqual(shrub['pkg'], repository.recommended(self.project('shrub'))[1]['url'])
+
     def test_smk_feeds_are_model_specific_and_excluded_from_legacy_fm1(self):
         combined = repository.read(repository.ROOT / 'catalog.json')
         self.assertTrue(all(row['product'].startswith('FM-1_') for row in combined['firmwares']))
@@ -66,7 +76,7 @@ class RepositoryTests(unittest.TestCase):
         with patch.object(import_publishers.shrub, 'observe', return_value=(
             {'firmware': '1.08', 'commit': 'new', 'dirty': True}, old['url'], b'1' * 960,
         )), patch.object(import_publishers.shrub, 'inspect', return_value=old['product']):
-            import_publishers.import_shrub(project, OBSERVED)
+            import_publishers.import_shrub(project, OBSERVED, [])
         release, current = repository.recommended(project)
         self.assertFalse(old['available'])
         self.assertEqual(old['legacyChip'], 'new')
@@ -98,15 +108,17 @@ class RepositoryTests(unittest.TestCase):
 
     def test_choralroot_keeps_stable_and_excludes_smk37(self):
         project, config, current, package, release, anchor = self.github_fixture()
-        beta = release('v0.42-rc1', '14', beta=True)
-        smk37 = release('v0.42-smk37.1', '15')
+        original_ids = [row['id'] for row in project['releases']]
+        previous_recommendation = project['recommended']['release']
+        beta = release('v9.99-rc1', '14', beta=True)
+        smk37 = release('v9.99-smk37.1', '15')
         with patch.object(import_publishers, 'github_fetch', side_effect=[
-            json.dumps([smk37, beta, anchor]).encode(), package,
+            json.dumps([smk37, beta, anchor]).encode(), package, json.dumps(beta["assets"][0]).encode(),
         ]) as fetch, patch.object(import_publishers.shrub, 'inspect', return_value=current['product']):
-            import_publishers.import_github(project, config, OBSERVED)
-        self.assertEqual(fetch.call_count, 2)
-        self.assertEqual([row['id'] for row in project['releases']], ['v0.41', 'v0.42-rc1'])
-        self.assertEqual(project['recommended']['release'], 'v0.41')
+            import_publishers.import_github(project, config, OBSERVED, [])
+        self.assertEqual(fetch.call_count, 3)
+        self.assertEqual([row['id'] for row in project['releases']], original_ids + ['v9.99-rc1'])
+        self.assertEqual(project['recommended']['release'], previous_recommendation)
         repository.validate(self.index)
 
     def test_github_replaced_reviewed_bytes_fail(self):
@@ -114,10 +126,30 @@ class RepositoryTests(unittest.TestCase):
         original = deepcopy(project)
         anchor['assets'][0].update(size=len(package), digest=f"sha256:{hashlib.sha256(package).hexdigest()}")
         with patch.object(import_publishers, 'github_fetch', side_effect=[
-            json.dumps([anchor]).encode(), package,
+            json.dumps([anchor]).encode(), package, json.dumps(anchor["assets"][0]).encode(),
         ]), patch.object(import_publishers.shrub, 'inspect', return_value=current['product']):
             with self.assertRaisesRegex(ValueError, 'Reviewed release asset changed'):
-                import_publishers.import_github(project, config, OBSERVED)
+                import_publishers.import_github(project, config, OBSERVED, [])
+        self.assertEqual(project, original)
+
+
+    def test_removed_reviewed_asset_fails(self):
+        project, config, _, _, _, anchor = self.github_fixture()
+        anchor['assets'].clear()
+        with patch.object(import_publishers, 'github_fetch', return_value=json.dumps([anchor]).encode()):
+            with self.assertRaisesRegex(ValueError, 'expected exactly one asset'):
+                import_publishers.import_github(project, config, OBSERVED, [])
+
+    def test_github_republished_during_download_fails(self):
+        project, config, current, package, release, anchor = self.github_fixture()
+        candidate = release('v9.99', '14')
+        changed = dict(candidate['assets'][0], updated_at='2026-11-15T00:00:00Z')
+        original = deepcopy(project)
+        with patch.object(import_publishers, 'github_fetch', side_effect=[
+            json.dumps([candidate, anchor]).encode(), package, json.dumps(changed).encode(),
+        ]), patch.object(import_publishers.shrub, 'inspect', return_value=current['product']):
+            with self.assertRaisesRegex(ValueError, 'changed during download'):
+                import_publishers.import_github(project, config, OBSERVED, [])
         self.assertEqual(project, original)
 
 

@@ -21,6 +21,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    outputs:
+      importer-outcome: ${{ steps.import.outputs.outcome }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -30,18 +32,30 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements-dev.txt
       - name: Prepare publisher updates
+        id: import
         env:
           PROJECT: ${{ inputs.project }}
         run: |
           args=()
           if [[ -n "$PROJECT" ]]; then args+=(-- "$PROJECT"); fi
-          python scripts/import_publishers.py "${args[@]}"
+          status=0
+          python scripts/import_publishers.py --report publisher-report.json "${args[@]}" || status=$?
+          test -s publisher-report.json
+          echo "outcome=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo '### Publisher refresh'
+            echo '```'
+            python -c 'import json; d=json.load(open("publisher-report.json")); [print(json.dumps({k: v for k, v in row.items() if k != "artifact"})) for row in d["publishers"]]'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
           python scripts/repository.py --check
           git diff --binary -- projects/ catalogs/ catalog.json > publisher-updates.patch
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: publisher-updates
-          path: publisher-updates.patch
+          path: |
+            publisher-updates.patch
+            publisher-report.json
           if-no-files-found: error
 
   propose:
@@ -81,3 +95,13 @@ jobs:
           git push origin "$branch"
           gh pr create --base main --head "$branch" --title 'Update firmware releases' \
             --body 'Publisher importer candidates. Review provenance, artifact hashes, channel, and hardware compatibility before merging.'
+
+
+  report-publisher-failures:
+    needs: refresh
+    if: needs.refresh.outputs.importer-outcome != '0'
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          echo "::error::Publisher import failed. See the refresh summary and publisher-report.json."
+          exit 1

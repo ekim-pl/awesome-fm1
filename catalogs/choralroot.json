@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16T13:26:18Z",
+  "updated": "2026-12-04T02:51:41Z",
   "firmwares": [
     {
       "id": "choralroot",
@@ -7,17 +7,18 @@
       "author": "Quixotic7",
       "kind": "synth",
       "what": "A chord instrument firmware for the M-VAVE FM-1.",
-      "version": "0.41",
+      "version": "0.46",
       "site": "https://github.com/Quixotic7/ChoralRootFM1",
       "repo": "Quixotic7/ChoralRootFM1",
-      "tag": "v0.41",
-      "asset": "738712692",
-      "pkg": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.41/choralroot-0.41.fwsc",
+      "tag": "v0.46",
+      "asset": "786185436",
+      "pkg": null,
       "product": "FM-1_920",
       "size": 676628,
-      "sha256": "8da570760712796eef54aa840f7acdaaf5fc5939bb8d46e8432efd1cd1ce0652",
+      "sha256": "8f1501b681a26c3985bf9188239023065c80807b731a22c27c22f9549c51f288",
       "chip": "unknown",
-      "beta": false
+      "beta": false,
+      "published": "2026-11-24T07:37:16Z"
     }
   ]
 }
