@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16T13:26:18Z",
+  "updated": "2026-12-04T02:51:57Z",
   "firmwares": [
     {
       "id": "choralroot",
@@ -7,17 +7,18 @@
       "author": "Quixotic7",
       "kind": "synth",
       "what": "A chord instrument firmware for the M-VAVE FM-1.",
-      "version": "0.41",
+      "version": "0.46",
       "site": "https://github.com/Quixotic7/ChoralRootFM1",
       "repo": "Quixotic7/ChoralRootFM1",
-      "tag": "v0.41",
-      "asset": "738712692",
-      "pkg": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.41/choralroot-0.41.fwsc",
+      "tag": "v0.46",
+      "asset": "786185436",
+      "pkg": null,
       "product": "FM-1_920",
       "size": 676628,
-      "sha256": "8da570760712796eef54aa840f7acdaaf5fc5939bb8d46e8432efd1cd1ce0652",
+      "sha256": "8f1501b681a26c3985bf9188239023065c80807b731a22c27c22f9549c51f288",
       "chip": "unknown",
-      "beta": false
+      "beta": false,
+      "published": "2026-11-24T07:37:16Z"
     },
     {
       "id": "shrub",
@@ -25,7 +26,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "1.07",
+      "version": "1.65",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -34,8 +35,8 @@
       "asset": null,
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
-      "size": 615816,
-      "sha256": "0097468bde8c0e863aca8648745d7213893d188319dad7e1e918bbfd71133e1e",
+      "size": 690452,
+      "sha256": "ba76f211d0c342f5a67fffc24922fb51079abc085e776e3d37a883e7c1d97db5",
       "chip": "unknown",
       "beta": true
     },
@@ -50,7 +51,7 @@
       "repo": "isod89/sloop-fm1",
       "tag": "v2.8.5",
       "asset": "707958195",
-      "pkg": "https://github.com/isod89/sloop-fm1/releases/download/v2.8.5/sloop-2.8.5.fwsc",
+      "pkg": null,
       "product": "FM-1_900",
       "size": 610076,
       "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",

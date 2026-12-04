@@ -94,7 +94,7 @@ def plain_text(text):
 
 
 def aroum_firmware_lines(text):
-    section = re.search(r"^## 1\. Custom[^\n]*\n(.*?)(?=^#{1,2}[ \t]+\S|\Z)", text, re.M | re.S)
+    section = re.search(r"^## (?:1\. )?Custom[^\n]*\n(.*?)(?=^#{1,2}[ \t]+\S|\Z)", text, re.M | re.S)
     if section is None:
         raise ValueError("Cannot find aroum firmware section; README structure changed")
     return section[1].splitlines()
@@ -213,7 +213,7 @@ def aggregate(collection, hub, aroum, skipped, resolutions, updated):
             "hub_updated": hub.get("updated"),
             "license_scope": "The top-level license is The Firmware Hub's attribution and applies to its list. "
                              "Additional metadata retains its upstream terms; firmware licenses are in lic.",
-            "aroum_scope": "Section 1, project links column only; includes platforms, games and binary patchers.",
+            "aroum_scope": "Custom firmware section, project links column only; includes platforms, games and binary patchers.",
             "deduplication": "Case-insensitive GitHub owner/repo; redirects for aroum repos absent from 2bbb. "
                              "Forks remain separate; Hub variants are preserved under variants.",
             "counts": {"collection_rows": len(rows), "aroum_rows": len(aroum),

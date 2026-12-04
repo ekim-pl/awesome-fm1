@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-04T02:14:47Z",
+  "firmwares": [
+    {
+      "id": "snoop37-elite",
+      "name": "Snoop37 (SMK-37 Elite)",
+      "author": "genkigenki",
+      "kind": "synth",
+      "what": "Unofficial SLOOP groovebox firmware for the M-VAVE SMK-37 Elite.",
+      "version": "2.8.5",
+      "site": "https://github.com/genkigenki/sloop-fm1",
+      "repo": "genkigenki/sloop-fm1",
+      "tag": "v2.8.5",
+      "asset": "745283787",
+      "pkg": null,
+      "product": "SMK-37 Elite_900",
+      "size": 651237,
+      "sha256": "1676b4460d825a9553d3ac9ae10ffd97483da755ff8ef29cfcad4cb702b0570d",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-11-13T21:41:38Z"
+    }
+  ]
+}
