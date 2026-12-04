@@ -1,5 +1,7 @@
 # SHRUB verification evidence
 
+See the [reviewed project record](../projects/shrub.json) for the current recommendation and the [migration report](migration-rollout.md#wyniki-lokalne-z-4-grudnia-2026) for the December 4 package checks of 1.65. The observations below record earlier checks.
+
 Observed on 2026-11-16; this is a point-in-time observation, not a promise that a mutable URL will keep serving these bytes.
 
 - Publisher page: <https://shrub.audio/>.

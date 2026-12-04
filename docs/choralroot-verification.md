@@ -1,5 +1,7 @@
 # ChoralRoot verification evidence
 
+See the [reviewed project record](../projects/choralroot.json) for the current recommendation and the [migration report](migration-rollout.md#wyniki-lokalne-z-4-grudnia-2026) for the December 4 package checks of 0.46. The observations below record earlier checks.
+
 Observed on 2026-11-16T13:26:18Z.
 
 - Publisher release: <https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.41>.
