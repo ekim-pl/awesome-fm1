@@ -1,5 +1,7 @@
 # SLOOP verification evidence
 
+See the [reviewed project record](../projects/sloop.json) for the current recommendation and the [migration report](migration-rollout.md#wyniki-lokalne-z-4-grudnia-2026) for the December 4 package checks of 2.8.5. The observations below record earlier checks.
+
 Observed on 2026-11-16T13:26:18Z.
 
 - Publisher release: <https://github.com/isod89/sloop-fm1/releases/tag/v2.8.5>.

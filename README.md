@@ -6,7 +6,7 @@
 [![Website build](https://github.com/ekim-pl/awesome-fm1/actions/workflows/pages.yml/badge.svg)](https://github.com/ekim-pl/awesome-fm1/actions/workflows/pages.yml)
 [![Project website](https://img.shields.io/badge/website-awesome--fm1-blue)](https://ekim-pl.github.io/awesome-fm1/en/)
 
-A community-maintained directory of firmware for the **M-VAVE FM-1**. Discover projects, find their original publishers, and help keep firmware sources accurate and accessible.
+A community-maintained directory of firmware for the **M-VAVE FM-1**, **SMK-37 Pro** and **SMK-37 Elite**. Discover projects, find their original publishers, and help keep firmware sources accurate and accessible.
 
 A companion project to [FM-1 Flasher](https://github.com/ekim-pl/android-fm1-flasher), the experimental Android firmware browser and USB MIDI flasher. The app supports built-in and custom firmware catalogs. Visit the [FM-1 Flasher website](https://ekim-pl.github.io/android-fm1-flasher/) for app documentation.
 
@@ -18,10 +18,6 @@ Awesome FM-1 is independent and is not affiliated with the creators of the liste
 
 This repository stores metadata, not firmware binaries. Packages remain hosted by their publishers. Inclusion identifies a source; it does not certify a firmware package or establish hardware compatibility.
 
-## SMK-37 Pro and Elite
-
-Snoop37 has separate catalog feeds for [SMK-37 Pro](catalogs/snoop37-pro.json) and [SMK-37 Elite](catalogs/snoop37-elite.json). Both are included in the repository index. The combined legacy feed targets FM-1. The publisher importer checks the exact asset name and embedded product identity for each model. Package structure and checksums were verified locally. Hardware installation is untested.
-
 ## Explore
 
 - [Firmware directory](#firmware-directory) · [Use the catalogs](#use-the-catalogs)
@@ -30,28 +26,23 @@ Snoop37 has separate catalog feeds for [SMK-37 Pro](catalogs/snoop37-pro.json) a
 
 ## Firmware directory
 
-| Project | Description | Publisher | Verification |
+| Device | Firmware | Publisher | Catalog and evidence |
 | --- | --- | --- | --- |
-| [SHRUB](https://shrub.audio/) | Wavetable synthesizer with a browser editor | Xfer Inc. | Package structure checked; hardware compatibility unknown. See [verification evidence](docs/verification.md). |
-| [SLOOP](https://github.com/isod89/sloop-fm1) | Groovebox firmware | isod89 | Package identity and hash recorded; hardware compatibility unknown. See [verification evidence](docs/sloop-verification.md). |
-| [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1) | Chord instrument firmware | Quixotic7 | Package identity and hash recorded; hardware compatibility unknown. See [verification evidence](docs/choralroot-verification.md). |
+| FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Catalog](catalogs/shrub.json) · [Verification history](docs/verification.md) |
+| FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
+| FM-1 | [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1), chord instrument | Quixotic7 | [Catalog](catalogs/choralroot.json) · [Verification history](docs/choralroot-verification.md) |
+| SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
+| SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
+
+See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for all five entries. Hardware installation remains untested.
 
 ## Use the catalogs
 
-Choose the combined catalog for a single endpoint, or subscribe to individual publisher catalogs:
+- **FM-1:** subscribe to the [combined JSON endpoint](https://ekim-pl.github.io/awesome-fm1/catalog.json) or choose individual catalogs for [SHRUB](https://ekim-pl.github.io/awesome-fm1/catalogs/shrub.json), [SLOOP](https://ekim-pl.github.io/awesome-fm1/catalogs/sloop.json) and [ChoralRoot](https://ekim-pl.github.io/awesome-fm1/catalogs/choralroot.json). Using the combined feed alongside an individual FM-1 feed duplicates its offers. The [raw GitHub endpoint](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json) is also supported.
+- **SMK-37:** use the standalone endpoint for [Pro](https://ekim-pl.github.io/awesome-fm1/catalogs/snoop37-pro.json) or [Elite](https://ekim-pl.github.io/awesome-fm1/catalogs/snoop37-elite.json). Each model has its own package identity. Check the [tested Flasher behavior](docs/migration-rollout.md#zgodność-flashera) for download and install-policy results.
+- **Versioned repository:** the [unsigned index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) contains all five records and their release histories. Signed snapshots require [publisher configuration](docs/firmware-repository.md#publish-a-signed-repository).
 
-- [catalog.json](catalog.json): the combined catalog, generated from reviewed records under `projects/`. Recommended single endpoint: <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json>.
-- [catalogs/shrub.json](catalogs/shrub.json): a standalone publisher catalog in the same format. Alternative endpoint: <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalogs/shrub.json>.
-- [catalogs/sloop.json](catalogs/sloop.json): the standalone SLOOP catalog. Endpoint: <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalogs/sloop.json>.
-- [catalogs/choralroot.json](catalogs/choralroot.json): the standalone ChoralRoot catalog. Endpoint: <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalogs/choralroot.json>.
-
-Use the combined catalog **or** selected individual catalogs. Subscribing to both creates overlapping offers; clients must not merge projects by name or device identity.
-
-Once signed publishing is configured, GitHub Releases provides the [latest signed snapshot](https://github.com/ekim-pl/awesome-fm1/releases/latest/download/entry.json) for clients that support repository signatures. Each catalog release also includes the generated `catalog.json` for legacy clients. See the [repository guide](docs/firmware-repository.md#publish-a-signed-repository) for setup and verification.
-
-FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources (Hub enabled and Awesome FM-1 disabled by default), and supports custom JSON catalog subscriptions. The `third-party` discovery feed is separate and is not compatible with the app’s catalog importer.
-
-SHRUB is currently listed with `chip: "unknown"`. Its package passed the Android app's structural parser, but installation, subsequent updates, and old/new flash compatibility have not been tested. FM-1 Flasher normally blocks installation when compatibility is unknown; its separate force option requires explicit confirmation.
+FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The Hub is enabled by default and Awesome FM-1 is opt-in. The app also supports custom JSON subscriptions. Unknown hardware compatibility remains subject to the app’s installation policy.
 
 ## Third-party discovery catalog
 
@@ -65,19 +56,20 @@ Entries are unreviewed and may describe other devices, tools, unavailable projec
 
 The raw discovery list is available at <https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/third-party/catalog.json>. FM-1 Flasher cannot import it as a custom JSON catalog: its parser requires a valid `sha256` and `product` for every entry, and the discovery list includes entries without them. To explore a project in the app, add its GitHub repository or a direct package URL as a separate source when supported; see the [FM-1 Flasher source documentation](https://github.com/ekim-pl/android-fm1-flasher#catalog-providers-and-authentication).
 
-The [daily workflow](.github/workflows/third-party.yml) updates the file and commits changes to `main`; it can also be started manually. Locally, run:
+The [daily workflow](.github/workflows/third-party.yml) updates the discovery feed and the [upstream inventory](third-party/inventory.jsonl), then commits changes to `main`; it can also be started manually. Locally, run the inventory before filtering the discovery feed.
 
 ```sh
+python3 scripts/inventory.py
 python3 scripts/aggregate_third_party.py --output third-party/catalog.json --exclude-hub --unique-code --unique-names
 ```
 
-The cache under `.cache/fm1-catalog` limits repeated Hub catalog requests to once per 24 hours; retain it across runs as required by the Hub's terms. `--offline` uses cached inputs. The workflow preserves the cache between runs. The file is also published at `https://ekim-pl.github.io/awesome-fm1/third-party/catalog.json` with Pages.
+Keep the cache under `.cache/fm1-catalog` between runs to limit Hub catalog requests to once per 24 hours under the Hub's terms. `--offline` uses cached inputs. The workflow preserves the cache between runs. The file is also published at `https://ekim-pl.github.io/awesome-fm1/third-party/catalog.json` with Pages.
 
 ## Project website
 
 The GitHub Pages website is available in [English](https://ekim-pl.github.io/awesome-fm1/en/), [Polish](https://ekim-pl.github.io/awesome-fm1/pl/) and [Simplified Chinese](https://ekim-pl.github.io/awesome-fm1/zh-CN/).
 
-Build locally with `python3 scripts/build_site.py`; output goes to `_site/`. Translations are in [website/locales.json](website/locales.json), with shared styling in [website/style.css](website/style.css). The website introduces the project and contribution guidelines without listing individual firmware projects; `catalog.json` remains available as a separate endpoint. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys pushes to `main`. GitHub Pages must use **GitHub Actions** as its source.
+Build locally with `python3 scripts/build_site.py`; output goes to `_site/`. Translations are in [website/locales.json](website/locales.json), with shared styling in [website/style.css](website/style.css). The website lists recommended releases from the generated standalone catalogs and links to the original publishers, JSON feeds, and contribution guidelines. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys from `main` after pushes, successful discovery refreshes, manual runs and on a weekly schedule. GitHub Pages must use **GitHub Actions** as its source.
 
 ## Contributing
 
@@ -112,7 +104,7 @@ Provide at least one publicly accessible HTTPS package or repository URL. A repo
 
 ### Catalog entry requirements
 
-Keep the project ID stable and record its publisher, description and links. For an installable release, include the exact publisher asset URL, SHA-256, byte size, observed FM-1 product ID, release channel and verification evidence. For GitHub assets include the owner/repository, release tag and numeric asset ID. Use `legacyChip: "unknown"` until there is hardware evidence for the exact package.
+Keep the project ID stable and record its publisher, description and links. For an installable release, include the exact publisher asset URL, SHA-256, byte size, observed product ID for the target device, release channel and verification evidence. For GitHub assets include the owner/repository, release tag and numeric asset ID. Use `legacyChip: "unknown"` until there is hardware evidence for the exact package.
 
 A hash records which bytes were reviewed. Distinguish package inspection from hardware installation evidence. See the [repository guide](docs/firmware-repository.md#contribute-a-project-or-release) for recommended releases, availability and withdrawals.
 
@@ -138,10 +130,12 @@ python3 -m venv .venv
 .venv/bin/python scripts/repository.py
 .venv/bin/python scripts/repository.py --check
 .venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python scripts/build_site.py
+.venv/bin/python scripts/repository.py --check --index _site/repo/v1/index.json
 ```
 
 The [legacy catalog schema](schema/catalog.schema.json) still applies to the generated `catalog.json` and `catalogs/*.json` exports used by current flasher builds. The Hub's package rules remain specific to that source. [Hub catalog terms](https://thefirmwarehub.com/kb/#catalog)
 
 ## Attribution
 
-Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The reviewed installation catalog does not copy the Hub catalog; the separate discovery catalog includes attribution and upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.
+Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The installation catalog uses reviewed publisher records. The discovery feed and inventory include attribution for upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.

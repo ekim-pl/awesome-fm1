@@ -1,6 +1,6 @@
 # Awesome FM-1 firmware repository
 
-Awesome FM-1 keeps reviewed firmware metadata in Git. GitHub Actions checks pull requests, prepares publisher updates and publishes catalog snapshots through GitHub Releases and GitHub Pages. Firmware files stay at the listed publisher URLs. Each project keeps its own release history so reviews can distinguish a new release, a replacement download and a withdrawal.
+Awesome FM-1 keeps reviewed firmware metadata in Git. GitHub Actions checks pull requests, prepares publisher updates and publishes the website and catalog feeds through GitHub Pages. Signed publication can also publish catalog snapshots through GitHub Releases. Firmware files stay at the listed publisher URLs. Each project keeps its own release history so reviews can distinguish a new release, a replacement download and a withdrawal.
 
 ## Contribute a project or release
 
@@ -22,17 +22,29 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`catalogs/*.json` and `catalog.json` are generated. They expose one recommended artifact per project and omit projects with no active recommendation. Older clients use these unsigned exports. Withdrawal enforcement for previously saved versions requires a signed-repository client. The Firmware Hub remains a separate app source and `third-party/` remains a separate discovery feed.
+`catalogs/*.json` and `catalog.json` are generated. The combined feed contains the active FM-1 recommendations. Standalone catalogs also cover SMK-37 Pro and Elite, with one active recommendation per project. The [unsigned Pages index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) includes full project histories and withdrawal records. Older clients use these unsigned exports. Withdrawal enforcement for previously saved versions requires a signed-repository client. The Firmware Hub remains a separate app source and `third-party/` remains a separate discovery feed.
 
 ## Prepare publisher updates
 
-Run `.venv/bin/python scripts/import_publishers.py` or pass a configured project ID such as `shrub`. Starting from up-to-date legacy exports, the importer updates the project records and regenerates both exports together after successful validation. The reviewed records are the input for the next run.
+Start with current legacy exports, then run:
+
+```sh
+.venv/bin/python scripts/import_publishers.py --report /tmp/fm1-publisher-report.json
+```
+
+Append one or more configured project IDs to limit the run. The importer validates candidate project records and regenerates the combined and standalone exports for successful updates. Review the report and diff before publishing.
 
 - **SHRUB** reads the build metadata and installer, inspects the package and verifies that the build metadata stayed stable across the download. When a new release replaces the bytes at the same URL, the previous artifact stays in history with availability disabled.
-- **SLOOP and ChoralRoot** share a GitHub Releases importer, configured in [publishers.json](../config/publishers.json). It checks the reviewed tag on the most recent release page, selects the exact configured asset name and considers releases published after the reviewed tag. ChoralRoot's tag filter excludes SMK-37 releases. New binaries are inspected locally even if GitHub supplies a digest. A stable recommendation stays on the stable channel. For a historical backfill or a recommendation outside the visible page, add the reviewed records manually.
-- If an upstream release changes bytes under a known version, the package identity changes, or a configured publisher fails its checks, the run exits with an error and keeps the current catalog. Run one project by ID to prepare independent updates.
+- **SLOOP, ChoralRoot and Snoop37 Pro/Elite** share a GitHub Releases importer, configured in [publishers.json](../config/publishers.json). It checks the reviewed tag on the most recent release page, selects the exact configured asset name and considers releases published after the reviewed tag. ChoralRoot's tag filter excludes SMK-37 releases. Snoop37 has separate importer configurations for the Pro and Elite asset names and embedded product identities. New binaries are inspected locally even if GitHub supplies a digest. A stable recommendation stays on the stable channel. For a historical backfill or a recommendation outside the visible page, add the reviewed records manually.
+- If an upstream release changes bytes under a known version, the package identity changes, or a configured publisher fails its checks, that project is reported as rejected and keeps its reviewed recommendation. Other projects can still be updated. The command exits with a nonzero status if any publisher was rejected.
 
-The **Prepare publisher catalog updates** workflow runs daily and accepts a project ID on manual runs. It saves a `publisher-updates.patch` artifact. Set the repository Actions variable `FM1_UPDATE_PRS=true` and allow Actions to create pull requests if you want the workflow to open a review PR. GitHub requires someone with write access to approve CI runs on PRs opened with the default workflow token. [GitHub token behavior](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
+The **Prepare publisher catalog updates** workflow runs daily and accepts a project ID on manual runs. It authenticates GitHub metadata requests with the Actions token and saves both `publisher-updates.patch` and `publisher-report.json` as artifacts. The workflow reports publisher failures after preserving these outputs. The PR job skips an empty patch or an existing open publisher-update PR. Set the repository Actions variable `FM1_UPDATE_PRS=true` and allow Actions to create pull requests if you want the workflow to open a review PR. GitHub requires someone with write access to approve CI runs on PRs opened with the default workflow token. [GitHub token behavior](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
+
+## Refresh discovery and GitHub Pages
+
+The [daily discovery workflow](../.github/workflows/third-party.yml) records observations from The Firmware Hub, 2bbb, aroum and the local comparison CSV in [inventory.jsonl](../third-party/inventory.jsonl). It then builds the experimental discovery feed from 2bbb and aroum. The [migration report](migration-rollout.md#inwentarz-i-pokrycie) explains how observations are matched to reviewed packages and how prior observations are retained. The discovery feed is intended for research and source review. It uses a different schema from FM-1 Flasher subscriptions.
+
+The [Pages workflow](../.github/workflows/pages.yml) builds English, Polish and Simplified Chinese HTML, copies the legacy and discovery feeds, and generates the unsigned repository index. Its directory uses the same standalone exports as the feeds, so recommended versions follow changes to the reviewed catalog. Production runs build from `main` after pushes, successful discovery workflow runs, manual dispatches and on the weekly schedule.
 
 ## Publish a signed repository
 
