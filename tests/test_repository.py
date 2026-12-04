@@ -2,6 +2,7 @@ import base64
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
 import subprocess
@@ -26,6 +27,29 @@ class RepositoryTests(unittest.TestCase):
 
     def project(self, name):
         return next(row for row in self.index['projects'] if row['id'] == name)
+
+    def test_github_token_stays_on_metadata_requests(self):
+        requests = []
+
+        def opener(redirects):
+            class Opener:
+                def open(self, request, timeout):
+                    requests.append(request)
+                    if request.host == 'api.github.com':
+                        requests.append(redirects.redirect_request(
+                            request, None, 302, 'Found', {}, request.full_url + '?next=1'))
+                    return BytesIO(b'ok')
+            return Opener()
+
+        with patch.dict('os.environ', GH_TOKEN='test-token'), patch.object(
+                import_publishers, 'build_opener', side_effect=opener):
+            import_publishers.github_fetch('https://api.github.com/repos/a/b/releases',
+                                           {'api.github.com'}, 64, 'application/vnd.github+json')
+            import_publishers.github_fetch('https://github.com/a/b/releases/download/v1/fw.fwsc',
+                                           import_publishers.ASSET_HOSTS, 64, 'application/octet-stream')
+        self.assertEqual(requests[0].get_header('Authorization'), 'Bearer test-token')
+        self.assertIsNone(requests[1].get_header('Authorization'))
+        self.assertIsNone(requests[2].get_header('Authorization'))
 
     def test_migration_preserves_legacy_install_entries(self):
         repository.export_legacy(self.index, check=True)

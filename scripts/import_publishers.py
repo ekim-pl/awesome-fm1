@@ -4,6 +4,7 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 from urllib.error import URLError
@@ -31,6 +32,9 @@ def github_fetch(url, hosts, limit, accept):
 
     check(url)
     request = Request(url, headers={'Accept': accept, 'User-Agent': 'AwesomeFM1 catalog updater'})
+    token = os.environ.get('GH_TOKEN')
+    if token and repository.https(url).hostname == 'api.github.com' and accept == 'application/vnd.github+json':
+        request.add_unredirected_header('Authorization', f'Bearer {token}')
     with build_opener(Redirects()).open(request, timeout=30) as response:
         data = response.read(limit + 1)
     if len(data) > limit:
