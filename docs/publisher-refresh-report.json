@@ -1,0 +1,389 @@
+[
+  {
+    "first": {
+      "observedAt": "2026-12-04T02:51:41Z",
+      "publishers": [
+        {
+          "project": "choralroot",
+          "previousVersion": "0.41",
+          "observedVersions": [
+            "0.41",
+            "0.42",
+            "0.43",
+            "0.44",
+            "0.45",
+            "0.46"
+          ],
+          "status": "updated",
+          "proposedVersion": "0.46",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.46/choralroot-0.46.fwsc",
+            "size": 676628,
+            "sha256": "8f1501b681a26c3985bf9188239023065c80807b731a22c27c22f9549c51f288",
+            "product": "FM-1_920",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "Quixotic7/ChoralRootFM1",
+              "tag": "v0.46",
+              "assetId": "786185436"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.46"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:51:41Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "observedAt": "2026-12-04T02:51:57Z",
+      "publishers": [
+        {
+          "project": "choralroot",
+          "previousVersion": "0.46",
+          "observedVersions": [
+            "0.46"
+          ],
+          "status": "current",
+          "proposedVersion": "0.46",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.46/choralroot-0.46.fwsc",
+            "size": 676628,
+            "sha256": "8f1501b681a26c3985bf9188239023065c80807b731a22c27c22f9549c51f288",
+            "product": "FM-1_920",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "Quixotic7/ChoralRootFM1",
+              "tag": "v0.46",
+              "assetId": "786185436"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.46"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:51:41Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "first": {
+      "observedAt": "2026-12-04T02:51:57Z",
+      "publishers": [
+        {
+          "project": "shrub",
+          "previousVersion": "1.64",
+          "observedVersions": [
+            "1.65"
+          ],
+          "status": "updated",
+          "proposedVersion": "1.65",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
+            "size": 690452,
+            "sha256": "ba76f211d0c342f5a67fffc24922fb51079abc085e776e3d37a883e7c1d97db5",
+            "product": "FM-1_901",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "direct",
+              "commit": "53cc834",
+              "dirty": false
+            },
+            "mutable": true,
+            "available": true,
+            "evidence": [
+              "https://shrub.audio/editor/build.json",
+              "https://shrub.audio/editor/install"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:51:57Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "observedAt": "2026-12-04T02:51:58Z",
+      "publishers": [
+        {
+          "project": "shrub",
+          "previousVersion": "1.65",
+          "observedVersions": [
+            "1.65"
+          ],
+          "status": "current",
+          "proposedVersion": "1.65",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
+            "size": 690452,
+            "sha256": "ba76f211d0c342f5a67fffc24922fb51079abc085e776e3d37a883e7c1d97db5",
+            "product": "FM-1_901",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "direct",
+              "commit": "53cc834",
+              "dirty": false
+            },
+            "mutable": true,
+            "available": true,
+            "evidence": [
+              "https://shrub.audio/editor/build.json",
+              "https://shrub.audio/editor/install"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:51:57Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "first": {
+      "observedAt": "2026-12-04T02:51:59Z",
+      "publishers": [
+        {
+          "project": "sloop",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/isod89/sloop-fm1/releases/download/v2.8.5/sloop-2.8.5.fwsc",
+            "size": 610076,
+            "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
+            "product": "FM-1_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "isod89/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "707958195"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "docs/sloop-verification.md"
+            ]
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "observedAt": "2026-12-04T02:52:00Z",
+      "publishers": [
+        {
+          "project": "sloop",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/isod89/sloop-fm1/releases/download/v2.8.5/sloop-2.8.5.fwsc",
+            "size": 610076,
+            "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
+            "product": "FM-1_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "isod89/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "707958195"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "docs/sloop-verification.md"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "first": {
+      "observedAt": "2026-12-04T02:52:01Z",
+      "publishers": [
+        {
+          "project": "snoop37-pro",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37.fwsc",
+            "size": 651233,
+            "sha256": "f88556a77d5998180b7e88a72f08fff7c835fdc5731ff43fd4283a55b54fffc8",
+            "product": "SMK-37 Pro_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "genkigenki/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "745283783"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/genkigenki/sloop-fm1/releases/tag/v2.8.5"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:14:46Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "observedAt": "2026-12-04T02:52:01Z",
+      "publishers": [
+        {
+          "project": "snoop37-pro",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37.fwsc",
+            "size": 651233,
+            "sha256": "f88556a77d5998180b7e88a72f08fff7c835fdc5731ff43fd4283a55b54fffc8",
+            "product": "SMK-37 Pro_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "genkigenki/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "745283783"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/genkigenki/sloop-fm1/releases/tag/v2.8.5"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:14:46Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "first": {
+      "observedAt": "2026-12-04T02:52:01Z",
+      "publishers": [
+        {
+          "project": "snoop37-elite",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37-elite.fwsc",
+            "size": 651237,
+            "sha256": "1676b4460d825a9553d3ac9ae10ffd97483da755ff8ef29cfcad4cb702b0570d",
+            "product": "SMK-37 Elite_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "genkigenki/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "745283787"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/genkigenki/sloop-fm1/releases/tag/v2.8.5"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:14:47Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "observedAt": "2026-12-04T02:52:02Z",
+      "publishers": [
+        {
+          "project": "snoop37-elite",
+          "previousVersion": "2.8.5",
+          "observedVersions": [
+            "2.8.5"
+          ],
+          "status": "current",
+          "proposedVersion": "2.8.5",
+          "artifact": {
+            "id": "default",
+            "format": "fwsc",
+            "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37-elite.fwsc",
+            "size": 651237,
+            "sha256": "1676b4460d825a9553d3ac9ae10ffd97483da755ff8ef29cfcad4cb702b0570d",
+            "product": "SMK-37 Elite_900",
+            "legacyChip": "unknown",
+            "upstream": {
+              "type": "github-release",
+              "repository": "genkigenki/sloop-fm1",
+              "tag": "v2.8.5",
+              "assetId": "745283787"
+            },
+            "mutable": false,
+            "available": true,
+            "evidence": [
+              "https://github.com/genkigenki/sloop-fm1/releases/tag/v2.8.5"
+            ],
+            "inspection": {
+              "checkedAt": "2026-12-04T02:14:47Z",
+              "method": "fwsc-structure-crc"
+            }
+          }
+        }
+      ]
+    }
+  }
+]

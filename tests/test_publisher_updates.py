@@ -1,7 +1,11 @@
+from copy import deepcopy
 import importlib.util
 import json
 from pathlib import Path
+import subprocess
+import sys
 import tempfile
+from textwrap import dedent
 import unittest
 from unittest.mock import patch
 
@@ -95,6 +99,59 @@ class RunnerTests(unittest.TestCase):
             (root / 'scripts/a.py').write_text('raise SystemExit(1)')
             with patch.object(runner, 'ROOT', root), self.assertRaises(runner.subprocess.CalledProcessError):
                 runner.main()
+
+
+class ImportBatchTests(unittest.TestCase):
+    def test_bad_publisher_does_not_discard_successful_update(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        self.addCleanup(sys.path.remove, str(ROOT / 'scripts'))
+        import import_publishers as importer
+
+        index = importer.repository.build_index()
+        config = importer.repository.read(ROOT / 'config/publishers.json')
+
+        def observe(project, settings, observed_at, proposed):
+            if project['id'] == 'choralroot':
+                project['releases'].clear()
+                raise ValueError('bad FWSC CRC')
+            if project['id'] == 'sloop':
+                old, artifact = importer.repository.recommended(project)
+                release = deepcopy(old)
+                release.update(id='v9.99', version='9.99')
+                updated = release['artifacts'][0]
+                updated.update(sha256='a' * 64, url=artifact['url'].replace(old['id'], 'v9.99'),
+                               inspection={'checkedAt': observed_at, 'method': 'fwsc-structure-crc'})
+                updated['upstream'].update(tag='v9.99', assetId='9999')
+                proposed.append('9.99')
+                importer.add_release(project, release)
+                importer.select_release(project, release)
+
+        with patch.object(importer, 'import_github', side_effect=observe):
+            changed, results = importer.prepare(
+                index, config, {'choralroot', 'sloop', 'snoop37-pro'}, '2099-01-01T00:00:00Z')
+        self.assertEqual([project['id'] for project in changed], ['sloop'])
+        self.assertEqual([row['status'] for row in results], ['rejected', 'updated', 'current'])
+        self.assertIn('bad FWSC CRC', results[0]['reason'])
+        self.assertEqual(results[1]['proposedVersion'], '9.99')
+        importer.repository.validate(index)
+
+
+class WorkflowTests(unittest.TestCase):
+    def test_empty_patch_and_existing_update_pr_skip_push(self):
+        workflow = (ROOT / '.github/workflows/refresh-publishers.yml').read_text()
+        step = workflow.split('      - name: Open a review PR', 1)[1]
+        script = dedent(step.split('        run: |\n', 1)[1].split('\n  report-publisher-failures:', 1)[0])
+        with tempfile.TemporaryDirectory() as directory:
+            patch_file = Path(directory) / 'publisher-updates.patch'
+            shell = 'gh() { [[ "$1 $2" == "pr list" ]] || return 88; echo true; }; git() { return 89; }\n'
+            for data, message in [('', ''), ('patch', 'An update PR is already open')]:
+                patch_file.write_text(data)
+                result = subprocess.run(['bash', '-ec', shell + script], cwd=directory,
+                                        capture_output=True, text=True, check=True)
+                if message:
+                    self.assertIn(message, result.stdout)
+                else:
+                    self.assertEqual(result.stdout, '')
 
 
 if __name__ == '__main__':

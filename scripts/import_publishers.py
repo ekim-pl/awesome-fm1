@@ -4,9 +4,13 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
 import json
+from pathlib import Path
 import re
+from urllib.error import URLError
 from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+from jsonschema import ValidationError
 
 import repository
 import shrub
@@ -81,10 +85,11 @@ def verify_same_asset(previous, observed):
         raise ValueError('Reviewed publisher build commit changed; investigate manually')
 
 
-def import_shrub(project, observed_at):
+def import_shrub(project, observed_at, proposed):
     release, current = repository.recommended(project)
     metadata, url, raw = shrub.observe()
     version = metadata['firmware']
+    proposed.append(version)
     artifact = inspect_artifact(
         raw, current, url, {'type': 'direct', 'commit': metadata['commit'], 'dirty': metadata['dirty']},
         [shrub.BUILD, shrub.INSTALL], observed_at, mutable=True,
@@ -101,7 +106,7 @@ def import_shrub(project, observed_at):
     select_release(project, new)
 
 
-def import_github(project, config, observed_at):
+def import_github(project, config, observed_at, proposed):
     recommended, current = repository.recommended(project)
     repo = config['repository']
     if repo != current['upstream'].get('repository'):
@@ -125,8 +130,7 @@ def import_github(project, config, observed_at):
         version = tag.removeprefix('v')
         name = config['assetTemplate'].format(version=version)
         matches = [asset for asset in row['assets'] if asset['name'] == name and asset['state'] == 'uploaded']
-        if not matches and tag != anchor and tag not in reviewed:
-            continue
+        proposed.append(version)
         if len(matches) != 1:
             raise ValueError(f'{repo}@{tag}: expected exactly one asset named {name}')
         asset = matches[0]
@@ -146,6 +150,13 @@ def import_github(project, config, observed_at):
             artifact = inspect_artifact(raw, current, url, upstream, evidence, observed_at, mutable=False)
             if len(raw) != asset['size'] or (digest and digest != f"sha256:{artifact['sha256']}"):
                 raise ValueError('GitHub API metadata does not match downloaded bytes')
+            # Re-read the exact asset after downloading from its potentially reusable URL.
+            after = json.loads(github_fetch(
+                f'https://api.github.com/repos/{repo}/releases/assets/{int(asset["id"])}',
+                {'api.github.com'}, 64 * 1024, 'application/vnd.github+json'))
+            fields = ('id', 'name', 'state', 'size', 'digest', 'browser_download_url', 'updated_at')
+            if any(after.get(field) != asset.get(field) for field in fields):
+                raise ValueError(f'{repo}@{tag}: release asset changed during download')
             if existing:
                 verify_same_asset(previous, artifact)
         if existing:
@@ -166,9 +177,58 @@ def import_github(project, config, observed_at):
         select_release(project, latest)
 
 
+def prepare(index, config, selected, observed_at):
+    missing = selected - {project['id'] for project in index['projects']}
+    if missing:
+        raise ValueError(f'Publisher configuration refers to missing projects: {sorted(missing)}')
+
+    changed = []
+    results = []
+    for position, original in enumerate(index['projects']):
+        project_id = original['id']
+        if project_id not in selected:
+            continue
+        choice = repository.recommended(original)
+        proposed = []
+        result = {'project': project_id, 'previousVersion': choice[0]['version'] if choice else None,
+                  'observedVersions': proposed}
+        results.append(result)
+        if choice is None:
+            result.update(status='skipped', reason='No curator recommendation')
+            continue
+        project = deepcopy(original)
+        settings = config[project_id]
+        try:
+            if settings['type'] == 'shrub':
+                import_shrub(project, observed_at, proposed)
+            elif settings['type'] == 'github-release':
+                import_github(project, settings, observed_at, proposed)
+            else:
+                raise ValueError(f"Unknown importer type: {settings['type']}")
+            candidate = {**index, 'projects': index['projects'].copy(),
+                         'updated': max(index['updated'], project['updated'])}
+            candidate['projects'][position] = project
+            repository.validate(candidate)
+            repository.catalog.validate(repository.legacy_component(project))
+        except (OSError, URLError, ValueError, TypeError, KeyError, AttributeError, ValidationError) as error:
+            reason = error.message if isinstance(error, ValidationError) else str(error)
+            result.update(status='rejected', reason=reason)
+            continue
+        release, artifact = repository.recommended(project)
+        result.update(status='updated' if project != original else 'current',
+                      proposedVersion=release['version'], artifact=artifact)
+        if project != original:
+            index.update(candidate)
+            changed.append(project)
+    repository.validate(index)
+    repository.catalog.combine([repository.legacy_component(project) for project in index['projects']], fm1_only=True)
+    return changed, results
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('project', nargs='*', help='Import only the given configured project IDs')
+    parser.add_argument('--report', type=Path, help='Write a JSON report, including rejected imports')
     args = parser.parse_args()
     index = repository.build_index()
     repository.export_legacy(index, check=True)
@@ -176,38 +236,20 @@ def main():
     unknown = set(args.project) - config.keys()
     if unknown:
         parser.error(f'No importer configured for {", ".join(sorted(unknown))}')
-    selected = set(args.project or config)
     observed_at = utc_now()
-    changed = []
-    for project in index['projects']:
-        if project['id'] not in selected:
-            continue
-        settings = config[project['id']]
-        original = deepcopy(project)
-        # A removed recommendation is an explicit curator decision. Leave it in place.
-        if project['recommended'] is None:
-            continue
-        if settings['type'] == 'shrub':
-            import_shrub(project, observed_at)
-        elif settings['type'] == 'github-release':
-            import_github(project, settings, observed_at)
-        else:
-            raise ValueError(f"Unknown importer type: {settings['type']}")
-        if project != original:
-            changed.append(project)
-    if selected - {project['id'] for project in index['projects']}:
-        raise ValueError('Publisher config refers to a missing project')
-    index['updated'] = max([index['updated'], *(project['updated'] for project in changed)])
-    repository.validate(index)
+    changed, results = prepare(index, config, set(args.project or config), observed_at)
+    report = {'observedAt': observed_at, 'publishers': results}
+    if args.report:
+        args.report.write_bytes(repository.encode(report))
+    for result in results:
+        print(json.dumps({key: value for key, value in result.items() if key != 'artifact'}))
     for project in changed:
         path = ROOT / 'projects' / f"{project['id']}.json"
         path.write_bytes(repository.encode(project))
-        print(f"Prepared update for {project['id']}")
     if changed:
         repository.export_legacy(index)
-    else:
-        print('No publisher updates')
+    return int(any(row['status'] == 'rejected' for row in results))
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())

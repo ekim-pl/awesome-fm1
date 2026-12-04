@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -44,6 +45,10 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.parse_aroum(without_trailing_pipes), (rows, skipped))
         with self.assertRaises(ValueError):
             catalog.parse_aroum("# Different layout")
+
+    def test_aroum_firmware_section_at_end_of_readme(self):
+        readme = README.split("## 2. Hardware")[0].replace("| 2 |", "##\n| 2 |")
+        self.assertEqual(catalog.parse_aroum(readme), catalog.parse_aroum(README))
 
     def test_aroum_firmware_heading_without_section_number(self):
         readme = README.split("## 2. Hardware")[0].replace("## 1. Custom", "## Custom")
@@ -161,6 +166,44 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual([r['name'] for r in data['firmwares']], ['grus', 'SHRUB', 'GRUS'])
         self.assertIsNone(data['firmwares'][1]['repo'])
         self.assertEqual(data['firmwares'][1]['site'], 'https://shrub.audio/')
+
+class InventoryLedgerTests(unittest.TestCase):
+    def setUp(self):
+        scripts = str(Path(__file__).resolve().parents[1] / 'scripts')
+        sys.path.insert(0, scripts)
+        self.addCleanup(sys.path.remove, scripts)
+        import inventory
+        self.ledger = inventory
+
+    def test_equal_names_remain_distinct_and_disappeared_record_is_retained(self):
+        ledger = self.ledger
+        collection = {'firmwares': [{'id': 'first', 'name': 'Same'}, {'id': 'second', 'name': 'Same'}]}
+        hub = {'firmwares': [{'id': 'hub', 'name': 'Same'}]}
+        custom = '## Custom\n\n| 1 | **Same** | Example |\n'
+        rows = ledger.inventory(collection, hub, custom, [])
+        collection['firmwares'].pop()
+        current = ledger.inventory(collection, hub, custom, [])
+        result, changes = ledger.reconcile(current, rows)
+        first, second = [row for row in result if row['source'] == '2bbb']
+        self.assertNotEqual(first['recordId'], second['recordId'])
+        self.assertEqual(first['signals']['name'], second['signals']['name'])
+        self.assertFalse(second['present'])
+        self.assertEqual(changes['removed'], [second['recordId']])
+        again, changes = ledger.reconcile(current, result)
+        self.assertEqual(again, result)
+        self.assertEqual(changes['removed'], [])
+
+
+    def test_missing_offline_input_preserves_previous_ledger(self):
+        ledger = self.ledger
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'ledger.jsonl'
+            output.write_text('previous evidence')
+            with patch.object(sys, 'argv', ['inventory.py', '--offline', '--cache-dir', directory,
+                                            '--output', str(output)]):
+                with self.assertRaisesRegex(ValueError, 'Missing offline cache'):
+                    ledger.main()
+            self.assertEqual(output.read_text(), 'previous evidence')
 
 
 if __name__ == "__main__":
