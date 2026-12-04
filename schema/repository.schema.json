@@ -100,7 +100,7 @@
         "url": {"$ref": "#/$defs/url"},
         "size": {"type": "integer", "minimum": 960, "maximum": 4194304},
         "sha256": {"$ref": "#/$defs/sha256"},
-        "product": {"type": "string", "pattern": "^FM-1_[0-9]{1,16}$"},
+        "product": {"type": "string", "pattern": "^(?:FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}$"},
         "legacyChip": {"enum": ["unknown", "old", "new"]},
         "mutable": {"type": "boolean"},
         "available": {"type": "boolean"},
@@ -133,7 +133,8 @@
               "type": "object", "required": ["type"], "additionalProperties": false,
               "properties": {
                 "type": {"const": "direct"},
-                "commit": {"$ref": "#/$defs/text"}
+                "commit": {"$ref": "#/$defs/text"},
+                "dirty": {"type": "boolean"}
               }
             }
           ]

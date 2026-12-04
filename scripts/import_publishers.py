@@ -86,7 +86,7 @@ def import_shrub(project, observed_at):
     metadata, url, raw = shrub.observe()
     version = metadata['firmware']
     artifact = inspect_artifact(
-        raw, current, url, {'type': 'direct', 'commit': metadata['commit']},
+        raw, current, url, {'type': 'direct', 'commit': metadata['commit'], 'dirty': metadata['dirty']},
         [shrub.BUILD, shrub.INSTALL], observed_at, mutable=True,
     )
     for old in project['releases']:

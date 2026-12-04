@@ -35,6 +35,14 @@ class RepositoryTests(unittest.TestCase):
             for name in ('catalog.json', 'catalogs/choralroot.json', 'catalogs/shrub.json', 'catalogs/sloop.json'):
                 self.assertEqual(repository.read(root / name), repository.read(repository.ROOT / name))
 
+    def test_smk_feeds_are_model_specific_and_excluded_from_legacy_fm1(self):
+        combined = repository.read(repository.ROOT / 'catalog.json')
+        self.assertTrue(all(row['product'].startswith('FM-1_') for row in combined['firmwares']))
+        for model in ('Pro', 'Elite'):
+            project = self.project('snoop37-' + model.lower())
+            row, = repository.legacy_component(project)['firmwares']
+            self.assertEqual(row['product'].split('_')[0], 'SMK-37 ' + model)
+
     def test_withdrawal_requires_explicit_recommendation_change(self):
         shrub = self.project('shrub')
         _, artifact = repository.recommended(shrub)
@@ -56,7 +64,7 @@ class RepositoryTests(unittest.TestCase):
         _, old = repository.recommended(project)
         old['legacyChip'] = 'new'
         with patch.object(import_publishers.shrub, 'observe', return_value=(
-            {'firmware': '1.08', 'commit': 'new'}, old['url'], b'1' * 960,
+            {'firmware': '1.08', 'commit': 'new', 'dirty': True}, old['url'], b'1' * 960,
         )), patch.object(import_publishers.shrub, 'inspect', return_value=old['product']):
             import_publishers.import_shrub(project, OBSERVED)
         release, current = repository.recommended(project)
@@ -64,6 +72,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertEqual(old['legacyChip'], 'new')
         self.assertEqual(current['legacyChip'], 'unknown')
         self.assertEqual(release['version'], '1.08')
+        self.assertIs(current['upstream']['dirty'], True)
         repository.validate(self.index)
 
     def github_fixture(self):

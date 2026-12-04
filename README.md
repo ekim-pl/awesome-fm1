@@ -18,6 +18,10 @@ Awesome FM-1 is independent and is not affiliated with the creators of the liste
 
 This repository stores metadata, not firmware binaries. Packages remain hosted by their publishers. Inclusion identifies a source; it does not certify a firmware package or establish hardware compatibility.
 
+## SMK-37 Pro and Elite
+
+Snoop37 has separate catalog feeds for [SMK-37 Pro](catalogs/snoop37-pro.json) and [SMK-37 Elite](catalogs/snoop37-elite.json). Both are included in the repository index. The combined legacy feed targets FM-1. The publisher importer checks the exact asset name and embedded product identity for each model. Package structure and checksums were verified locally. Hardware installation is untested.
+
 ## Explore
 
 - [Firmware directory](#firmware-directory) · [Use the catalogs](#use-the-catalogs)
