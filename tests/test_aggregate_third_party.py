@@ -45,6 +45,15 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             catalog.parse_aroum("# Different layout")
 
+    def test_aroum_firmware_heading_without_section_number(self):
+        readme = README.split("## 2. Hardware")[0].replace("## 1. Custom", "## Custom")
+        readme = readme.replace("### 1.1. Sound", "### 1. Sound")
+        self.assertEqual(catalog.parse_aroum(readme)[0][0]["repo"], "alice/synth")
+        data = {"firmwares": [], "aggregation": {"counts": {}}}
+        hub = {"firmwares": [{"repo": "other/tool"}]}
+        catalog.add_projects_without_git(data, hub, readme, False)
+        self.assertEqual([row["name"] for row in data["firmwares"]], ["No repo"])
+
     def test_merge_redirects_forks_variants_and_unknowns(self):
         rows, skipped = catalog.parse_aroum(README)
         rows += [{"repo": "alice/old", "name": "Old"}, {"repo": "alice/missing", "name": "Missing"}]

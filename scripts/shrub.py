@@ -105,10 +105,10 @@ def inspect(raw):
 def observe():
     before = json.loads(fetch(BUILD, 65536))
     version = before.get('firmware')
-    if (not isinstance(version, str) or not version or before.get('dirty') is not False
+    if (not isinstance(version, str) or not version or not isinstance(before.get('dirty'), bool)
             or not isinstance(before.get('date'), str) or not isinstance(before.get('commit'), str)
             or not before['date'] or not before['commit']):
-        raise ValueError('Invalid or dirty publisher build metadata')
+        raise ValueError('Invalid publisher build metadata')
     links = Links()
     links.feed(fetch(INSTALL, 1024 * 1024).decode('utf-8'))
     if len(set(links.urls)) != 1:
