@@ -74,7 +74,22 @@
             }
           }
         },
-        "extensions": {"type": "object"}
+        "extensions": {
+          "type": "object",
+          "properties": {
+            "embeddedFirmware": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["version", "product", "size", "sha256"],
+              "properties": {
+                "version": {"$ref": "#/$defs/text"},
+                "product": {"$ref": "#/$defs/artifact/properties/product"},
+                "size": {"$ref": "#/$defs/artifact/properties/size"},
+                "sha256": {"$ref": "#/$defs/sha256"}
+              }
+            }
+          }
+        }
       }
     },
     "release": {

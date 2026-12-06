@@ -1,4 +1,21 @@
 {
-  "updated": "2026-12-06T19:57:19Z",
-  "firmwares": []
+  "updated": "2026-12-06T23:35:04Z",
+  "firmwares": [
+    {
+      "version": "1.6",
+      "product": "FM-1_987",
+      "size": 612225,
+      "sha256": "7fb613e3db2a54ef2e20e3357120483e7edb23cce323feb128a84f4a1c33d855",
+      "id": "danzai-sampla",
+      "name": "SAMPLA",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "USB audio sampler with slicing, sequencing and song chaining.",
+      "site": "https://danzaimusic.com/firmware/sampla/",
+      "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
 }

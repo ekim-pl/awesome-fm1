@@ -31,20 +31,63 @@ class RepositoryTests(unittest.TestCase):
     def test_danzai_refresh_selects_latest_official_installer(self):
         project_id = 'danzai-sampla'
         config = {project_id: {'type': 'danzai-installer'}}
-        site = self.project(project_id)['links']['site']
+        project = self.project(project_id)
+        project.pop('extensions', None)
+        site = project['links']['site']
         html = b"""
             <a href="SAMPLA-1.10-Installer.html">Install</a>
             <a href="SAMPLA-1.9-Installer.html">Older installer</a>
             <a href="./SAMPLA-1.10-Installer.html#install">Same installer</a>
             <a href="https://example.com/firmware/sampla/SAMPLA-99.0-Installer.html">Mirror</a>
         """
-        with patch.object(import_publishers, 'fetch_publisher_page', return_value=html):
+        raw = bytes(960)
+        metadata = {'version': '1.10', 'product': 'FM-1_987', 'sha256': hashlib.sha256(raw).hexdigest()}
+        installer = ('const meta = ' + json.dumps(metadata) + '; const FW_B64 = "' +
+                     base64.b64encode(raw).decode() + '";').encode()
+        with patch.object(import_publishers, 'fetch_publisher_page', side_effect=[html, installer]), \
+                patch.object(import_publishers.shrub, 'inspect', return_value='FM-1_987'):
             changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
         project, = changed
         self.assertEqual(project['links']['install'], site + 'SAMPLA-1.10-Installer.html')
         self.assertEqual(results[0]['status'], 'updated')
         self.assertIsNone(project['recommended'])
-        self.assertEqual(repository.legacy_component(project)['firmwares'], [])
+        row, = repository.legacy_component(project)['firmwares']
+        self.assertEqual(row['sha256'], metadata['sha256'])
+        self.assertEqual(row['version'], '1.10')
+        self.assertIsNone(row['pkg'])
+
+    def test_danzai_extracts_custom_firmware_from_each_installer_format(self):
+        raw = b'custom test firmware'
+        encoded = base64.b64encode(raw).decode()
+        digest = hashlib.sha256(raw).hexdigest()
+        for name in ('intrepid', 'sampla', 'steppa', 'super16'):
+            with self.subTest(name=name):
+                meta = {'product': 'FM-1_987', 'version': '1.6', 'sha256': digest}
+                if name == 'intrepid':
+                    meta['pkg'] = 'data:application/octet-stream;base64,' + encoded
+                payload = (f'const FW_B64 = "{encoded}";' if name == 'sampla' else
+                           f'<script id="fw-data">{encoded}</script>')
+                html = '<script id="v15-data">c3RvY2s=</script>' + payload + 'const meta = ' + json.dumps(meta)
+                with patch.object(import_publishers.shrub, 'inspect', return_value=meta['product']):
+                    info, decoded = import_publishers.inspect_installer(html, 'danzai-' + name)
+                    self.assertEqual(decoded, raw)
+                    self.assertEqual(info['sha256'], digest)
+                    with self.assertRaisesRegex(ValueError, 'SHA-256'):
+                        import_publishers.inspect_installer(html.replace(digest, '0' * 64), 'danzai-' + name)
+
+    def test_danzai_changed_bytes_under_reviewed_version_preserve_previous_entry(self):
+        project_id = 'danzai-steppa'
+        original = deepcopy(self.project(project_id))
+        previous = original['extensions']['embeddedFirmware']
+        page = b'<a href="install/">Install</a>'
+        altered = {**previous, 'sha256': '0' * 64}
+        with patch.object(import_publishers, 'fetch_publisher_page', side_effect=[page, b'installer']), \
+                patch.object(import_publishers, 'inspect_installer', return_value=(altered, b'')):
+            changed, results = import_publishers.prepare(
+                self.index, {project_id: {'type': 'danzai-installer'}}, {project_id}, OBSERVED)
+        self.assertEqual(changed, [])
+        self.assertEqual(results[0]['status'], 'rejected')
+        self.assertEqual(self.project(project_id), original)
 
     def test_danzai_missing_official_installer_keeps_reviewed_link(self):
         project_id = 'danzai-intrepid'
