@@ -1,0 +1,69 @@
+{
+  "id": "danzai-bangbang",
+  "name": "BANG BANG",
+  "author": "DanZai",
+  "summary": "Generative groovebox with automatic song arrangement and a pattern sequencer.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/bangbang/",
+    "install": "https://danzaimusic.com/firmware/bangbang/install/"
+  },
+  "updated": "2026-12-06T19:57:19Z",
+  "recommended": {
+    "release": "v1.2.1",
+    "artifact": "puppet"
+  },
+  "releases": [
+    {
+      "id": "v1.2.1",
+      "version": "1.2.1",
+      "channel": "stable",
+      "artifacts": [
+        {
+          "id": "puppet",
+          "format": "fwsc",
+          "url": "https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-1.2.1.fwsc",
+          "size": 610090,
+          "sha256": "3980de26b60a25d5f07c835ea9f1e7c37dd1ecd7b68c62a3b3d53bd1f88b6380",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "docs/danzai-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T19:57:19Z",
+            "method": "fwsc-structure-crc"
+          }
+        },
+        {
+          "id": "crew",
+          "format": "fwsc",
+          "url": "https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-1.2.1-crew.fwsc",
+          "size": 610090,
+          "sha256": "30d4c35a1292660703ae87acf9712cb47b7e47e0f250bc4dd6443358345cc6bb",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "docs/danzai-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T19:57:19Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,21 @@
     "tagPattern": "v[0-9]+(?:\\.[0-9]+)+(?:-(?:alpha|beta|rc)[.-]?[0-9]*)?",
     "assetTemplate": "choralroot-{version}.fwsc"
   },
+  "danzai-intrepid": {
+    "type": "danzai-installer"
+  },
+  "danzai-sampla": {
+    "type": "danzai-installer"
+  },
+  "danzai-steppa": {
+    "type": "danzai-installer"
+  },
+  "og-synth": {
+    "type": "github-release",
+    "repository": "mikejohnsonbeats/OG-Synth-source",
+    "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+",
+    "assetTemplate": "ogs-{version}.fwsc"
+  },
   "shrub": {
     "type": "shrub"
   },

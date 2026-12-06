@@ -32,6 +32,11 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
 | FM-1 | [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1), chord instrument | Quixotic7 | [Catalog](catalogs/choralroot.json) · [Verification history](docs/choralroot-verification.md) |
 | FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Catalog](catalogs/arbi-mpe.json) · [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
+| FM-1 | [BANG BANG](https://danzaimusic.com/firmware/bangbang/), generative groovebox | DanZai | [Catalog](catalogs/danzai-bangbang.json) · [Verification](docs/danzai-verification.md) |
+| FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html) |
+| FM-1 | [SUPER16](https://danzaimusic.com/firmware/super16/), 16-bit console-inspired groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) |
+| FM-1 | [STEPPA](https://danzaimusic.com/firmware/steppa/), bass-music groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/steppa/install/) |
+| FM-1 | [INTREPID](https://danzaimusic.com/firmware/intrepid/), weather-driven generative instrument | DanZai | [Browser installer](https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html) |
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
 

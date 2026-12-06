@@ -1,0 +1,16 @@
+{
+  "id": "danzai-intrepid",
+  "name": "INTREPID",
+  "author": "DanZai",
+  "summary": "Generative instrument that turns live weather data into music.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/intrepid/",
+    "install": "https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html"
+  },
+  "updated": "2026-12-06T19:57:19Z",
+  "recommended": null,
+  "releases": []
+}

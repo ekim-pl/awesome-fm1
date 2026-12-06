@@ -3,12 +3,13 @@ import argparse
 from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
 import re
 from urllib.error import URLError
-from urllib.parse import quote
+from urllib.parse import quote, urldefrag, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jsonschema import ValidationError
@@ -20,10 +21,10 @@ ROOT = repository.ROOT
 ASSET_HOSTS = {'github.com', 'release-assets.githubusercontent.com', 'objects.githubusercontent.com'}
 
 
-def github_fetch(url, hosts, limit, accept):
+def fetch_publisher_page(url, hosts, limit, accept):
     def check(address):
         if repository.https(address).hostname not in hosts:
-            raise ValueError(f'Unexpected GitHub download host: {address!r}')
+            raise ValueError(f'Unexpected publisher host: {address!r}')
 
     class Redirects(HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -38,8 +39,12 @@ def github_fetch(url, hosts, limit, accept):
     with build_opener(Redirects()).open(request, timeout=30) as response:
         data = response.read(limit + 1)
     if len(data) > limit:
-        raise ValueError('GitHub response exceeds size limit')
+        raise ValueError('Publisher response exceeds size limit')
     return data
+
+
+def github_fetch(url, hosts, limit, accept):
+    return fetch_publisher_page(url, hosts, limit, accept)
 
 
 def utc_now():
@@ -181,6 +186,52 @@ def import_github(project, config, observed_at, proposed):
         select_release(project, latest)
 
 
+def import_danzai_installer(project, observed_at, proposed):
+    site = project['links']['site']
+    hosts = {'danzaimusic.com'}
+    page = repository.https(site)
+    if page.hostname not in hosts or not re.fullmatch(r'/firmware/[a-z0-9]+/', page.path):
+        raise ValueError('Expected an official DanZai firmware page')
+    versioned_path = re.compile(
+        re.escape(page.path + project['name']) + r'-([0-9]+(?:\.[0-9]+)+)-Installer\.html',
+        re.IGNORECASE,
+    )
+    installers = {}
+
+    class Links(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            href = dict(attrs).get('href')
+            if tag != 'a' or not href:
+                return
+            url = urldefrag(urljoin(site, href)).url
+            if urlsplit(url).netloc != page.netloc or not url.startswith('https://'):
+                return
+            parts = repository.https(url)
+            if parts.query:
+                return
+            match = versioned_path.fullmatch(parts.path)
+            if match:
+                installers[url] = tuple(map(int, match[1].split('.')))
+            elif parts.path == page.path + 'install/':
+                installers[url] = ()
+
+    parser = Links()
+    parser.feed(fetch_publisher_page(site, hosts, 1024 * 1024, 'text/html').decode('utf-8'))
+    parser.close()
+    if not installers:
+        raise ValueError('No official DanZai installer link found')
+    latest = max(installers.values())
+    matches = [url for url, version in installers.items() if version == latest]
+    if len(matches) != 1:
+        raise ValueError('Multiple links for the latest DanZai installer')
+    url, = matches
+    if latest:
+        proposed.append('.'.join(map(str, latest)))
+    if url != project['links'].get('install'):
+        project['links']['install'] = url
+        project['updated'] = max(project['updated'], observed_at)
+
+
 def prepare(index, config, selected, observed_at):
     missing = selected - {project['id'] for project in index['projects']}
     if missing:
@@ -197,16 +248,18 @@ def prepare(index, config, selected, observed_at):
         result = {'project': project_id, 'previousVersion': choice[0]['version'] if choice else None,
                   'observedVersions': proposed}
         results.append(result)
-        if choice is None:
+        settings = config[project_id]
+        if choice is None and settings['type'] != 'danzai-installer':
             result.update(status='skipped', reason='No curator recommendation')
             continue
         project = deepcopy(original)
-        settings = config[project_id]
         try:
             if settings['type'] == 'shrub':
                 import_shrub(project, observed_at, proposed)
             elif settings['type'] == 'github-release':
                 import_github(project, settings, observed_at, proposed)
+            elif settings['type'] == 'danzai-installer':
+                import_danzai_installer(project, observed_at, proposed)
             else:
                 raise ValueError(f"Unknown importer type: {settings['type']}")
             candidate = {**index, 'projects': index['projects'].copy(),
@@ -218,9 +271,13 @@ def prepare(index, config, selected, observed_at):
             reason = error.message if isinstance(error, ValidationError) else str(error)
             result.update(status='rejected', reason=reason)
             continue
-        release, artifact = repository.recommended(project)
-        result.update(status='updated' if project != original else 'current',
-                      proposedVersion=release['version'], artifact=artifact)
+        result['status'] = 'updated' if project != original else 'current'
+        if settings['type'] == 'danzai-installer':
+            result.update(previousInstaller=original['links'].get('install'),
+                          installer=project['links']['install'])
+        else:
+            release, artifact = repository.recommended(project)
+            result.update(proposedVersion=release['version'], artifact=artifact)
         if project != original:
             index.update(candidate)
             changed.append(project)
