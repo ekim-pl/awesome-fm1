@@ -282,7 +282,7 @@ def prepare(index, config, selected, observed_at):
             index.update(candidate)
             changed.append(project)
     repository.validate(index)
-    repository.catalog.combine([repository.legacy_component(project) for project in index['projects']], fm1_only=True)
+    repository.catalog.combine([repository.legacy_component(project) for project in index['projects']])
     return changed, results
 
 

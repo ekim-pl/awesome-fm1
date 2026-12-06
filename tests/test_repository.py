@@ -98,13 +98,16 @@ class RepositoryTests(unittest.TestCase):
         shrub, = repository.legacy_component(self.project('shrub'))['firmwares']
         self.assertEqual(shrub['pkg'], repository.recommended(self.project('shrub'))[1]['url'])
 
-    def test_smk_feeds_are_model_specific_and_excluded_from_legacy_fm1(self):
-        combined = repository.read(repository.ROOT / 'catalog.json')
-        self.assertTrue(all(row['product'].startswith('FM-1_') for row in combined['firmwares']))
+    def test_combined_catalog_includes_both_model_specific_smk_entries(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            repository.export_legacy(self.index, root=root)
+            combined = repository.read(root / 'catalog.json')
         for model in ('Pro', 'Elite'):
             project = self.project('snoop37-' + model.lower())
             row, = repository.legacy_component(project)['firmwares']
             self.assertEqual(row['product'].split('_')[0], 'SMK-37 ' + model)
+            self.assertIn(row, combined['firmwares'])
 
     def test_withdrawal_requires_explicit_recommendation_change(self):
         shrub = self.project('shrub')

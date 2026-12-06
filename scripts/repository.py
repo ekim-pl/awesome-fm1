@@ -151,7 +151,7 @@ def legacy_component(project):
 
 def export_legacy(index, check=False, root=ROOT):
     components = {project['id']: legacy_component(project) for project in index['projects']}
-    combined = catalog.combine(list(components.values()), fm1_only=True) if components else {
+    combined = catalog.combine(list(components.values())) if components else {
         'updated': index['updated'], 'firmwares': [],
     }
     expected = {root / 'catalogs' / f'{key}.json': value for key, value in components.items()}

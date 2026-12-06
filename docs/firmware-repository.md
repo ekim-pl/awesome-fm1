@@ -22,7 +22,7 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`catalogs/*.json` and `catalog.json` are generated. The combined feed contains the active FM-1 recommendations. Standalone catalogs also cover SMK-37 Pro and Elite, with one active recommendation per project. The [unsigned Pages index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) includes full project histories and withdrawal records. Older clients use these unsigned exports. Withdrawal enforcement for previously saved versions requires a signed-repository client. The Firmware Hub remains a separate app source and `third-party/` remains a separate discovery feed.
+`catalogs/*.json` and `catalog.json` are generated. The combined feed contains active recommendations for FM-1, SMK-37 Pro and SMK-37 Elite. Each standalone catalog contains up to one active recommendation for its project. The [unsigned Pages index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) includes full project histories and withdrawal records. Older clients use these unsigned exports. Withdrawal enforcement for previously saved versions requires a signed-repository client. The Firmware Hub remains a separate app source and `third-party/` remains a separate discovery feed.
 
 ## Prepare publisher updates
 

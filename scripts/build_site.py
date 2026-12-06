@@ -44,6 +44,10 @@ def build():
     shutil.copyfile(ROOT / 'website/style.css', OUT / 'style.css')
     shutil.copyfile(ROOT / 'catalog.json', OUT / 'catalog.json')
     shutil.copytree(ROOT / 'catalogs', OUT / 'catalogs', dirs_exist_ok=True)
+    (OUT / 'official').mkdir(exist_ok=True)
+    shutil.copyfile(ROOT / 'official/mvave-open.json', OUT / 'official/mvave-open.json')
+    (OUT / 'tfh').mkdir(exist_ok=True)
+    shutil.copyfile(ROOT / 'tfh/catalog.json', OUT / 'tfh/catalog.json')
     (OUT / 'third-party').mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'third-party/catalog.json', OUT / 'third-party/catalog.json')
     for asset in ('logo.svg', 'favicon.ico', 'ekim-logo.webp'):
