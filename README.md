@@ -131,6 +131,8 @@ A hash records which bytes were reviewed. Distinguish package inspection from ha
 
 Edit the reviewed records under `projects/`. GitHub Actions checks the records, prepares candidate publisher updates and publishes the [versioned repository](docs/firmware-repository.md). The separate [FM-1 Flasher integration plan](docs/android-fm1-flasher-repository-plan.md) covers signed subscriptions and migration of existing app data.
 
+To rebuild just the root `catalog.json` from the generated files in `catalogs/`, run `python3 scripts/catalog.py` with the development dependencies installed. On `main`, the **Rebuild main firmware catalog** workflow runs after component or generator changes and can also be started manually in GitHub Actions. It verifies the result against the reviewed project records before committing a changed `catalog.json`.
+
 Run these commands before submitting a change.
 
 ```sh
