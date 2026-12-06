@@ -27,6 +27,10 @@ jobs:
           path: .cache/fm1-catalog
           key: third-party-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: third-party-
+      - name: Refresh The Firmware Hub and M-VAVE OPEN catalogs
+        run: |
+          python scripts/refresh_thefirmwarehub.py
+          python scripts/refresh_mvave_open.py
       - name: Inventory all upstream records before filtering
         run: python scripts/inventory.py
       - name: Generate catalog
@@ -39,9 +43,9 @@ jobs:
           key: third-party-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit catalog changes
         run: |
-          git add third-party/catalog.json third-party/inventory.jsonl
+          git add tfh/catalog.json official/mvave-open.json third-party/catalog.json third-party/inventory.jsonl
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh third-party firmware catalog'
+          git commit -m 'Refresh upstream firmware catalogs'
           git push

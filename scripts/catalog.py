@@ -18,7 +18,7 @@ def validate(catalog):
         raise ValueError("Duplicate firmware ID within a catalog")
 
 
-def combine(catalogs, *, fm1_only=False):
+def combine(catalogs):
     entries = []
     dates = []
     for catalog in catalogs:
@@ -28,8 +28,7 @@ def combine(catalogs, *, fm1_only=False):
         if stamp.tzinfo is None:
             raise ValueError("Component updated must include its timezone")
         dates.append((stamp, catalog["updated"]))
-        entries.extend(row for row in catalog["firmwares"]
-                       if not fm1_only or row["product"].startswith("FM-1_"))
+        entries.extend(catalog["firmwares"])
         if catalog.get("stock"):
             raise ValueError("Stock aggregation is not implemented; do not silently discard it")
     if not dates:
@@ -44,7 +43,7 @@ def main():
     parser.add_argument("--check", action="store_true", help="Check without writing catalog.json")
     args = parser.parse_args()
     paths = sorted((ROOT / "catalogs").glob("*.json"))
-    combined = combine([json.loads(path.read_text()) for path in paths], fm1_only=True)
+    combined = combine([json.loads(path.read_text()) for path in paths])
     target = ROOT / "catalog.json"
     if args.check:
         existing = json.loads(target.read_text())
