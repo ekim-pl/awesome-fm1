@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-06T18:47:11Z",
+  "firmwares": [
+    {
+      "id": "arbi-mpe",
+      "name": "ARBI MPE",
+      "author": "The Printer Light Studio",
+      "kind": "synth",
+      "what": "Firmware with MIDI Polyphonic Expression (MPE) support for the M-VAVE FM-1.",
+      "version": "1.0",
+      "site": "https://github.com/theprinterlightstudio-lab/MPE-Firmware",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc",
+      "product": "FM-1_900",
+      "size": 610304,
+      "sha256": "1df17a4f835c9cd2a43c2d2fd8f42dfd62b0d7920528034f6d8ada838e9c1716",
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}
