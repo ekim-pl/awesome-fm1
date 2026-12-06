@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:57:19Z",
+  "updated": "2026-12-06T22:14:34Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -56,6 +56,25 @@
       "sha256": "3980de26b60a25d5f07c835ea9f1e7c37dd1ecd7b68c62a3b3d53bd1f88b6380",
       "chip": "unknown",
       "beta": false
+    },
+    {
+      "id": "og-synth",
+      "name": "OG Synth",
+      "author": "Mike Johnson Beats",
+      "kind": "synth",
+      "what": "A multi-engine synthesizer firmware for the M-VAVE FM-1 with effects, an arpeggiator and a sequencer.",
+      "version": "2.2.0",
+      "site": "https://ogsynth.cc/",
+      "repo": "mikejohnsonbeats/OG-Synth-source",
+      "tag": "v2.2.0",
+      "asset": "810297549",
+      "pkg": null,
+      "product": "FM-1_1313020200",
+      "size": 617737,
+      "sha256": "e8024a9f2223b3011abfee73927808542c5b034b108e1bf983ad78fef58669a1",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-11-29T23:32:24Z"
     },
     {
       "id": "shrub",
