@@ -50,13 +50,15 @@ class CatalogTests(unittest.TestCase):
         self.sample["firmwares"] = []
         self.assertEqual([], catalog.combine([self.sample])["firmwares"])
 
-    def test_main_catalog_ignores_third_party_directory(self):
+    def test_main_catalog_ignores_separate_source_directories(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "catalogs").mkdir()
-            (root / "third-party").mkdir()
             (root / "catalogs" / "shrub.json").write_text(json.dumps(self.sample))
-            (root / "third-party" / "catalog.json").write_text("not a valid catalog")
+            for name in ("official/mvave-open.json", "tfh/catalog.json", "third-party/catalog.json"):
+                path = root / name
+                path.parent.mkdir()
+                path.write_text("not a valid catalog")
             with patch.object(catalog, "ROOT", root), patch("sys.argv", ["catalog.py"]):
                 catalog.main()
             self.assertEqual(json.loads((root / "catalog.json").read_text()),

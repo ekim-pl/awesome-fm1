@@ -127,7 +127,12 @@ class RepositoryTests(unittest.TestCase):
         repository.export_legacy(self.index, check=True)
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            repository.export_legacy(self.index, root=root)
+            for name in ('config/repository.json', 'official/mvave-open.json', 'tfh/catalog.json'):
+                path = root / name
+                path.parent.mkdir()
+                path.write_bytes((repository.ROOT / name).read_bytes())
+            (root / 'projects').symlink_to(repository.ROOT / 'projects', target_is_directory=True)
+            repository.export_legacy(repository.build_index(root), root=root)
             for name in ('catalog.json', 'catalogs/choralroot.json', 'catalogs/shrub.json', 'catalogs/sloop.json'):
                 self.assertEqual(repository.read(root / name), repository.read(repository.ROOT / name))
 
