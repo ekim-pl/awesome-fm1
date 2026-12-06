@@ -1,0 +1,52 @@
+{
+  "id": "jazzy",
+  "name": "JAZZY",
+  "author": "Jazzy Rhythmer",
+  "summary": "A multi-engine synthesizer and drum firmware for the M-VAVE FM-1.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://jazzyrhythmer.github.io/jazzy/"
+  },
+  "updated": "2026-12-06T22:20:12Z",
+  "recommended": {
+    "release": "v0.1.0-beta.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.1.0-beta.1",
+      "version": "0.1.0-beta.1",
+      "channel": "beta",
+      "publishedAt": "2026-11-09T01:51:17Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/jazzy/releases/download/v0.1.0-beta.1/JAZZY-0.1.0-beta.1.fwsc",
+          "size": 909949,
+          "sha256": "bc2a97219635380ac8e4fd28bc471dd7a8cf088fe8cab26d84ee6a9902f652fd",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/jazzy",
+            "tag": "v0.1.0-beta.1",
+            "assetId": "725861706"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/jazzy/releases/tag/v0.1.0-beta.1",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

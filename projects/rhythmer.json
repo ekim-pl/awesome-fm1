@@ -1,0 +1,184 @@
+{
+  "id": "rhythmer",
+  "name": "Rhythmer",
+  "author": "Jazzy Rhythmer",
+  "summary": "A groovebox firmware with up to six assignable tracks for the M-VAVE FM-1.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://jazzyrhythmer.github.io/rhythmer/"
+  },
+  "updated": "2026-12-06T22:20:12Z",
+  "recommended": {
+    "release": "v0.1.2-dev1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.1.0-beta.1",
+      "version": "0.1.0-beta.1",
+      "channel": "beta",
+      "publishedAt": "2026-11-06T13:00:07Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.0-beta.1/Rhythmer.fwsc",
+          "size": 828065,
+          "sha256": "3d4e86553d1e32be88de832ec70398575d7438857ef53edd62b57b8da36dfc9a",
+          "product": "FM-1_748001",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/rhythmer",
+            "tag": "v0.1.0-beta.1",
+            "assetId": "717188190"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/rhythmer/releases/tag/v0.1.0-beta.1",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.1.0-beta.2",
+      "version": "0.1.0-beta.2",
+      "channel": "beta",
+      "publishedAt": "2026-11-06T16:24:21Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.0-beta.2/Rhythmer.fwsc",
+          "size": 828065,
+          "sha256": "976d7cc2d3698a458424bdd83b0eb070ce8ce628a9059b41386ad0dd64ad97a6",
+          "product": "FM-1_748001",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/rhythmer",
+            "tag": "v0.1.0-beta.2",
+            "assetId": "717760803"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/rhythmer/releases/tag/v0.1.0-beta.2",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.1.1-beta3",
+      "version": "0.1.1-beta3",
+      "channel": "beta",
+      "publishedAt": "2026-11-07T12:07:11Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.1-beta3/Rhythmer-v0.1.1-beta3.fwsc",
+          "size": 828061,
+          "sha256": "8b9d4af568135e76465ca73d20c9e544753babc1dcac60f7a0f76ebd6fa2feb1",
+          "product": "FM-1_748005",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/rhythmer",
+            "tag": "v0.1.1-beta3",
+            "assetId": "723111726"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/rhythmer/releases/tag/v0.1.1-beta3",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.1.1-beta3-build.20261108.2",
+      "version": "0.1.1-beta3-build.20261108.2",
+      "channel": "beta",
+      "publishedAt": "2026-11-07T15:51:24Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.1-beta3-build.20261108.2/Rhythmer-v0.1.1-beta3.fwsc",
+          "size": 828061,
+          "sha256": "1dd2fa25f5270529832172b3cdb4edf97f384a8dc66209bf431ebe61fc3cb16d",
+          "product": "FM-1_748005",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/rhythmer",
+            "tag": "v0.1.1-beta3-build.20261108.2",
+            "assetId": "721142218"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/rhythmer/releases/tag/v0.1.1-beta3-build.20261108.2",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.1.2-dev1",
+      "version": "0.1.2-dev1",
+      "channel": "beta",
+      "publishedAt": "2026-11-09T10:47:58Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.2-dev1/Rhythmer.fwsc",
+          "size": 828061,
+          "sha256": "e91b3976880538839fb96d3230ae0f000e8fe3355f16b6e6012176ce1f3a51ac",
+          "product": "FM-1_748023",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/rhythmer",
+            "tag": "v0.1.2-dev1",
+            "assetId": "727121656"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/rhythmer/releases/tag/v0.1.2-dev1",
+            "docs/jazzy-rhythmer-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
