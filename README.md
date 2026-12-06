@@ -60,7 +60,7 @@ FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The
 
 [third-party/catalog.json](third-party/catalog.json) is an automatically refreshed discovery list, separate from the reviewed firmware directory above. Candidate projects come from [2bbb's firmware collection](https://github.com/2bbb/fm1-firmware-collection) and the firmware section of [aroum's directory](https://github.com/aroum/fm1-custom-fw).
 
-The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/`. Its builder never reads `third-party/`, so this discovery list cannot add entries to or change the main catalog. The entries above are separately reviewed entries in the main catalog. This separation is checked by the catalog tests.
+The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/` or their exports in `catalogs/`. The standalone feeds under `official/`, `tfh/`, and `third-party/` are excluded from the build. The catalog tests check this separation.
 
 Entries are unreviewed and may describe other devices, tools, unavailable projects or works in progress. Missing metadata remains null. It does **not** satisfy the installation catalog schema; do not use it by itself to authorize downloads or flashing.
 
