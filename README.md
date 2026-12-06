@@ -48,6 +48,7 @@ See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recomme
 ## Use the catalogs
 
 - **M-VAVE OPEN:** The [daily refresh workflow](.github/workflows/third-party.yml) updates the [M-VAVE OPEN feed](https://ekim-pl.github.io/awesome-fm1/official/mvave-open.json) for FM-1 OPEN and SMK-37 Pro and Elite (OPEN and Factory) from the official workbenches. Firmware packages are hosted by M-VAVE.
+- **SMK-37 Factory V16:** The [standalone V16 feed](official/smk37-stock.json) contains the factory packages for SMK-37 Pro and Elite.
 - **The Firmware Hub:** The [daily refresh workflow](.github/workflows/third-party.yml) publishes an unchanged [snapshot of the source catalog](https://ekim-pl.github.io/awesome-fm1/tfh/catalog.json). Resolve relative URLs against the original host. Firmware list by [The Firmware Hub](https://thefirmwarehub.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The makers retain rights to their descriptions and artwork.
 
 - **Combined catalog:** subscribe to one feed for FM-1, SMK-37 Pro and SMK-37 Elite via [GitHub Pages](https://ekim-pl.github.io/awesome-fm1/catalog.json) or [raw GitHub](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json).

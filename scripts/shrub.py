@@ -1,5 +1,6 @@
 """Prepare a reviewed SHRUB catalog update from the publisher's current package."""
 import hashlib
+import re
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
@@ -70,7 +71,12 @@ def inspect(raw):
     if not 960 <= len(raw) <= MAX_PACKAGE:
         raise ValueError('Invalid package size')
     product = ''.join(chr((raw[i * 48 + 47] - i - 1) & 255) for i in range(20) if raw[i * 48 + 47] != 0x7d)
-    logical = b''.join(raw[i * 48:i * 48 + 47] for i in range(20)) + raw[960:]
+    blocks = len(raw) - int.from_bytes(decrypt(raw[:8])[4:8], 'little')
+    if (not re.fullmatch(r'(FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}', product)
+            or blocks not in ((20,) if product.startswith('FM-1_') else (20, 36))
+            or len(raw) < 48 * blocks or any(raw[i*48+47] != 125 for i in range(20, blocks))):
+        raise ValueError('Invalid package product or interleave')
+    logical = b''.join(raw[i * 48:i * 48 + 47] for i in range(blocks)) + raw[48*blocks:]
     header = decrypt(logical[:64])
     num = lambda data: int.from_bytes(data, 'little')
     count = num(header[8:10])
