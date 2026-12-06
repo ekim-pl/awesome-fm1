@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-06T19:57:19Z",
+  "firmwares": [
+    {
+      "id": "danzai-bangbang",
+      "name": "BANG BANG",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Generative groovebox with automatic song arrangement and a pattern sequencer.",
+      "version": "1.2.1",
+      "site": "https://danzaimusic.com/firmware/bangbang/",
+      "install": "https://danzaimusic.com/firmware/bangbang/install/",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-1.2.1.fwsc",
+      "product": "FM-1_900",
+      "size": 610090,
+      "sha256": "3980de26b60a25d5f07c835ea9f1e7c37dd1ecd7b68c62a3b3d53bd1f88b6380",
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

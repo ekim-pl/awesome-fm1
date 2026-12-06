@@ -1,0 +1,16 @@
+{
+  "id": "danzai-sampla",
+  "name": "SAMPLA",
+  "author": "DanZai",
+  "summary": "USB audio sampler with slicing, sequencing and song chaining.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/sampla/",
+    "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html"
+  },
+  "updated": "2026-12-06T19:57:19Z",
+  "recommended": null,
+  "releases": []
+}

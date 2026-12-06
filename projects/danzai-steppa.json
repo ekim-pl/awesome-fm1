@@ -1,0 +1,16 @@
+{
+  "id": "danzai-steppa",
+  "name": "STEPPA",
+  "author": "DanZai",
+  "summary": "Bass-music groovebox with sequencing, live performance and MIDI.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/steppa/",
+    "install": "https://danzaimusic.com/firmware/steppa/install/"
+  },
+  "updated": "2026-12-06T19:57:19Z",
+  "recommended": null,
+  "releases": []
+}

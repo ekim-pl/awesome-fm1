@@ -1,0 +1,16 @@
+{
+  "id": "danzai-super16",
+  "name": "SUPER16",
+  "author": "DanZai",
+  "summary": "Eight-track groovebox inspired by 16-bit console sound.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/super16/",
+    "install": "https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html"
+  },
+  "updated": "2026-12-06T19:57:19Z",
+  "recommended": null,
+  "releases": []
+}

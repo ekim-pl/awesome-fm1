@@ -40,6 +40,15 @@ Append one or more configured project IDs to limit the run. The importer validat
 
 The **Prepare publisher catalog updates** workflow runs daily and accepts a project ID on manual runs. It authenticates GitHub metadata requests with the Actions token and saves both `publisher-updates.patch` and `publisher-report.json` as artifacts. The workflow reports publisher failures after preserving these outputs. The PR job skips an empty patch or an existing open publisher-update PR. Set the repository Actions variable `FM1_UPDATE_PRS=true` and allow Actions to create pull requests if you want the workflow to open a review PR. GitHub requires someone with write access to approve CI runs on PRs opened with the default workflow token. [GitHub token behavior](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
 
+## Refresh DanZai installers
+
+The publisher workflow refreshes `links.install` for SAMPLA, STEPPA and INTREPID from their official product pages. The importer chooses the highest numeric version among installer links or uses the permanent `install/` URL when the page links to it alone. The publisher report records the previous and current URLs. The updated links appear in the versioned index.
+
+```sh
+.venv/bin/python scripts/import_publishers.py danzai-sampla danzai-steppa danzai-intrepid
+.venv/bin/python scripts/repository.py --check --index _site/repo/v1/index.json
+```
+
 ## Refresh discovery and GitHub Pages
 
 The [daily discovery workflow](../.github/workflows/third-party.yml) records observations from The Firmware Hub, 2bbb, aroum and the local comparison CSV in [inventory.jsonl](../third-party/inventory.jsonl). It then builds the experimental discovery feed from 2bbb and aroum. The [migration report](migration-rollout.md#inwentarz-i-pokrycie) explains how observations are matched to reviewed packages and how prior observations are retained. The discovery feed is intended for research and source review. It uses a different schema from FM-1 Flasher subscriptions.

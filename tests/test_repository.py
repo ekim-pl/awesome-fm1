@@ -28,6 +28,35 @@ class RepositoryTests(unittest.TestCase):
     def project(self, name):
         return next(row for row in self.index['projects'] if row['id'] == name)
 
+    def test_danzai_refresh_selects_latest_official_installer(self):
+        project_id = 'danzai-sampla'
+        config = {project_id: {'type': 'danzai-installer'}}
+        site = self.project(project_id)['links']['site']
+        html = b"""
+            <a href="SAMPLA-1.10-Installer.html">Install</a>
+            <a href="SAMPLA-1.9-Installer.html">Older installer</a>
+            <a href="./SAMPLA-1.10-Installer.html#install">Same installer</a>
+            <a href="https://example.com/firmware/sampla/SAMPLA-99.0-Installer.html">Mirror</a>
+        """
+        with patch.object(import_publishers, 'fetch_publisher_page', return_value=html):
+            changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
+        project, = changed
+        self.assertEqual(project['links']['install'], site + 'SAMPLA-1.10-Installer.html')
+        self.assertEqual(results[0]['status'], 'updated')
+        self.assertIsNone(project['recommended'])
+        self.assertEqual(repository.legacy_component(project)['firmwares'], [])
+
+    def test_danzai_missing_official_installer_keeps_reviewed_link(self):
+        project_id = 'danzai-intrepid'
+        original = deepcopy(self.project(project_id))
+        config = {project_id: {'type': 'danzai-installer'}}
+        html = b'<a href="https://example.com/firmware/intrepid/INTREPID-99.0-Installer.html">Install</a>'
+        with patch.object(import_publishers, 'fetch_publisher_page', return_value=html):
+            changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
+        self.assertEqual(changed, [])
+        self.assertEqual(results[0]['status'], 'rejected')
+        self.assertEqual(self.project(project_id), original)
+
     def test_github_token_stays_on_metadata_requests(self):
         requests = []
 
