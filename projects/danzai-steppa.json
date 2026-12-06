@@ -10,7 +10,15 @@
     "site": "https://danzaimusic.com/firmware/steppa/",
     "install": "https://danzaimusic.com/firmware/steppa/install/"
   },
-  "updated": "2026-12-06T19:57:19Z",
+  "updated": "2026-12-06T23:35:04Z",
   "recommended": null,
-  "releases": []
+  "releases": [],
+  "extensions": {
+    "embeddedFirmware": {
+      "version": "1.0.1",
+      "product": "FM-1_96010001",
+      "size": 614938,
+      "sha256": "00c4b2f4d4598601fcf00efda101e607ac162c3aed579e58a7a7e62c4221923a"
+    }
+  }
 }

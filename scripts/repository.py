@@ -127,7 +127,14 @@ def build_index(root=ROOT):
 def legacy_component(project):
     choice = recommended(project)
     if not choice:
-        return {'updated': project['updated'], 'firmwares': []}
+        embedded = project.get('extensions', {}).get('embeddedFirmware')
+        entries = []
+        if embedded and not any(w['sha256'] == embedded['sha256'] for w in project.get('withdrawals', [])):
+            entries.append({**embedded, 'id': project['id'], 'name': project['name'], 'author': project['author'],
+                            'kind': project['categories'][0], 'what': project['summary'],
+                            'site': project['links']['site'], 'install': project['links']['install'],
+                            'pkg': None, 'chip': 'unknown', 'beta': False})
+        return {'updated': project['updated'], 'firmwares': entries}
 
     release, artifact = choice
     github = artifact['upstream']['type'] == 'github-release'

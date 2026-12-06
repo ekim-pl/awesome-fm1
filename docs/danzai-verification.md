@@ -15,14 +15,15 @@ THE PUPPET is the publisher's default and the legacy catalog recommendation. The
 
 ## Browser installation
 
-The [SAMPLA](https://danzaimusic.com/firmware/sampla/), [SUPER16](https://danzaimusic.com/firmware/super16/), [STEPPA](https://danzaimusic.com/firmware/steppa/) and [INTREPID](https://danzaimusic.com/firmware/intrepid/) installers embed their firmware in HTML. Their project records link to those installers. An installable catalog entry requires a direct publisher-hosted FWSC URL and package inspection.
+The [SAMPLA](https://danzaimusic.com/firmware/sampla/), [SUPER16](https://danzaimusic.com/firmware/super16/), [STEPPA](https://danzaimusic.com/firmware/steppa/) and [INTREPID](https://danzaimusic.com/firmware/intrepid/) installers embed their firmware in HTML. Their catalog entries include the installer link and the verified embedded FWSC identity. The direct package field is null. SUPER16 also installs a separate sound bank through its browser installer.
 
-The following packages were decoded from the official installers without executing their JavaScript. Each passed the same FWSC checks as BANG BANG. The SAMPLA and STEPPA hashes also match the hashes embedded in their installers. INTREPID's installer metadata has no SHA-256 field.
+The following packages were decoded from the official installers without executing their JavaScript. Each passed the same FWSC checks as BANG BANG. The SAMPLA, STEPPA and SUPER16 hashes also match the hashes embedded in their installers. INTREPID's installer metadata has no SHA-256 field.
 
 | Installer | Embedded package | Product | Bytes | SHA-256 |
 | --- | --- | --- | ---: | --- |
 | [SAMPLA 1.6](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html) | `FW_B64` | `FM-1_987` | 612,225 | `7fb613e3db2a54ef2e20e3357120483e7edb23cce323feb128a84f4a1c33d855` |
 | [STEPPA 1.0.1](https://danzaimusic.com/firmware/steppa/install/) | `fw-data` | `FM-1_96010001` | 614,938 | `00c4b2f4d4598601fcf00efda101e607ac162c3aed579e58a7a7e62c4221923a` |
 | [INTREPID 1.0.1](https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html) | `meta.pkg` | `FM-1_89010001` | 616,099 | `d3d283d23f07aa2a11d3c121b081c1cc7bddd1767cd04ab10bc28e1f89369b4d` |
+| [SUPER16 1.0.2](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) | `fw-data` | `FM-1_86010002` | 614,938 | `4fcf3f1ca0523c148baad7834b16fa2ad3c9db5ba3beb40d8cb48465d3205e07` |
 
 Hardware installation and chip compatibility remain unverified for these hashes.

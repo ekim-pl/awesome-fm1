@@ -1,5 +1,6 @@
 """Prepare candidate release changes for review. Run from a clean branch."""
 import argparse
+import base64
 from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
@@ -186,6 +187,36 @@ def import_github(project, config, observed_at, proposed):
         select_release(project, latest)
 
 
+def inspect_installer(html, project_id):
+    # Read only the firmware field. Installers may also contain stock and sound banks.
+    meta_start = re.search(r'\bconst\s+meta\s*=\s*', html)
+    if not meta_start:
+        raise ValueError('Missing installer metadata')
+    meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
+    if project_id == 'danzai-intrepid':
+        prefix = 'data:application/octet-stream;base64,'
+        if not meta['pkg'].startswith(prefix):
+            raise ValueError('Expected embedded INTREPID package')
+        encoded = meta['pkg'][len(prefix):]
+    else:
+        pattern = (r'\bconst\s+FW_B64\s*=\s*"([^"]+)"' if project_id == 'danzai-sampla'
+                   else r'<script\b[^>]*\bid="fw-data"[^>]*>([^<]+)</script>')
+        matches = re.findall(pattern, html)
+        if len(matches) != 1:
+            raise ValueError('Expected exactly one embedded firmware field')
+        encoded, = matches
+    raw = base64.b64decode(''.join(encoded.split()), validate=True)
+    product = shrub.inspect(raw)
+    digest = hashlib.sha256(raw).hexdigest()
+    if product != meta['product'] or not re.fullmatch(r'FM-1_[0-9]+', product):
+        raise ValueError('Installer product differs from FWSC identity')
+    if 'sha256' in meta and digest != meta['sha256']:
+        raise ValueError('Installer firmware SHA-256 mismatch')
+    if not re.fullmatch(r'[0-9]+(?:\.[0-9]+)+', meta['version']):
+        raise ValueError('Unexpected installer version')
+    return {'version': meta['version'], 'product': product, 'size': len(raw), 'sha256': digest}, raw
+
+
 def import_danzai_installer(project, observed_at, proposed):
     site = project['links']['site']
     hosts = {'danzaimusic.com'}
@@ -225,9 +256,20 @@ def import_danzai_installer(project, observed_at, proposed):
     if len(matches) != 1:
         raise ValueError('Multiple links for the latest DanZai installer')
     url, = matches
-    if latest:
-        proposed.append('.'.join(map(str, latest)))
-    if url != project['links'].get('install'):
+    html = fetch_publisher_page(url, hosts, 20 * 1024 * 1024, 'text/html')
+    metadata, _ = inspect_installer(html.decode('utf-8'), project['id'])
+    version = tuple(map(int, metadata['version'].split('.')))
+    if latest and latest != version:
+        raise ValueError('Installer version differs from the version in the URL')
+    previous = project.get('extensions', {}).get('embeddedFirmware')
+    if previous:
+        if version < tuple(map(int, previous['version'].split('.'))):
+            raise ValueError('Installer version went backwards')
+        if previous['version'] == metadata['version'] and previous != metadata:
+            raise ValueError('Reviewed embedded firmware changed within the same version')
+    proposed.append(metadata['version'])
+    if previous != metadata or url != project['links'].get('install'):
+        project.setdefault('extensions', {})['embeddedFirmware'] = metadata
         project['links']['install'] = url
         project['updated'] = max(project['updated'], observed_at)
 
@@ -273,7 +315,8 @@ def prepare(index, config, selected, observed_at):
             continue
         result['status'] = 'updated' if project != original else 'current'
         if settings['type'] == 'danzai-installer':
-            result.update(previousInstaller=original['links'].get('install'),
+            previous = original.get('extensions', {}).get('embeddedFirmware', {})
+            result.update(previousVersion=previous.get('version'), previousInstaller=original['links'].get('install'),
                           installer=project['links']['install'])
         else:
             release, artifact = repository.recommended(project)
