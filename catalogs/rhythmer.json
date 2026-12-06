@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-06T22:20:12Z",
+  "firmwares": [
+    {
+      "id": "rhythmer",
+      "name": "Rhythmer",
+      "author": "Jazzy Rhythmer",
+      "kind": "groove",
+      "what": "A groovebox firmware with up to six assignable tracks for the M-VAVE FM-1.",
+      "version": "0.1.2-dev1",
+      "site": "https://jazzyrhythmer.github.io/rhythmer/",
+      "repo": "jazzyrhythmer/rhythmer",
+      "tag": "v0.1.2-dev1",
+      "asset": "727121656",
+      "pkg": null,
+      "product": "FM-1_748023",
+      "size": 828061,
+      "sha256": "e91b3976880538839fb96d3230ae0f000e8fe3355f16b6e6012176ce1f3a51ac",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-11-09T10:47:58Z"
+    }
+  ]
+}

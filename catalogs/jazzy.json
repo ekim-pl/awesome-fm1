@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-06T22:20:12Z",
+  "firmwares": [
+    {
+      "id": "jazzy",
+      "name": "JAZZY",
+      "author": "Jazzy Rhythmer",
+      "kind": "synth",
+      "what": "A multi-engine synthesizer and drum firmware for the M-VAVE FM-1.",
+      "version": "0.1.0-beta.1",
+      "site": "https://jazzyrhythmer.github.io/jazzy/",
+      "repo": "jazzyrhythmer/jazzy",
+      "tag": "v0.1.0-beta.1",
+      "asset": "725861706",
+      "pkg": null,
+      "product": "FM-1_900",
+      "size": 909949,
+      "sha256": "bc2a97219635380ac8e4fd28bc471dd7a8cf088fe8cab26d84ee6a9902f652fd",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-11-09T01:51:17Z"
+    }
+  ]
+}
