@@ -1,0 +1,48 @@
+{
+  "id": "arbi-mpe",
+  "name": "ARBI MPE",
+  "author": "The Printer Light Studio",
+  "summary": "Firmware with MIDI Polyphonic Expression (MPE) support for the M-VAVE FM-1.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/theprinterlightstudio-lab/MPE-Firmware"
+  },
+  "updated": "2026-12-06T18:47:11Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc",
+          "size": 610304,
+          "sha256": "1df17a4f835c9cd2a43c2d2fd8f42dfd62b0d7920528034f6d8ada838e9c1716",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct",
+            "commit": "a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/theprinterlightstudio-lab/MPE-Firmware/blob/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/README.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T18:47:11Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

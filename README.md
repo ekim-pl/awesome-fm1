@@ -31,16 +31,17 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Catalog](catalogs/shrub.json) · [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
 | FM-1 | [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1), chord instrument | Quixotic7 | [Catalog](catalogs/choralroot.json) · [Verification history](docs/choralroot-verification.md) |
+| FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Catalog](catalogs/arbi-mpe.json) · [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
 
-See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for all five entries. Hardware installation remains untested.
+See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
 
 ## Use the catalogs
 
 - **FM-1:** subscribe to the [combined JSON endpoint](https://ekim-pl.github.io/awesome-fm1/catalog.json) or choose individual catalogs for [SHRUB](https://ekim-pl.github.io/awesome-fm1/catalogs/shrub.json), [SLOOP](https://ekim-pl.github.io/awesome-fm1/catalogs/sloop.json) and [ChoralRoot](https://ekim-pl.github.io/awesome-fm1/catalogs/choralroot.json). Using the combined feed alongside an individual FM-1 feed duplicates its offers. The [raw GitHub endpoint](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json) is also supported.
 - **SMK-37:** use the standalone endpoint for [Pro](https://ekim-pl.github.io/awesome-fm1/catalogs/snoop37-pro.json) or [Elite](https://ekim-pl.github.io/awesome-fm1/catalogs/snoop37-elite.json). Each model has its own package identity. Check the [tested Flasher behavior](docs/migration-rollout.md#zgodność-flashera) for download and install-policy results.
-- **Versioned repository:** the [unsigned index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) contains all five records and their release histories. Signed snapshots require [publisher configuration](docs/firmware-repository.md#publish-a-signed-repository).
+- **Versioned repository:** the [unsigned index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) contains all project records and their release histories. Signed snapshots require [publisher configuration](docs/firmware-repository.md#publish-a-signed-repository).
 
 FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The Hub is enabled by default and Awesome FM-1 is opt-in. The app also supports custom JSON subscriptions. Unknown hardware compatibility remains subject to the app’s installation policy.
 
