@@ -1,0 +1,52 @@
+{
+  "id": "og-synth",
+  "name": "OG Synth",
+  "author": "Mike Johnson Beats",
+  "summary": "A multi-engine synthesizer firmware for the M-VAVE FM-1 with effects, an arpeggiator and a sequencer.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://ogsynth.cc/"
+  },
+  "updated": "2026-12-06T22:14:34Z",
+  "recommended": {
+    "release": "v2.2.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v2.2.0",
+      "version": "2.2.0",
+      "channel": "stable",
+      "publishedAt": "2026-11-29T23:32:24Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/mikejohnsonbeats/OG-Synth-source/releases/download/v2.2.0/ogs-2.2.0.fwsc",
+          "size": 617737,
+          "sha256": "e8024a9f2223b3011abfee73927808542c5b034b108e1bf983ad78fef58669a1",
+          "product": "FM-1_1313020200",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "mikejohnsonbeats/OG-Synth-source",
+            "tag": "v2.2.0",
+            "assetId": "810297549"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/mikejohnsonbeats/OG-Synth-source/releases/tag/v2.2.0",
+            "docs/og-synth-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-06T22:14:34Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
