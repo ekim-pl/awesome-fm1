@@ -316,6 +316,51 @@ def import_exs_mt4(project, observed_at, proposed):
     select_release(project, release)
 
 
+def import_baudgirl(project, observed_at, proposed):
+    site = project['links']['install']
+    hosts = {'baudgirl.com'}
+    html = fetch_publisher_page(site, hosts, 1024 * 1024, 'text/html').decode()
+    manifests = re.findall(r'<script\b[^>]*\sid="fi-releases"[^>]*>(.*?)</script>', html, re.S)
+    if len(manifests) != 1:
+        raise ValueError('Expected one Baud Girl release manifest')
+    current = [row for row in json.loads(manifests[0]) if row['current'] is True]
+    if len(current) != 1:
+        raise ValueError('Expected one current Baud Girl release')
+    row, = current
+    device, prefix = {'baudgirl-fm1-va': ('fm1', 'FM-1'),
+                      'baudgirl-smk37-va': ('smk37', 'SMK-37+VA')}[project['id']]
+    product = row['version']
+    if (row['device'] != device or not re.fullmatch(re.escape(prefix) + r'_[0-9]+', product)
+            or int(product.split('_')[1]) != row['n'] or type(row['beta']) is not bool):
+        raise ValueError('Unexpected device or version in Baud Girl manifest')
+    version = str(row['n'])
+    proposed.append(version)
+    url = urljoin(site, row['file'])
+    if not urlsplit(url).path.endswith('.fwsc'):
+        raise ValueError('Expected a direct FWSC link')
+    raw = fetch_publisher_page(url, hosts, shrub.MAX_PACKAGE, 'application/octet-stream')
+    artifact = inspect_artifact(raw, {'id': 'default', 'product': product}, url, {'type': 'direct'},
+                                [site], observed_at, mutable=False)
+    if artifact['sha256'] != row['sha256']:
+        raise ValueError('Baud Girl package SHA-256 differs from the release manifest')
+    channel = 'beta' if row['beta'] else 'stable'
+    published = row['date'] + 'T00:00:00Z'
+    choice = repository.recommended(project)
+    if choice:
+        previous, reviewed = choice
+        if int(previous['version']) > row['n']:
+            raise ValueError('Baud Girl current version went backwards')
+        if previous['version'] == version:
+            verify_same_asset(reviewed, artifact)
+            if (previous['channel'], previous['publishedAt']) != (channel, published):
+                raise ValueError('Reviewed Baud Girl release metadata changed')
+            return
+    release = {'id': product, 'version': version, 'channel': channel,
+               'publishedAt': published, 'artifacts': [artifact]}
+    add_release(project, release)
+    select_release(project, release)
+
+
 def prepare(index, config, selected, observed_at):
     missing = selected - {project['id'] for project in index['projects']}
     if missing:
@@ -338,7 +383,9 @@ def prepare(index, config, selected, observed_at):
             continue
         project = deepcopy(original)
         try:
-            if settings['type'] == 'shrub':
+            if settings['type'] == 'baudgirl':
+                import_baudgirl(project, observed_at, proposed)
+            elif settings['type'] == 'shrub':
                 import_shrub(project, observed_at, proposed)
             elif settings['type'] == 'exs-mt4':
                 import_exs_mt4(project, observed_at, proposed)

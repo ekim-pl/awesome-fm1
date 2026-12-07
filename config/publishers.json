@@ -43,5 +43,11 @@
     "type": "github-release",
     "repository": "genkigenki/sloop-fm1",
     "assetTemplate": "snoop37-elite.fwsc"
+  },
+  "baudgirl-fm1-va": {
+    "type": "baudgirl"
+  },
+  "baudgirl-smk37-va": {
+    "type": "baudgirl"
   }
 }
