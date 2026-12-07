@@ -1,4 +1,5 @@
 from copy import deepcopy
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -134,6 +135,55 @@ class ImportBatchTests(unittest.TestCase):
         self.assertIn('bad FWSC CRC', results[0]['reason'])
         self.assertEqual(results[1]['proposedVersion'], '9.99')
         importer.repository.validate(index)
+
+
+class ExsMt4ImporterTests(unittest.TestCase):
+    def test_publisher_update_preserves_release_history_and_rejects_bad_hash(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        self.addCleanup(sys.path.remove, str(ROOT / 'scripts'))
+        import import_publishers as importer
+
+        config = importer.repository.read(ROOT / 'config/publishers.json')
+        project_id = 'exs-mt4'
+        now = '2099-01-01T00:00:00Z'
+        package = bytes(960)
+        digest = hashlib.sha256(package).hexdigest()
+
+        for build, payload, reason in [
+            (7729, package, None),
+            (7729, b'bad package', 'SHA-256 does not match'),
+            (7727, package, 'went backwards'),
+            (7728, package, 'Reviewed release asset changed'),
+        ]:
+            with self.subTest(build=build, reason=reason):
+                index = importer.repository.build_index()
+                original = deepcopy(index)
+                html = (b'<title>EXS/MT4 V1.0 GOLD / Exsiderurgica</title>'
+                        b'<script type="module" src="./flash.mjs?v=new"></script>')
+                script = (f"const SHA='{digest}';\n"
+                          f"const NAME='EXS_MT4_P{build}_V1_GOLD.fwsc';").encode()
+                responses = {'.fwsc': payload, '/': html, '?v=new': script}
+
+                def fetch(url, hosts, limit, accept):
+                    return next(data for ending, data in responses.items() if url.endswith(ending))
+
+                with patch.object(importer, 'fetch_publisher_page', side_effect=fetch), \
+                        patch.object(importer.shrub, 'inspect', return_value='FM-1_928'):
+                    changed, results = importer.prepare(index, config, {project_id}, now)
+
+                if reason is None:
+                    self.assertEqual(results[0]['status'], 'updated', results[0])
+                    project, = changed
+                    self.assertEqual([release['id'] for release in project['releases']],
+                                     ['v1.0-p7728', 'v1.0-p7729'])
+                    release, artifact = importer.repository.recommended(project)
+                    self.assertEqual(release['id'], 'v1.0-p7729')
+                    self.assertEqual(artifact['sha256'], digest)
+                else:
+                    self.assertEqual(results[0]['status'], 'rejected', results[0])
+                    self.assertIn(reason, results[0]['reason'])
+                    self.assertEqual(changed, [])
+                    self.assertEqual(index, original)
 
 
 class WorkflowTests(unittest.TestCase):

@@ -1,0 +1,49 @@
+{
+  "id": "exs-mt4",
+  "name": "EXS/MT4",
+  "author": "Exsiderurgica",
+  "summary": "A generative groovebox for the M-VAVE FM-1 with four synth and drum voices, each with a Turing Machine and step sequencer.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/"
+  },
+  "updated": "2026-12-07T00:06:21Z",
+  "recommended": {
+    "release": "v1.0-p7728",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0-p7728",
+      "version": "1.0",
+      "channel": "stable",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/EXS_MT4_P7728_V1_GOLD.fwsc",
+          "size": 610201,
+          "sha256": "71b05693c5b6f71e46a3087843277b1ef3cf111c62df44dbde03145206fe85b7",
+          "product": "FM-1_928",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "https://exsiderurgica.github.io/turing-groovebox-site/mt4/#flash",
+            "https://exsiderurgica.github.io/turing-groovebox-site/mt4/flash.mjs?v=p7728-v1-model928",
+            "docs/exs-mt4-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-07T00:06:21Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

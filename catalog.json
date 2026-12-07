@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:35:04Z",
+  "updated": "2026-12-07T00:06:21Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -118,6 +118,24 @@
       "site": "https://danzaimusic.com/firmware/super16/",
       "install": "https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html",
       "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "id": "exs-mt4",
+      "name": "EXS/MT4",
+      "author": "Exsiderurgica",
+      "kind": "groove",
+      "what": "A generative groovebox for the M-VAVE FM-1 with four synth and drum voices, each with a Turing Machine and step sequencer.",
+      "version": "1.0",
+      "site": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/EXS_MT4_P7728_V1_GOLD.fwsc",
+      "product": "FM-1_928",
+      "size": 610201,
+      "sha256": "71b05693c5b6f71e46a3087843277b1ef3cf111c62df44dbde03145206fe85b7",
       "chip": "unknown",
       "beta": false
     },

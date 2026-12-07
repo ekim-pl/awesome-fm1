@@ -17,6 +17,9 @@
   "danzai-super16": {
     "type": "danzai-installer"
   },
+  "exs-mt4": {
+    "type": "exs-mt4"
+  },
   "og-synth": {
     "type": "github-release",
     "repository": "mikejohnsonbeats/OG-Synth-source",
