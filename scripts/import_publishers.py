@@ -274,6 +274,48 @@ def import_danzai_installer(project, observed_at, proposed):
         project['updated'] = max(project['updated'], observed_at)
 
 
+def import_exs_mt4(project, observed_at, proposed):
+    site = 'https://exsiderurgica.github.io/turing-groovebox-site/mt4/'
+    hosts = {'exsiderurgica.github.io'}
+    html = fetch_publisher_page(site, hosts, 1024 * 1024, 'text/html').decode('utf-8')
+    version_match = re.search(r'<title>EXS/MT4 V([0-9]+(?:\.[0-9]+)+) GOLD\s*/', html)
+    scripts = re.findall(r"""<script\b[^>]*\ssrc=["'](\./flash\.mjs(?:\?[\w.=-]+)?)["']""", html)
+    if not version_match or len(scripts) != 1:
+        raise ValueError('EXS/MT4 GOLD version or installer script not found')
+    version = version_match[1]
+    script_url = urljoin(site, scripts[0])
+    script = fetch_publisher_page(script_url, hosts, 1024 * 1024, 'text/javascript').decode('utf-8')
+    package = re.search(
+        r"""^\s*const NAME\s*=\s*['"](EXS_MT4_P([0-9]+)_V[0-9]+(?:\.[0-9]+)*_GOLD\.fwsc)['"]\s*;""",
+        script, re.MULTILINE,
+    )
+    digest = re.search(r"""^\s*const SHA\s*=\s*['"]([0-9a-f]{64})['"]\s*;""", script, re.MULTILINE)
+    if not package or not digest:
+        raise ValueError('EXS/MT4 installer package name or SHA-256 not found')
+
+    release_id = f'v{version}-p{package[2]}'
+    proposed.append(version)
+    previous, current = repository.recommended(project)
+    if release_id != previous['id']:
+        previous_build = int(previous['id'].rsplit('-p', 1)[1])
+        previous_version = tuple(map(int, previous['version'].split('.')))
+        if int(package[2]) <= previous_build or tuple(map(int, version.split('.'))) < previous_version:
+            raise ValueError('EXS/MT4 release version or build went backwards or reused an existing build')
+
+    url = urljoin(site, package[1])
+    raw = fetch_publisher_page(url, hosts, shrub.MAX_PACKAGE, 'application/octet-stream')
+    if hashlib.sha256(raw).hexdigest() != digest[1]:
+        raise ValueError('EXS/MT4 package SHA-256 does not match the installer')
+    artifact = inspect_artifact(raw, current, url, {'type': 'direct'},
+                                [site, script_url], observed_at, mutable=True)
+    if release_id == previous['id']:
+        verify_same_asset(current, artifact)
+        return
+    release = {'id': release_id, 'version': version, 'channel': 'stable', 'artifacts': [artifact]}
+    add_release(project, release)
+    select_release(project, release)
+
+
 def prepare(index, config, selected, observed_at):
     missing = selected - {project['id'] for project in index['projects']}
     if missing:
@@ -298,6 +340,8 @@ def prepare(index, config, selected, observed_at):
         try:
             if settings['type'] == 'shrub':
                 import_shrub(project, observed_at, proposed)
+            elif settings['type'] == 'exs-mt4':
+                import_exs_mt4(project, observed_at, proposed)
             elif settings['type'] == 'github-release':
                 import_github(project, settings, observed_at, proposed)
             elif settings['type'] == 'danzai-installer':
