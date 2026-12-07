@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-07T01:15:14Z",
+  "firmwares": [
+    {
+      "id": "baudgirl-smk37-va",
+      "name": "SMK-37+VA",
+      "author": "Baud Girl",
+      "kind": "synth",
+      "what": "Virtual Analog and 8-Bit synth engines for the SMK-37.",
+      "version": "102",
+      "site": "https://baudgirl.com/work/SMK-37+VA",
+      "install": "https://baudgirl.com/work/SMK-37+VA/install",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://baudgirl.com/fm1/firmware/SMK-37+VA-102.fwsc",
+      "product": "SMK-37+VA_102",
+      "size": 859716,
+      "sha256": "01f7283b951d7a00ad54d00da6099b247085c87668d2be72519dc395ab9f83e4",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-10-19T00:00:00Z"
+    }
+  ]
+}

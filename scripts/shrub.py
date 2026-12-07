@@ -72,7 +72,7 @@ def inspect(raw):
         raise ValueError('Invalid package size')
     product = ''.join(chr((raw[i * 48 + 47] - i - 1) & 255) for i in range(20) if raw[i * 48 + 47] != 0x7d)
     blocks = len(raw) - int.from_bytes(decrypt(raw[:8])[4:8], 'little')
-    if (not re.fullmatch(r'(FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}', product)
+    if (not re.fullmatch(r'(FM-1|SMK-37 Pro|SMK-37 Elite|SMK-37\+VA)_[0-9]{1,16}', product)
             or blocks not in ((20,) if product.startswith('FM-1_') else (20, 36))
             or len(raw) < 48 * blocks or any(raw[i*48+47] != 125 for i in range(20, blocks))):
         raise ValueError('Invalid package product or interleave')

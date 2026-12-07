@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:06:21Z",
+  "updated": "2026-12-07T01:15:15Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -18,6 +18,46 @@
       "sha256": "1df17a4f835c9cd2a43c2d2fd8f42dfd62b0d7920528034f6d8ada838e9c1716",
       "chip": "unknown",
       "beta": false
+    },
+    {
+      "id": "baudgirl-fm1-va",
+      "name": "FM-1+VA",
+      "author": "Baud Girl",
+      "kind": "synth",
+      "what": "Virtual Analog and 8-Bit synth engines for the FM-1.",
+      "version": "102",
+      "site": "https://baudgirl.com/work/FM-1+VA",
+      "install": "https://baudgirl.com/work/FM-1+VA/install",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://baudgirl.com/fm1/firmware/FM-1+VA-102.fwsc",
+      "product": "FM-1_102",
+      "size": 859700,
+      "sha256": "7b169a69b30570581d0ebc7b44851e3e08898d2956ade155363bcf18fac5c348",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-10-19T00:00:00Z"
+    },
+    {
+      "id": "baudgirl-smk37-va",
+      "name": "SMK-37+VA",
+      "author": "Baud Girl",
+      "kind": "synth",
+      "what": "Virtual Analog and 8-Bit synth engines for the SMK-37.",
+      "version": "102",
+      "site": "https://baudgirl.com/work/SMK-37+VA",
+      "install": "https://baudgirl.com/work/SMK-37+VA/install",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://baudgirl.com/fm1/firmware/SMK-37+VA-102.fwsc",
+      "product": "SMK-37+VA_102",
+      "size": 859716,
+      "sha256": "01f7283b951d7a00ad54d00da6099b247085c87668d2be72519dc395ab9f83e4",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-10-19T00:00:00Z"
     },
     {
       "id": "choralroot",

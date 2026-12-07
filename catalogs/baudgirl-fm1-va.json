@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-07T01:15:15Z",
+  "firmwares": [
+    {
+      "id": "baudgirl-fm1-va",
+      "name": "FM-1+VA",
+      "author": "Baud Girl",
+      "kind": "synth",
+      "what": "Virtual Analog and 8-Bit synth engines for the FM-1.",
+      "version": "102",
+      "site": "https://baudgirl.com/work/FM-1+VA",
+      "install": "https://baudgirl.com/work/FM-1+VA/install",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://baudgirl.com/fm1/firmware/FM-1+VA-102.fwsc",
+      "product": "FM-1_102",
+      "size": 859700,
+      "sha256": "7b169a69b30570581d0ebc7b44851e3e08898d2956ade155363bcf18fac5c348",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-10-19T00:00:00Z"
+    }
+  ]
+}
