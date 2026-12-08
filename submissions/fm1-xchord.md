@@ -8,7 +8,7 @@
   - Repository: https://github.com/xrcstrecords/fm1-xchord
   - Release: https://github.com/xrcstrecords/fm1-xchord/releases/tag/v0.4.3 (assets `xchord-0.4.3.fwsc`, `xchord.dock`, `SHA256SUMS`)
 - Release / version (if known): 0.4.3 (beta)
-- FM-1 compatibility evidence (or "unknown"): Tested in the FM-1 emulator (fm1-emu), standalone and inside fm1-dock 1.0.1. Not yet tested on hardware. Saves need the original flash chip (JEDEC 856014).
+- FM-1 compatibility evidence (or "unknown"): Tested on a real FM-1 and in the FM-1 emulator (fm1-emu), standalone and inside fm1-dock 1.0.1. Saves need the original flash chip (JEDEC 856014).
 - Your relationship to the project (author, user, or other): author
 - Additional notes (beta status, license, installation docs, etc.):
   - License: GPL-3.0-only.
