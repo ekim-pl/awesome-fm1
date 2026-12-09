@@ -52,7 +52,7 @@ def firmware(entry_id, name, site, manifest, product_prefix, *, factory=False):
         version = 'V' + product.rsplit('_', 1)[1]
     return {
         'id': entry_id, 'name': name, 'author': 'M-VAVE', 'version': version,
-        'sha256': digest, 'product': product, 'chip': 'unknown', 'kind': 'synth',
+        'sha256': digest, 'product': product, 'chip': 'unknown', 'kind': ['synth', 'stock'],
         'site': site, 'pkg': package,
     }
 

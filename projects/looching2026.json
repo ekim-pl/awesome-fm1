@@ -1,0 +1,54 @@
+{
+  "id": "looching2026",
+  "name": "Looching 2026",
+  "author": "R. Luke DuBois and Brad Garton",
+  "summary": "A four-voice wavetable drone generator based on the 1991 NeXT instrument.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/rev3rend/looching2026",
+    "install": "https://rev3rend.github.io/looching2026/webapp/installer/"
+  },
+  "updated": "2026-12-09T19:09:13Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-11-26T05:37:45Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/looching2026/releases/download/v1.0/looching2026-1.0.fwsc",
+          "size": 610086,
+          "sha256": "59a59033a651c9a19375c2055eea16eba2abde740a8a47387d4f8875fa231d14",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/looching2026",
+            "tag": "v1.0",
+            "assetId": "794482631"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/looching2026/releases/tag/v1.0",
+            "https://github.com/rev3rend/looching2026/releases/download/v1.0/SHA256SUMS",
+            "https://idmnyu.github.io/audiolab/fm1.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T19:09:13Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

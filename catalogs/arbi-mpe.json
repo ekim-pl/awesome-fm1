@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:47:11Z",
+  "updated": "2026-12-09T18:40:29Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -12,10 +12,10 @@
       "repo": null,
       "tag": null,
       "asset": null,
-      "pkg": "https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc",
+      "pkg": "https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc",
       "product": "FM-1_900",
       "size": 610304,
-      "sha256": "1df17a4f835c9cd2a43c2d2fd8f42dfd62b0d7920528034f6d8ada838e9c1716",
+      "sha256": "a85615fb6404d113782f74bc926c9cc2ed4fbe43d343af22142536b9c25d9f23",
       "chip": "unknown",
       "beta": false
     }

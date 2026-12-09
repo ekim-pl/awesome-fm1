@@ -196,6 +196,8 @@ def aggregate(collection, hub, aroum, skipped, resolutions, updated):
         resolution = resolutions.get(repo)
         if resolution:
             entry["catalog_meta"]["repository_http_status"] = resolution["status"]
+            if resolution["status"] in (404, 410):
+                entry["active"] = False
         if len(variants) > 1:
             entry["variants"] = variants
         entries.append(entry)
@@ -290,6 +292,10 @@ def clean_catalog(catalog, hub, exclude_hub=False, unique_code=False, unique_nam
             removed.extend({"repo": r["repo"], "reason": "same_name",
                             "kept": preferred["repo"], "name": r["name"]}
                            for r in group if r is not preferred)
+    inactive = {row["repo"] for row in rows if row.get("active") is False}
+    for record in removed:
+        if record["repo"] in inactive:
+            record["active"] = False
     catalog["firmwares"] = sorted(remaining, key=lambda r: r["repo"])
     catalog["aggregation"]["cleanup"] = {
         "exclude_hub": exclude_hub, "unique_code": unique_code, "unique_names": unique_names,

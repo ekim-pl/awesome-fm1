@@ -30,11 +30,18 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | --- | --- | --- | --- |
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Catalog](catalogs/shrub.json) · [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
+| FM-1 | [Solinaesque](https://github.com/rev3rend/solinaesque) | R. Luke DuBois | [Catalog](catalogs/solinaesque.json) · [Browser installer](https://rev3rend.github.io/solinaesque/webapp/installer/) |
+| FM-1 | [Looching 2026](https://github.com/rev3rend/looching2026) | R. Luke DuBois and Brad Garton | [Catalog](catalogs/looching2026.json) · [Browser installer](https://rev3rend.github.io/looching2026/webapp/installer/) |
+| FM-1 | [Percolator](https://github.com/rev3rend/percolator) | R. Luke DuBois | [Catalog](catalogs/percolator.json) · [Browser installer](https://rev3rend.github.io/percolator/webapp/installer/) |
+| FM-1 | [Blue Vocoder](https://github.com/rev3rend/bluevocoder) | R. Luke DuBois | [Catalog](catalogs/bluevocoder.json) · [Browser installer](https://rev3rend.github.io/bluevocoder/webapp/installer/) |
+| FM-1 | [Wavegrains](https://github.com/rev3rend/wavegrains) | R. Luke DuBois | [Catalog](catalogs/wavegrains.json) · [Browser installer](https://rev3rend.github.io/wavegrains/webapp/installer/) |
+| FM-1 | [Thirteen](https://github.com/hansteg/thirteenedo) | Hans Tammen | [Catalog](catalogs/thirteen.json) · [Browser installer](https://hansteg.github.io/thirteenedo/webapp/installer/) |
+| FM-1 | [CLATTER Pocket](https://github.com/clickysteve/clatter-pocket), generative drum machine and sequencer | allmyfriendsaresynths | [Catalog](catalogs/clatter-pocket.json) · [GitHub Releases](https://github.com/clickysteve/clatter-pocket/releases) |
 | FM-1 | [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1), chord instrument | Quixotic7 | [Catalog](catalogs/choralroot.json) · [Verification history](docs/choralroot-verification.md) |
 | FM-1 | [Rhythmer](https://jazzyrhythmer.github.io/rhythmer/), groovebox | Jazzy Rhythmer | [Catalog](catalogs/rhythmer.json) · [GitHub Releases](https://github.com/jazzyrhythmer/rhythmer/releases) · [Verification](docs/jazzy-rhythmer-verification.md) |
 | FM-1 | [JAZZY](https://jazzyrhythmer.github.io/jazzy/), multi-engine synthesizer and drum firmware | Jazzy Rhythmer | [Catalog](catalogs/jazzy.json) · [GitHub Releases](https://github.com/jazzyrhythmer/jazzy/releases) · [Verification](docs/jazzy-rhythmer-verification.md) |
 | FM-1 | [OG Synth](https://ogsynth.cc/), multi-engine synthesizer | Mike Johnson Beats | [Catalog](catalogs/og-synth.json) · [Verification](docs/og-synth-verification.md) |
-| FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Catalog](catalogs/arbi-mpe.json) · [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/a39fd7ab9081ecff9a8515c8bd1f8efb3d8af292/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
+| FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Catalog](catalogs/arbi-mpe.json) · [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
 | FM-1 | [EXS/MT4](https://exsiderurgica.github.io/turing-groovebox-site/mt4/), four-voice generative groovebox | Exsiderurgica | [Catalog](catalogs/exs-mt4.json) · [Verification](docs/exs-mt4-verification.md) |
 | FM-1 | [BANG BANG](https://danzaimusic.com/firmware/bangbang/), generative groovebox | DanZai | [Catalog](catalogs/danzai-bangbang.json) · [Verification](docs/danzai-verification.md) |
 | FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Catalog](catalogs/danzai-sampla.json) · [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html) |
@@ -64,7 +71,7 @@ FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The
 
 The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/` or their exports in `catalogs/`. The standalone feeds under `official/`, `tfh/`, and `third-party/` are excluded from the build. The catalog tests check this separation.
 
-Entries are unreviewed and may describe other devices, tools, unavailable projects or works in progress. Missing metadata remains null. It does **not** satisfy the installation catalog schema; do not use it by itself to authorize downloads or flashing.
+Entries are unreviewed and may describe other devices, tools, unavailable projects or works in progress. Entries whose GitHub repository returned HTTP 404 or 410 carry `"active": false`. Filtered duplicates retain this flag in `aggregation.cleanup.removed`. Missing metadata remains null. It does **not** satisfy the installation catalog schema; do not use it by itself to authorize downloads or flashing.
 
 ### Access the third-party feed
 

@@ -1,0 +1,54 @@
+{
+  "id": "solinaesque",
+  "name": "Solinaesque",
+  "author": "R. Luke DuBois",
+  "summary": "A paraphonic string ensemble with chord hold and an arpeggiator.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/rev3rend/solinaesque",
+    "install": "https://rev3rend.github.io/solinaesque/webapp/installer/"
+  },
+  "updated": "2026-12-09T19:09:13Z",
+  "recommended": {
+    "release": "v1.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.1",
+      "version": "1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T16:20:18Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/solinaesque/releases/download/v1.1/solinaesque-1.1.fwsc",
+          "size": 610086,
+          "sha256": "5c737cbbdce0ddb63cead2a6bbe9b6c6d097cb570c3bb73de4aeb4ea78bf576e",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/solinaesque",
+            "tag": "v1.1",
+            "assetId": "851247825"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/solinaesque/releases/tag/v1.1",
+            "https://github.com/rev3rend/solinaesque/releases/download/v1.1/SHA256SUMS",
+            "https://idmnyu.github.io/audiolab/fm1.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T19:09:13Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

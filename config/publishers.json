@@ -49,5 +49,53 @@
   },
   "baudgirl-smk37-va": {
     "type": "baudgirl"
+  },
+  "clatter-pocket": {
+    "type": "github-release",
+    "repository": "clickysteve/clatter-pocket",
+    "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+",
+    "assetTemplate": "clatter-pocket-{version}-{sha8}.fwsc"
+  },
+  "jazzy": {
+    "type": "github-release",
+    "repository": "jazzyrhythmer/jazzy",
+    "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+(?:-beta\\.[0-9]+)?",
+    "assetTemplate": "JAZZY-{version}.fwsc"
+  },
+  "solinaesque": {
+    "type": "github-release",
+    "repository": "rev3rend/solinaesque",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "solinaesque-{version}.fwsc"
+  },
+  "looching2026": {
+    "type": "github-release",
+    "repository": "rev3rend/looching2026",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "looching2026-{version}.fwsc"
+  },
+  "percolator": {
+    "type": "github-release",
+    "repository": "rev3rend/percolator",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "percolator-{version}.fwsc"
+  },
+  "bluevocoder": {
+    "type": "github-release",
+    "repository": "rev3rend/bluevocoder",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "bluevocoder-{version}.fwsc"
+  },
+  "wavegrains": {
+    "type": "github-release",
+    "repository": "rev3rend/wavegrains",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "wavegrains-{version}.fwsc"
+  },
+  "thirteen": {
+    "type": "github-release",
+    "repository": "hansteg/thirteenedo",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "thirteen-{version}.fwsc"
   }
 }

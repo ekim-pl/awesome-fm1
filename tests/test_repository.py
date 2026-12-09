@@ -189,6 +189,18 @@ class RepositoryTests(unittest.TestCase):
         self.assertIs(current['upstream']['dirty'], True)
         repository.validate(self.index)
 
+    def test_shrub_editor_commit_can_change_with_identical_package(self):
+        project = self.project('shrub')
+        release, current = repository.recommended(project)
+        raw = b'x' * 960
+        current.update(size=len(raw), sha256=hashlib.sha256(raw).hexdigest())
+        before = deepcopy(project)
+        metadata = {'firmware': release['version'], 'commit': 'changed', 'dirty': False}
+        with patch.object(import_publishers.shrub, 'observe', return_value=(metadata, current['url'], raw)), \
+                patch.object(import_publishers.shrub, 'inspect', return_value=current['product']):
+            import_publishers.import_shrub(project, OBSERVED, [])
+        self.assertEqual(project, before)
+
     def github_fixture(self):
         project = self.project('choralroot')
         _, current = repository.recommended(project)
@@ -236,6 +248,22 @@ class RepositoryTests(unittest.TestCase):
                 import_publishers.import_github(project, config, OBSERVED, [])
         self.assertEqual(project, original)
 
+
+    def test_clatter_filename_matches_digest_prefix(self):
+        project = self.project('clatter-pocket')
+        release, artifact = repository.recommended(project)
+        config = repository.read(repository.ROOT / 'config/publishers.json')[project['id']]
+        asset = {'name': artifact['url'].rsplit('/', 1)[1], 'id': int(artifact['upstream']['assetId']),
+                 'state': 'uploaded', 'size': artifact['size'], 'digest': 'sha256:' + artifact['sha256'],
+                 'browser_download_url': artifact['url']}
+        listing = [{'tag_name': release['id'], 'published_at': release['publishedAt'], 'draft': False,
+                    'prerelease': False, 'assets': [asset]}]
+        with patch.object(import_publishers, 'github_fetch', return_value=json.dumps(listing).encode()):
+            import_publishers.import_github(project, config, OBSERVED, [])
+        asset['digest'] = 'sha256:' + '0' * 64
+        with patch.object(import_publishers, 'github_fetch', return_value=json.dumps(listing).encode()):
+            with self.assertRaisesRegex(ValueError, 'expected exactly one asset'):
+                import_publishers.import_github(project, config, OBSERVED, [])
 
     def test_removed_reviewed_asset_fails(self):
         project, config, _, _, _, anchor = self.github_fixture()

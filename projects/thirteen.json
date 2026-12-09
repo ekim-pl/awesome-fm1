@@ -1,0 +1,54 @@
+{
+  "id": "thirteen",
+  "name": "Thirteen",
+  "author": "Hans Tammen",
+  "summary": "A microtonal drone instrument with granular sampling and support for custom samples.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/hansteg/thirteenedo",
+    "install": "https://hansteg.github.io/thirteenedo/webapp/installer/"
+  },
+  "updated": "2026-12-09T19:09:16Z",
+  "recommended": {
+    "release": "v1.6",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.6",
+      "version": "1.6",
+      "channel": "stable",
+      "publishedAt": "2026-12-09T01:02:27Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/hansteg/thirteenedo/releases/download/v1.6/thirteen-1.6.fwsc",
+          "size": 610086,
+          "sha256": "96367af221e3fc0dfeb645d8a5a997b775066da179e955ec61c46ca406154309",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "hansteg/thirteenedo",
+            "tag": "v1.6",
+            "assetId": "853064259"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/hansteg/thirteenedo/releases/tag/v1.6",
+            "https://github.com/hansteg/thirteenedo/releases/download/v1.6/SHA256SUMS",
+            "https://idmnyu.github.io/audiolab/fm1.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T19:09:16Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
