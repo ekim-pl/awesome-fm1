@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:17:23Z",
+  "updated": "2026-12-09T22:25:40Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -220,6 +220,27 @@
       "beta": false
     },
     {
+      "id": "fmpc3000",
+      "name": "FMPC3000",
+      "author": "Jazzy Rhythmer",
+      "kind": "groove",
+      "what": "Lo-fi sampler for the M-VAVE FM-1 with four user samples, eight sequencer tracks, on-device sample chopping and MPC3000-style swing.",
+      "version": "0.1.0",
+      "site": "https://jazzyrhythmer.github.io/fmpc3000/",
+      "editor": "https://jazzyrhythmer.github.io/fmpc3000/webapp/editor/",
+      "install": "https://jazzyrhythmer.github.io/fmpc3000/webapp/installer/",
+      "repo": "jazzyrhythmer/fmpc3000",
+      "tag": "drum-v0.1.0",
+      "asset": "857126792",
+      "pkg": null,
+      "product": "FM-1_3000",
+      "size": 609649,
+      "sha256": "db0f9aa95c7339be38d2f86c0ac36bb5399c8b8c56e4521d10040edf0f13f00a",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T17:05:50Z"
+    },
+    {
       "id": "jazzy",
       "name": "JAZZY",
       "author": "Jazzy Rhythmer",
@@ -257,6 +278,26 @@
       "chip": "unknown",
       "beta": false,
       "published": "2026-11-26T05:37:45Z"
+    },
+    {
+      "id": "mediadtor",
+      "name": "MediAdTor",
+      "author": "AdTurntables",
+      "kind": "other",
+      "what": "Low-latency Bluetooth audio bridge for the M-VAVE FM-1 with 3.5 mm line out or a USB audio interface through a powered hub.",
+      "version": "0.6-beta",
+      "site": "https://github.com/AdTurntables/MediAdTor",
+      "install": "https://adturntables.github.io/MediAdTor/",
+      "repo": "AdTurntables/MediAdTor",
+      "tag": "v0.6-beta",
+      "asset": "857239325",
+      "pkg": null,
+      "product": "FM-1_8000006",
+      "size": 487988,
+      "sha256": "5f12db5300b906a3892d0a01b020603395b6bbb38c1d61cb1178a302c685494f",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-09T21:01:38Z"
     },
     {
       "id": "og-synth",
@@ -322,7 +363,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "2.01",
+      "version": "2.02",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -332,7 +373,7 @@
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
       "size": 691864,
-      "sha256": "4ce37526e02117d5fcc3b847e613e8006938dbec001cedd70de6bf6ae147d7c7",
+      "sha256": "0ab06220bd1c8b2662739030867946098b93c3c618dec69a24d468a46aa8ca21",
       "chip": "unknown",
       "beta": true
     },
@@ -411,6 +452,29 @@
       "chip": "unknown",
       "beta": false,
       "published": "2026-12-08T16:20:18Z"
+    },
+    {
+      "id": "switchblade",
+      "name": "Switch Blade",
+      "author": "Ollie Nicklin",
+      "kind": [
+        "synth",
+        "drums"
+      ],
+      "what": "Four-track FM-1 firmware with eight synth engines, scene sequencing and the BEAT-Z drum machine.",
+      "version": "2.0",
+      "site": "https://ollienicklin.com/switchblade/",
+      "install": "https://ollienicklin.com/switchblade/flash/",
+      "repo": "OllieNicklinUK/switchblade",
+      "tag": "v2.0",
+      "asset": "855554450",
+      "pkg": null,
+      "product": "FM-1_9420",
+      "size": 610260,
+      "sha256": "ac019cb5b67ba4ef3f5bf9e25854be1c18c8b82fc765256901e01805460edd91",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-09T13:39:48Z"
     },
     {
       "id": "thirteen",

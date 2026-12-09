@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-09T22:04:09Z",
+  "firmwares": [
+    {
+      "id": "mediadtor",
+      "name": "MediAdTor",
+      "author": "AdTurntables",
+      "kind": "other",
+      "what": "Low-latency Bluetooth audio bridge for the M-VAVE FM-1 with 3.5 mm line out or a USB audio interface through a powered hub.",
+      "version": "0.6-beta",
+      "site": "https://github.com/AdTurntables/MediAdTor",
+      "install": "https://adturntables.github.io/MediAdTor/",
+      "repo": "AdTurntables/MediAdTor",
+      "tag": "v0.6-beta",
+      "asset": "857239325",
+      "pkg": null,
+      "product": "FM-1_8000006",
+      "size": 487988,
+      "sha256": "5f12db5300b906a3892d0a01b020603395b6bbb38c1d61cb1178a302c685494f",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-09T21:01:38Z"
+    }
+  ]
+}

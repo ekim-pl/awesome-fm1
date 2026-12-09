@@ -1,0 +1,80 @@
+{
+  "id": "fmpc3000",
+  "name": "FMPC3000",
+  "author": "Jazzy Rhythmer",
+  "summary": "Lo-fi sampler for the M-VAVE FM-1 with four user samples, eight sequencer tracks, on-device sample chopping and MPC3000-style swing.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://jazzyrhythmer.github.io/fmpc3000/",
+    "install": "https://jazzyrhythmer.github.io/fmpc3000/webapp/installer/",
+    "editor": "https://jazzyrhythmer.github.io/fmpc3000/webapp/editor/",
+    "manual": "https://jazzyrhythmer.github.io/fmpc3000/manual/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-09T22:23:37Z",
+  "recommended": {
+    "release": "drum-v0.1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "drum-v0.1.0",
+      "version": "0.1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T17:05:50Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/fmpc3000/releases/download/drum-v0.1.0/fmpc3000-0.1.0.fwsc",
+          "size": 609649,
+          "sha256": "db0f9aa95c7339be38d2f86c0ac36bb5399c8b8c56e4521d10040edf0f13f00a",
+          "product": "FM-1_3000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/fmpc3000",
+            "tag": "drum-v0.1.0",
+            "assetId": "857126792"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/fmpc3000/releases/tag/drum-v0.1.0"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T22:23:37Z",
+            "method": "fwsc-structure-crc"
+          }
+        },
+        {
+          "id": "bluetooth",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/fmpc3000/releases/download/drum-v0.1.0/fmpc3000-0.1.0-bluetooth.fwsc",
+          "size": 609649,
+          "sha256": "f249e50c8bfc5a3f34e2b6d538e9e1b08117ae42d46462cd4714e148dd444496",
+          "product": "FM-1_3000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/fmpc3000",
+            "tag": "drum-v0.1.0",
+            "assetId": "857126901"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/fmpc3000/releases/tag/drum-v0.1.0",
+            "https://jazzyrhythmer.github.io/fmpc3000/webapp/installer/"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T22:23:37Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
