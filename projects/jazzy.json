@@ -9,9 +9,9 @@
   "links": {
     "site": "https://jazzyrhythmer.github.io/jazzy/"
   },
-  "updated": "2026-12-06T22:20:12Z",
+  "updated": "2026-12-09T18:41:23Z",
   "recommended": {
-    "release": "v0.1.0-beta.1",
+    "release": "v0.1.0-beta.2",
     "artifact": "default"
   },
   "releases": [
@@ -43,6 +43,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-06T22:20:12Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.1.0-beta.2",
+      "version": "0.1.0-beta.2",
+      "channel": "beta",
+      "publishedAt": "2026-12-09T18:02:07Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/jazzy/releases/download/v0.1.0-beta.2/JAZZY-0.1.0-beta.2.fwsc",
+          "size": 909956,
+          "sha256": "93d891d3730b94c1461d7273150c61aeceb6d7c7243e82ab6f9b7d1938e0628e",
+          "product": "FM-1_47592900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jazzyrhythmer/jazzy",
+            "tag": "v0.1.0-beta.2",
+            "assetId": "856574918"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/jazzy/releases/tag/v0.1.0-beta.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T18:41:23Z",
             "method": "fwsc-structure-crc"
           }
         }

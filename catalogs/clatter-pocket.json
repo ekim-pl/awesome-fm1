@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-09T18:38:56Z",
+  "firmwares": [
+    {
+      "id": "clatter-pocket",
+      "name": "CLATTER Pocket",
+      "author": "allmyfriendsaresynths",
+      "kind": "drums",
+      "what": "A generative drum machine for the M-VAVE FM-1 with the LXR-02 sound engine and a 64-step sequencer.",
+      "version": "1.0.0",
+      "site": "https://github.com/clickysteve/clatter-pocket",
+      "install": "https://clatter-pocket.allmyfriendsaresynths.com/",
+      "repo": "clickysteve/clatter-pocket",
+      "tag": "v1.0.0",
+      "asset": "707493391",
+      "pkg": null,
+      "product": "FM-1_8133700",
+      "size": 492084,
+      "sha256": "4d661dae903801385adc99abe3387474b059210f1c49037cef3ef1cacb6f5956",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-11-03T23:34:08Z"
+    }
+  ]
+}

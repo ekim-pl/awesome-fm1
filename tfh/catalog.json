@@ -5,7 +5,7 @@
   "attribution": "Firmware list: The Firmware Hub – https://thefirmwarehub.com",
   "terms": "Name The Firmware Hub with its address: a working link to https://thefirmwarehub.com where links work; on a device without a browser the address written out where people see it (the list's title or info screen, About). Card texts and pictures belong to their makers (their fmhub.json and repositories), not under this licence: name each maker and link its repository. Read this file at most once a day; rules: https://thefirmwarehub.com/kb/#catalog"
  },
- "updated": "2026-12-09 15:03 UTC",
+ "updated": "2026-12-09 18:02 UTC",
  "firmwares": [
   {
    "id": "zp12",
@@ -131,8 +131,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/deadactive/hortator/tree/drum-v1.0.1",
-   "installs": 1130,
-   "installs7": 101
+   "installs": 1133,
+   "installs7": 104
   },
   {
    "id": "hortator-bt",
@@ -253,8 +253,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/hugelton/Felucca/tree/v1.8.4",
-   "installs": 6840,
-   "installs7": 727,
+   "installs": 6856,
+   "installs7": 743,
    "playAuto": true
   },
   {
@@ -431,8 +431,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/tree/ghoulbox-v2.4.1",
-   "installs": 2619,
-   "installs7": 223,
+   "installs": 2623,
+   "installs7": 227,
    "playAuto": true
   },
   {
@@ -563,8 +563,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/isod89/sloop-fm1/tree/v2.8.5",
-   "installs": 19641,
-   "installs7": 2437,
+   "installs": 19707,
+   "installs7": 2503,
    "playAuto": true
   },
   {
@@ -625,8 +625,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/isod89/clipper-fm1/tree/v1.3.1",
-   "installs": 3539,
-   "installs7": 280,
+   "installs": 3545,
+   "installs7": 286,
    "playAuto": true
   },
   {
@@ -946,8 +946,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/charlesvestal/fm1-x0x/tree/v1.3.1",
-   "installs": 4064,
-   "installs7": 463
+   "installs": 4074,
+   "installs7": 473
   },
   {
    "id": "x0xrmx",
@@ -1007,7 +1007,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Mr-Roboto/fm1-x0x-rmx/tree/v1.1.0",
-   "installs": 138
+   "installs": 139,
+   "installs7": 1
   },
   {
    "id": "fomni",
@@ -1076,8 +1077,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/charlesvestal/fm1-fomni/tree/v0.5.1",
-   "installs": 1076,
-   "installs7": 91
+   "installs": 1077,
+   "installs7": 92
   },
   {
    "id": "choralroot",
@@ -1147,8 +1148,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Quixotic7/ChoralRootFM1/tree/v0.46",
-   "installs": 2858,
-   "installs7": 180
+   "installs": 2861,
+   "installs7": 183
   },
   {
    "id": "waveloop",
@@ -1285,8 +1286,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/zvenson/obervave/tree/v3.8",
-   "installs": 4983,
-   "installs7": 637
+   "installs": 4998,
+   "installs7": 652
   },
   {
    "id": "shineon",
@@ -1507,8 +1508,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/zvenson/vibe-link/tree/v0.4",
-   "installs": 88,
-   "installs7": 13
+   "installs": 90,
+   "installs7": 15
   },
   {
    "id": "fimba",
@@ -1577,8 +1578,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/jadamsowers/fm1-fimba/tree/v0.7.0",
-   "installs": 539,
-   "installs7": 32
+   "installs": 540,
+   "installs7": 33
   },
   {
    "id": "jiant",
@@ -1613,13 +1614,13 @@
    "commits7": 171,
    "commits1": 49,
    "site": "https://juanjiant-bit.github.io/JIANT/",
-   "version": "V10.9.02",
+   "version": "V10.9.03",
    "date": "2026-12-09",
-   "published": "2026-12-09T14:45:16Z",
-   "pkg": "fw/jiant-V10.9.02+0a35cabc.fwsc",
+   "published": "2026-12-09T17:31:40Z",
+   "pkg": "fw/jiant-V10.9.03.fwsc",
    "product": "FM-1_909",
    "size": 718088,
-   "sha256": "0a35cabcc41ebe86310ec493444b3c51ee34ced2075fad4ddb7a003d9eca80be",
+   "sha256": "d91bd5569dbe2b37e33e792651dbc9d2183caeaad908b88b3887df2ef5c7aca6",
    "release": "https://juanjiant-bit.github.io/JIANT/",
    "tag": null,
    "srcref": null,
@@ -1630,14 +1631,14 @@
     "mouse": false
    },
    "chip": "new",
-   "relCheck": "V10.9.02 2026-12-09",
-   "provCheck": "0a35cabcc41ebe86310ec493444b3c51ee34ced2075fad4ddb7a003d9eca80be 2026-12-09",
+   "relCheck": "V10.9.03 2026-12-09",
+   "provCheck": "d91bd5569dbe2b37e33e792651dbc9d2183caeaad908b88b3887df2ef5c7aca6 2026-12-09",
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/juanjiant-bit/JIANT/tree/main",
-   "installs": 13545,
-   "installs7": 1727
+   "installs": 13590,
+   "installs7": 1772
   },
   {
    "id": "chord",
@@ -1755,8 +1756,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/cartesive/fumi-1/tree/fumi-1.1.1",
-   "installs": 400,
-   "installs7": 14,
+   "installs": 401,
+   "installs7": 15,
    "playAuto": true
   },
   {
@@ -1873,8 +1874,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/joshbartlettband-web/felucca-rainbow/tree/main",
-   "installs": 1245,
-   "installs7": 124
+   "installs": 1249,
+   "installs7": 128
   },
   {
    "id": "amb",
@@ -1943,8 +1944,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/charlesvestal/fm1-amb/tree/v1.3.3",
-   "installs": 5949,
-   "installs7": 731
+   "installs": 5968,
+   "installs7": 750
   },
   {
    "id": "ctl",
@@ -2273,8 +2274,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/PatttF/fm-106/tree/1.02",
-   "installs": 1160,
-   "installs7": 117
+   "installs": 1162,
+   "installs7": 119
   },
   {
    "id": "tribe",
@@ -2484,8 +2485,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/illuminus5/skiff/tree/v2.7.2",
-   "installs": 9958,
-   "installs7": 1166
+   "installs": 9990,
+   "installs7": 1198
   },
   {
    "id": "fart",
@@ -2543,8 +2544,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/adamcharleswilsonmusic-code/Fart-Machine-One/tree/V1.1.0",
-   "installs": 1568,
-   "installs7": 170,
+   "installs": 1572,
+   "installs7": 174,
    "playAuto": true
   },
   {
@@ -2605,8 +2606,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/dspaudio/orbit/tree/v1.0.1B",
-   "installs": 397,
-   "installs7": 16,
+   "installs": 398,
+   "installs7": 17,
    "playAuto": true
   },
   {
@@ -2874,8 +2875,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/RustyPawz/fm1-HYP1/tree/main",
-   "installs": 1391,
-   "installs7": 158
+   "installs": 1394,
+   "installs7": 161
   },
   {
    "id": "tonitor",
@@ -2933,8 +2934,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/nzimas/tonitor/tree/main",
-   "installs": 1789,
-   "installs7": 136,
+   "installs": 1796,
+   "installs7": 143,
    "playAuto": true
   },
   {
@@ -3079,8 +3080,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/stephencummins/fm1-aisling/tree/v1.8.2",
-   "installs": 605,
-   "installs7": 134
+   "installs": 609,
+   "installs7": 138
   },
   {
    "id": "demake",
@@ -3157,8 +3158,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/InigoHernandez/demake-synth/tree/v0.4.25",
-   "installs": 548,
-   "installs7": 84
+   "installs": 549,
+   "installs7": 85
   },
   {
    "id": "bigorna",
@@ -3218,8 +3219,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/nzimas/bigorna/tree/main",
-   "installs": 311,
-   "installs7": 47,
+   "installs": 313,
+   "installs7": 49,
    "playAuto": true
   },
   {
@@ -3356,8 +3357,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/FicusFicusov/CoralFlower/tree/v8.0.1",
-   "installs": 3898,
-   "installs7": 581
+   "installs": 3913,
+   "installs7": 596
   },
   {
    "id": "vector37",
@@ -3784,8 +3785,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/delirioux/tuna/tree/99d50fb",
-   "installs": 217,
-   "installs7": 18
+   "installs": 220,
+   "installs7": 21
   },
   {
    "id": "frodhes",
@@ -4200,8 +4201,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/GRiMMBIENT/grimm/tree/v3.0",
-   "installs": 3197,
-   "installs7": 412
+   "installs": 3210,
+   "installs7": 425
   },
   {
    "id": "cutador",
@@ -4325,8 +4326,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/kidbee85-beep/mutable-dreams/tree/v2.4",
-   "installs": 4310,
-   "installs7": 524
+   "installs": 4325,
+   "installs7": 539
   },
   {
    "id": "fm1gm",
@@ -4808,8 +4809,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/ruppert/fmini-1/tree/v2.6.0",
-   "installs": 5511,
-   "installs7": 763
+   "installs": 5527,
+   "installs7": 779
   },
   {
    "id": "dub",
@@ -4844,31 +4845,31 @@
    "commits7": 2,
    "commits1": 0,
    "site": "https://sbegueria.github.io/fm1-dub/",
-   "version": "1.6.1",
-   "date": "2026-12-07",
-   "published": "2026-12-07T11:59:59Z",
-   "pkg": "fw/dub-1.6.1.fwsc",
-   "product": "FM-1_8010601",
+   "version": "1.6.2",
+   "date": "2026-12-09",
+   "published": "2026-12-09T17:57:31Z",
+   "pkg": "fw/dub-1.6.2.fwsc",
+   "product": "FM-1_8010602",
    "size": 609975,
-   "sha256": "30901147a03969e1fed26473d3690b367210ee236c430418bb56eeb463ca0ac9",
-   "release": "https://github.com/sbegueria/fm1-dub/releases/tag/v1.6.1",
-   "tag": "v1.6.1",
+   "sha256": "1745bbdb604654cf201bb772d71bf0903902e1c1491a442f9ea6d1849d70623f",
+   "release": "https://github.com/sbegueria/fm1-dub/releases/tag/v1.6.2",
+   "tag": "v1.6.2",
    "srcref": null,
-   "mirror": "src/dub-1.6.1.tar.gz",
+   "mirror": "src/dub-1.6.2.tar.gz",
    "beta": false,
    "hid": {
     "keyboard": false,
     "mouse": false
    },
    "chip": "new",
-   "provCheck": "30901147a03969e1fed26473d3690b367210ee236c430418bb56eeb463ca0ac9 2026-12-09",
-   "asset": "845354307 2026-12-07T11:59:59Z",
+   "provCheck": "1745bbdb604654cf201bb772d71bf0903902e1c1491a442f9ea6d1849d70623f 2026-12-09",
+   "asset": "856556026 2026-12-09T17:57:30Z",
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/sbegueria/fm1-dub/tree/v1.6.1",
-   "installs": 1882,
-   "installs7": 317
+   "source": "https://github.com/sbegueria/fm1-dub/tree/v1.6.2",
+   "installs": 1889,
+   "installs7": 324
   },
   {
    "id": "fmel",
@@ -4992,8 +4993,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/aceyprime/zen-1/tree/v1.2",
-   "installs": 1734,
-   "installs7": 149
+   "installs": 1737,
+   "installs7": 152
   },
   {
    "id": "golana",
@@ -5262,8 +5263,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/evanyerburgh/niagara-drift/tree/v0.4",
-   "installs": 1915,
-   "installs7": 277
+   "installs": 1921,
+   "installs7": 283
   },
   {
    "id": "unholy",
@@ -5463,8 +5464,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/pbarilla/chipbox/tree/v1.7.0-signatureshowcase",
-   "installs": 468,
-   "installs7": 62
+   "installs": 465,
+   "installs7": 59
   },
   {
    "id": "loom",
@@ -5544,8 +5545,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/charlesvestal/fm1-loom/tree/v0.25",
-   "installs": 2178,
-   "installs7": 393
+   "installs": 2189,
+   "installs7": 404
   },
   {
    "id": "monk",
@@ -5604,8 +5605,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/charlesvestal/fm1-monk/tree/v0.10",
-   "installs": 567,
-   "installs7": 67,
+   "installs": 569,
+   "installs7": 69,
    "video": null,
    "commits": 24,
    "commits30": 2,
@@ -5901,8 +5902,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/styvesgoupil/frasil/tree/v3.5",
-   "installs": 3287,
-   "installs7": 484
+   "installs": 3305,
+   "installs7": 502
   },
   {
    "id": "tessera",
@@ -6249,7 +6250,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/dsablic/sidou/tree/v2.1.1",
-   "installs": 121
+   "installs": 125,
+   "installs7": 4
   },
   {
    "id": "mono2k",
@@ -6317,8 +6319,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/InigoHernandez/mono2k/tree/v1.13",
-   "installs": 1032,
-   "installs7": 111
+   "installs": 1037,
+   "installs7": 116
   },
   {
    "id": "caravel",
@@ -6620,7 +6622,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/ocean/estampie/tree/v0.4.0",
-   "installs": 47
+   "installs": 49,
+   "installs7": 2
   },
   {
    "id": "fizz",
@@ -6973,8 +6976,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/PolarPatch/Arctic-scream-FM-1/tree/v2.2.1",
-   "installs": 595,
-   "installs7": 98
+   "installs": 596,
+   "installs7": 99
   },
   {
    "id": "s1vave",
@@ -7250,8 +7253,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/deamonSLINKY/PERF-1/tree/v1.1.0",
-   "installs": 1023,
-   "installs7": 138
+   "installs": 1024,
+   "installs7": 139
   },
   {
    "id": "j6",
@@ -7454,8 +7457,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/De-Pattern/Ravel_FM1/tree/v1.48.0",
-   "installs": 1065,
-   "installs7": 82
+   "installs": 1066,
+   "installs7": 83
   },
   {
    "id": "berlinan",
@@ -7582,8 +7585,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/galfaroth/mnm1/tree/v1.0.1",
-   "installs": 274,
-   "installs7": 3
+   "installs": 276,
+   "installs7": 5
   },
   {
    "id": "mope1",
@@ -7720,8 +7723,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/BlackKittenDevices/Kitten-Synths/tree/v2.8-kitten.15",
-   "installs": 210,
-   "installs7": 8
+   "installs": 211,
+   "installs7": 9
   },
   {
    "id": "nauclerus",
@@ -7930,8 +7933,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949/tree/v1.2-r080",
-   "installs": 1806,
-   "installs7": 325,
+   "installs": 1811,
+   "installs7": 330,
    "playAuto": true
   },
   {
@@ -8128,8 +8131,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/FartyPants/fm1-nachtfahrt/tree/v1.0.2",
-   "installs": 1624,
-   "installs7": 262
+   "installs": 1629,
+   "installs7": 267
   },
   {
    "id": "daurade",
@@ -8385,8 +8388,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/tree/v1.2.13b",
-   "installs": 858,
-   "installs7": 180
+   "installs": 864,
+   "installs7": 186
   },
   {
    "id": "sill",
@@ -8611,8 +8614,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/fatcatstudios-hub/vesper-fm1/tree/vesper-2.0.3",
-   "installs": 354,
-   "installs7": 36
+   "installs": 355,
+   "installs7": 37
   },
   {
    "id": "penumbra",
@@ -8681,8 +8684,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/MadMooneyham/Penumbra/tree/v1.14",
-   "installs": 550,
-   "installs7": 86
+   "installs": 552,
+   "installs7": 88
   },
   {
    "id": "jam",
@@ -8900,7 +8903,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/thomasj/fm1-sidj/tree/v1.5.1",
-   "installs": 22
+   "installs": 25,
+   "installs7": 3
   },
   {
    "id": "hawkchua",
@@ -9110,8 +9114,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/tree/v3.1.6",
-   "installs": 943,
-   "installs7": 129
+   "installs": 949,
+   "installs7": 135
   },
   {
    "id": "lsdjburrito",
@@ -9261,8 +9265,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/joakimeriksson/fm1-dock/tree/v1.1.1",
-   "installs": 962,
-   "installs7": 192
+   "installs": 964,
+   "installs7": 194
   },
   {
    "id": "scintilla",
@@ -9340,8 +9344,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/joakimeriksson/scintilla-fm1/tree/v0.3.3",
-   "installs": 168,
-   "installs7": 5,
+   "installs": 171,
+   "installs7": 8,
    "playAuto": true
   },
   {
@@ -9480,8 +9484,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/sparky480v/Dark-1/tree/v1.0.7",
-   "installs": 794,
-   "installs7": 103
+   "installs": 796,
+   "installs7": 105
   },
   {
    "id": "fm1trax",
@@ -10331,8 +10335,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/profikid/fm1-break-choppah/tree/v1.6",
-   "installs": 1214,
-   "installs7": 328
+   "installs": 1225,
+   "installs7": 339
   },
   {
    "id": "veffbox",
@@ -10667,8 +10671,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/dmajka/elixir/tree/v1.7.1",
-   "installs": 336,
-   "installs7": 71
+   "installs": 338,
+   "installs7": 73
   },
   {
    "id": "dx747",
@@ -10748,8 +10752,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/esbenvb/fm1-dx747/tree/v0.1",
-   "installs": 63,
-   "installs7": 7
+   "installs": 61,
+   "installs7": 5
   },
   {
    "id": "atlatl",
@@ -10979,8 +10983,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/KHAVld/ARTIHIVE/tree/artihive-2.0.7",
-   "installs": 246,
-   "installs7": 30
+   "installs": 247,
+   "installs7": 31
   },
   {
    "id": "cultbox",
@@ -11272,8 +11276,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/animatek/FM1-Animatek/tree/atek303-v1.6.1",
-   "installs": 724,
-   "installs7": 116
+   "installs": 726,
+   "installs7": 118
   },
   {
    "id": "audiorouter",
@@ -11422,8 +11426,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/pbarilla/drumlab/tree/v1.0.0-graduationday",
-   "installs": 145,
-   "installs7": 26
+   "installs": 146,
+   "installs7": 27
   },
   {
    "id": "mvance",
@@ -11744,14 +11748,14 @@
    "loader": null,
    "cheat": "https://jazzyrhythmer.github.io/rhythmer/downloads/Rhythmer-Manual-v0.1.2-dev1.pdf",
    "install": "https://jazzyrhythmer.github.io/Rhythmer/installer/",
-   "card": "fw/cards/rhythmer-867bee78.w640.webp",
+   "card": "fw/cards/rhythmer-e383e327.w640.webp",
    "color": "#EDEDDD",
    "video": null,
    "vintage": false,
    "ambient": false,
    "generative": false,
    "fmhub": {
-    "sha": "3f58d711",
+    "sha": "9fe1973c",
     "data": {
      "what": "A hands-on groovebox firmware for the FM-1. Shape sounds, build patterns, and find your own groove. Up to six assignable tracks, sound design, sequencing and performance. Free and open source, built on JIANT and reworked by Jazzy Rhythmer.",
      "author": "Jazzy Rhythmer",
@@ -11760,7 +11764,8 @@
      "editor": "https://jazzyrhythmer.github.io/rhythmer/editor/",
      "cheat": "https://jazzyrhythmer.github.io/rhythmer/downloads/Rhythmer-Manual-v0.1.2-dev1.pdf",
      "color": "#EDEDDD",
-     "image": "docs/launch/card.png"
+     "image": "docs/hub-card.png",
+     "sounds": "licensed: Amen (The Winstons, Amen Brother, 1969, via Amenity) and Think (Lyn Collins, Think (About It)) break loops, not cleared, rights with their owners"
     }
    },
    "stars": 20,
@@ -11963,8 +11968,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Philip-Bos/echofield-fm1/tree/v0.2.15",
-   "installs": 458,
-   "installs7": 79
+   "installs": 460,
+   "installs7": 81
   },
   {
    "id": "ombak",
@@ -12329,8 +12334,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Philip-Bos/jamtrack-fm1/tree/v0.2.3",
-   "installs": 395,
-   "installs7": 121
+   "installs": 399,
+   "installs7": 125
   },
   {
    "id": "quartet",
@@ -12614,8 +12619,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/HistoryOfSky/m-pyre/tree/v1.0.3",
-   "installs": 255,
-   "installs7": 41
+   "installs": 256,
+   "installs7": 42
   },
   {
    "id": "assid",
@@ -12768,8 +12773,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/altessproduction/sloop-dub-fm1/tree/v1.8",
-   "installs": 385,
-   "installs7": 72
+   "installs": 386,
+   "installs7": 73
   },
   {
    "id": "fm1amy",
@@ -12919,8 +12924,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/OCKM-STUDIO/SATIE-1/tree/v0.1.3-beta",
-   "installs": 311,
-   "installs7": 59
+   "installs": 312,
+   "installs7": 60
   },
   {
    "id": "guru600",
@@ -12991,8 +12996,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/MarcGoudy/guru-600/tree/v1.7.0",
-   "installs": 696,
-   "installs7": 151
+   "installs": 700,
+   "installs7": 155
   },
   {
    "id": "playa",
@@ -13133,8 +13138,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/tree/v1.0.1",
-   "installs": 74,
-   "installs7": 7,
+   "installs": 77,
+   "installs7": 10,
    "playAuto": true
   },
   {
@@ -13286,8 +13291,7 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/chasedeanda/cord-fm1/tree/v1.0.3",
-   "installs": 45,
-   "installs7": 1
+   "installs": 44
   },
   {
    "id": "pocketband",
@@ -14119,8 +14123,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/stets43/Manifold/tree/v1.0.14",
-   "installs": 92,
-   "installs7": 9
+   "installs": 93,
+   "installs7": 10
   },
   {
    "id": "loafbreaker",
@@ -14194,8 +14198,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/FLEXOR-R/loaf-breaker/tree/loaf-v0.9.128",
-   "installs": 1127,
-   "installs7": 324
+   "installs": 1135,
+   "installs7": 332
   },
   {
    "id": "fm1midimania",
@@ -14439,8 +14443,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/sparky480v/hadal-1/tree/v1.0.1",
-   "installs": 446,
-   "installs7": 99
+   "installs": 451,
+   "installs7": 104
   },
   {
    "id": "agtdeck",
@@ -14897,8 +14901,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/delirioux/manta/tree/v1.1",
-   "installs": 39,
-   "installs7": 10
+   "installs": 40,
+   "installs7": 11
   },
   {
    "id": "adrift",
@@ -15705,8 +15709,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/bk40-home/M-Vsynth2/tree/v1.6",
-   "installs": 89,
-   "installs7": 11
+   "installs": 90,
+   "installs7": 12
   },
   {
    "id": "trapstationos",
@@ -16240,9 +16244,7 @@
    ],
    "dinghy": true,
    "dinghyv": 2,
-   "source": "https://github.com/ejtb76/FMLarynx/tree/v0.4.2",
-   "installs": 2,
-   "installs7": 2
+   "source": "https://github.com/ejtb76/FMLarynx/tree/v0.4.2"
   },
   {
    "id": "fernbedienung",
@@ -16529,8 +16531,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/shan-sherif/fm-1-chimera-vocal/tree/v1.1.1",
-   "installs": 262,
-   "installs7": 64
+   "installs": 265,
+   "installs7": 67
   },
   {
    "id": "orgigs",
@@ -17538,8 +17540,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/theowecker/fm1-moss/tree/v1.0",
-   "installs": 76,
-   "installs7": 30
+   "installs": 74,
+   "installs7": 28
   },
   {
    "id": "ruido",
@@ -17851,7 +17853,7 @@
    "loader": null,
    "cheat": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/manual/DarkFunkDurcal-Manual-EN.pdf",
    "install": null,
-   "card": "fw/cards/darkfunkdurcalsynt-3221a6c7.w640.webp",
+   "card": "fw/cards/darkfunkdurcalsynt-1b176919.w640.webp",
    "color": "#E8613F",
    "video": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/docs/fm1-demo.mp4",
    "vintage": false,
@@ -17936,7 +17938,7 @@
    "loader": null,
    "cheat": "https://github.com/drophlex/ANDROMEDAFM1/blob/main/manual/ANDROMEDA-FM1-Manual-EN.pdf",
    "install": null,
-   "card": "fw/cards/andromeda-b887619a.w640.webp",
+   "card": "fw/cards/andromeda-71742d9e.w640.webp",
    "color": "#C98A55",
    "video": "https://drophlex.github.io/ANDROMEDA/fm1/andromeda-fm1-demo.mp4",
    "vintage": false,
@@ -18000,8 +18002,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/drophlex/ANDROMEDAFM1/tree/v1.8.2-an3-r9",
-   "installs": 223,
-   "installs7": 60
+   "installs": 224,
+   "installs7": 61
   },
   {
    "id": "samsara",
@@ -18529,8 +18531,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/sparky480v/zenith-1/tree/v1.0",
-   "installs": 192,
-   "installs7": 41
+   "installs": 195,
+   "installs7": 44
   },
   {
    "id": "u0u",
@@ -18682,8 +18684,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/jakehandy/h1/tree/v0.4.0",
-   "installs": 1849,
-   "installs7": 643
+   "installs": 1865,
+   "installs7": 659
   },
   {
    "id": "fm1zx",
@@ -18772,7 +18774,7 @@
    "loader": null,
    "cheat": "https://drophlex.github.io/ORBITA/docs/Orbita-EN.pdf",
    "install": null,
-   "card": "fw/cards/orbita-782374e4.w640.webp",
+   "card": "fw/cards/orbita-e0f1d68c.w640.webp",
    "color": "#CEFE65",
    "video": "https://drophlex.github.io/ORBITA/docs/fm1-demo.mp4",
    "vintage": false,
@@ -19001,7 +19003,7 @@
    "loader": null,
    "cheat": "https://drophlex.github.io/DFD-ACID-ENGINE/manual/DFD-ACID-ENGINE-FM1-Manual-EN.pdf",
    "install": null,
-   "card": "fw/cards/dfdacidengine-9cbe7de3.w640.webp",
+   "card": "fw/cards/dfdacidengine-3d7326b6.w640.webp",
    "color": "#C1FF3A",
    "video": "https://drophlex.github.io/DFD-ACID-ENGINE/fm1/fm1-demo.mp4",
    "vintage": false,
@@ -19136,8 +19138,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/LotionOnTheSkin/NEON/tree/v0.2",
-   "installs": 185,
-   "installs7": 32
+   "installs": 188,
+   "installs7": 35
   },
   {
    "id": "sq80",
@@ -19823,8 +19825,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/morbious22/FM1-800/tree/v0.12.5",
-   "installs": 78,
-   "installs7": 21,
+   "installs": 79,
+   "installs7": 22,
    "playAuto": true
   },
   {
@@ -20325,8 +20327,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Forban5929/Alter-FM1/tree/v1.1",
-   "installs": 158,
-   "installs7": 48
+   "installs": 159,
+   "installs7": 49
   },
   {
    "id": "grainpiano",
@@ -20828,8 +20830,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/swtdr34mz-afk/OFFWORLD/tree/v0.5.0",
-   "installs": 489,
-   "installs7": 191
+   "installs": 497,
+   "installs7": 199
   },
   {
    "id": "rhinotiger",
@@ -20910,8 +20912,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/hacha/rhinotiger/tree/v1.3",
-   "installs": 131,
-   "installs7": 57
+   "installs": 134,
+   "installs7": 60
   },
   {
    "id": "abyss",
@@ -20982,8 +20984,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/Tentacletunes/abyss/tree/v1.2",
-   "installs": 91,
-   "installs7": 37
+   "installs": 92,
+   "installs7": 38
   },
   {
    "id": "strangersynth",
@@ -21053,8 +21055,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/swtdr34mz-afk/STRANGER_SYNTH/tree/v0.10.1",
-   "installs": 291,
-   "installs7": 94
+   "installs": 295,
+   "installs7": 98
   },
   {
    "id": "flat20",
@@ -21753,7 +21755,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/swtdr34mz-afk/PROBLEM-6/tree/v1.7.0",
-   "installs": 8
+   "installs": 12,
+   "installs7": 4
   },
   {
    "id": "rdpno",
@@ -21826,8 +21829,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/R-Jeb/rdpno-fm1/tree/v0.3.3",
-   "installs": 33,
-   "installs7": 4
+   "installs": 34,
+   "installs7": 5
   },
   {
    "id": "bgirlfm1",
@@ -22402,8 +22405,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/HanzVolt/P-Vox/tree/v1.3p-7869-fm1",
-   "installs": 39,
-   "installs7": 7
+   "installs": 40,
+   "installs7": 8
   },
   {
    "id": "boopbox",
@@ -22703,8 +22706,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/MorrisKraken/ravefm2/tree/v2.0",
-   "installs": 84,
-   "installs7": 37
+   "installs": 85,
+   "installs7": 38
   },
   {
    "id": "gabberkix",
@@ -23549,8 +23552,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/swtdr34mz-afk/MONSUN/tree/v0.2.4",
-   "installs": 18,
-   "installs7": 4
+   "installs": 22,
+   "installs7": 8
   },
   {
    "id": "fm1hero",
@@ -23621,8 +23624,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/mlwilki/FM1-Hero/tree/v0.1.4",
-   "installs": 43,
-   "installs7": 17
+   "installs": 48,
+   "installs7": 22
   },
   {
    "id": "ba55",
@@ -24064,8 +24067,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/andrewdamelio/aurora-fm1/tree/v1.4",
-   "installs": 188,
-   "installs7": 90
+   "installs": 191,
+   "installs7": 93
   },
   {
    "id": "fikhs",
@@ -24422,8 +24425,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/swtdr34mz-afk/GARGOYLE/tree/v0.1.10",
-   "installs": 45,
-   "installs7": 11
+   "installs": 48,
+   "installs7": 14
   },
   {
    "id": "fm1gtamultiplayer",
@@ -25086,8 +25089,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/aveycole/faded-signal-fm1/tree/v3.7",
-   "installs": 176,
-   "installs7": 96,
+   "installs": 179,
+   "installs7": 99,
    "playAuto": true
   },
   {
@@ -25311,8 +25314,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/monoeater/FM-1_Monodrone/tree/v1.5",
-   "installs": 123,
-   "installs7": 90
+   "installs": 126,
+   "installs7": 93
   },
   {
    "id": "kubyzbreaker",
@@ -26120,8 +26123,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/cindulasai/fm1-dark/tree/v0.14.0",
-   "installs": 35,
-   "installs7": 24
+   "installs": 38,
+   "installs7": 27
   },
   {
    "id": "bodhifm1",
@@ -26221,7 +26224,7 @@
    "loader": null,
    "cheat": "https://drophlex.github.io/PULSAR/firmware/cheatsheet.html",
    "install": null,
-   "card": "fw/cards/pulsar-256cdcba.w640.webp",
+   "card": "fw/cards/pulsar-b2b03c65.w640.webp",
    "color": "#46E0FF",
    "video": "https://drophlex.github.io/PULSAR/firmware/pulsar-fm1-demo.mp4",
    "vintage": false,
@@ -26794,9 +26797,7 @@
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/SerejaChip/CHIPTRACK/tree/1.0",
-   "installs": 1,
-   "installs7": 1
+   "source": "https://github.com/SerejaChip/CHIPTRACK/tree/1.0"
   },
   {
    "id": "vintagemodule",
@@ -27373,8 +27374,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/KyleWerle/DUBPLATE/tree/v0.9.3",
-   "installs": 70,
-   "installs7": 70
+   "installs": 71,
+   "installs7": 71
   },
   {
    "id": "altr",
@@ -27524,7 +27525,7 @@
    "author": "Stephen Cummins",
    "repo": "stephencummins/fm1-lofm",
    "ident": "FM-1_35700\\d{4}",
-   "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are the filter, the wobble, the dust and the chop, and the keys cut the record up. It holds thirty-two records, each with its own cover: put them on from the record store, or write your…",
+   "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are filter, wobble, dust and chop; the keys cut the record up. Thirty-two records from the record store, or write your own. New in 0.4.0: the covers move, and one record is in five.",
    "devices": [
     "m-vave-fm-1"
    ],
@@ -27541,9 +27542,9 @@
    "ambient": false,
    "generative": false,
    "fmhub": {
-    "sha": "904cace4",
+    "sha": "3d7b1298",
     "data": {
-     "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are the filter, the wobble, the dust and the chop, and the keys cut the record up. It holds thirty-two records, each with its own cover: put them on from the record store, or write your…",
+     "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are filter, wobble, dust and chop; the keys cut the record up. Thirty-two records from the record store, or write your own. New in 0.4.0: the covers move, and one record is in five.",
      "author": "Stephen Cummins",
      "kind": "other",
      "play": "https://lofm.stephen8n.com/emu/",
@@ -28277,7 +28278,7 @@
    "author": "bemily",
    "repo": "emilystgeist/fiendbox",
    "ident": "FM-1_66605",
-   "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars and coven stage, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
+   "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars, coven & SCRYING crystal orb visualizers, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
    "devices": [
     "m-vave-fm-1"
    ],
@@ -28294,9 +28295,9 @@
    "ambient": false,
    "generative": false,
    "fmhub": {
-    "sha": "cc852ecd",
+    "sha": "6b5e162e",
     "data": {
-     "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars and coven stage, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
+     "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars, coven & SCRYING crystal orb visualizers, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
      "author": "bemily",
      "kind": "groove",
      "play": "https://emilystgeist.github.io/fiendbox/webapp/emu/",
@@ -28913,7 +28914,7 @@
    "name": "PlayLoop FM",
    "author": "Perplex On",
    "repo": "PerplexOn/playloop-fm",
-   "ident": "(?:FM-1_9701\\d{4})|FM-1_97020001",
+   "ident": "(?:FM-1_9701\\d{4})|FM-1_97020100",
    "what": "A drum machine with 4 tracks of 16 steps, 48 built-in sounds and a synth editor, 16 punch-in effects, an LFO page, a humanize and random pattern generator, patterns and song mode. Ported from the Playdate. USB audio and MIDI, MIDI clock sync (USB, MIDI IN jack, Pocket Operator/Volca), MIDI notes…",
    "devices": [
     "m-vave-fm-1"
@@ -28924,7 +28925,7 @@
    "loader": null,
    "cheat": "https://perplexon.github.io/playloop-fm/",
    "install": null,
-   "card": "fw/cards/playloopfm-1c814e72.w640.webp",
+   "card": "fw/cards/playloopfm-bb7df03c.w640.webp",
    "color": "#FFC833",
    "video": null,
    "vintage": false,
@@ -28950,37 +28951,37 @@
    "commits7": 90,
    "commits1": 8,
    "site": "https://github.com/PerplexOn/playloop-fm",
-   "version": "2.0.1",
+   "version": "2.1.0",
    "date": "2026-12-09",
-   "published": "2026-12-09T07:23:16Z",
-   "pkg": "fw/playloopfm-2.0.1.fwsc",
-   "product": "FM-1_97020001",
+   "published": "2026-12-09T15:04:32Z",
+   "pkg": "fw/playloopfm-2.1.0.fwsc",
+   "product": "FM-1_97020100",
    "size": 610286,
-   "sha256": "5721b187c234e59b95358cd433cb171adc91cb15dcc88b9e469632d1e4fbe296",
-   "release": "https://github.com/PerplexOn/playloop-fm/releases/tag/v2.0.1",
-   "tag": "v2.0.1",
+   "sha256": "9696bc5fcabeb960d80037b1838888e795a9bc57bb8a001a57a9028169fd2d6a",
+   "release": "https://github.com/PerplexOn/playloop-fm/releases/tag/v2.1.0",
+   "tag": "v2.1.0",
    "srcref": null,
-   "mirror": "src/playloopfm-2.0.1.tar.gz",
+   "mirror": "src/playloopfm-2.1.0.tar.gz",
    "beta": false,
    "hid": {
     "keyboard": false,
     "mouse": false
    },
    "chip": "new",
-   "provCheck": "5721b187c234e59b95358cd433cb171adc91cb15dcc88b9e469632d1e4fbe296 2026-12-09",
+   "provCheck": "9696bc5fcabeb960d80037b1838888e795a9bc57bb8a001a57a9028169fd2d6a 2026-12-09",
    "provenance": {
-    "sha256": "5721b187c234e59b95358cd433cb171adc91cb15dcc88b9e469632d1e4fbe296",
+    "sha256": "9696bc5fcabeb960d80037b1838888e795a9bc57bb8a001a57a9028169fd2d6a",
     "verified": false,
     "note": "present, not verified: signed by workflow 'https://github.com/PerplexOn/playloop-fm/.github/workflows/release.yml@refs/heads/main', not a trusted one"
    },
-   "asset": "854248575 2026-12-09T07:23:15Z",
+   "asset": "855882550 2026-12-09T15:04:30Z",
    "assetPkg": "playloop-[\\d.]+\\.fwsc",
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/PerplexOn/playloop-fm/tree/v2.0.1",
-   "installs": 96,
-   "installs7": 96
+   "source": "https://github.com/PerplexOn/playloop-fm/tree/v2.1.0",
+   "installs": 98,
+   "installs7": 98
   },
   {
    "id": "crescent",
@@ -29051,8 +29052,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/dr-saff/crescent/tree/v0.8.2",
-   "installs": 37,
-   "installs7": 37
+   "installs": 40,
+   "installs7": 40
   },
   {
    "id": "tomba1",
@@ -29193,8 +29194,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/crystalin/fm1choirs/tree/v0.1.0",
-   "installs": 14,
-   "installs7": 14
+   "installs": 11,
+   "installs7": 11
   },
   {
    "id": "bigscreensfx",
@@ -29344,7 +29345,9 @@
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/PerilCrosser/perilcrosser-fm1/tree/v1.0.0"
+   "source": "https://github.com/PerilCrosser/perilcrosser-fm1/tree/v1.0.0",
+   "installs": 2,
+   "installs7": 2
   },
   {
    "id": "roboseq",
@@ -29583,8 +29586,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/rodrigoalbanovfx/rick-wright/tree/v0.16",
-   "installs": 40,
-   "installs7": 40
+   "installs": 45,
+   "installs7": 45
   },
   {
    "id": "twirl",
@@ -30167,8 +30170,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/pfkellogg/fm1-birds/tree/v1.0.0",
-   "installs": 23,
-   "installs7": 23,
+   "installs": 25,
+   "installs7": 25,
    "playAuto": true
   },
   {
@@ -30395,8 +30398,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/daemon-summoner/fm1-soundplant/tree/v1.0.1",
-   "installs": 7,
-   "installs7": 7
+   "installs": 8,
+   "installs7": 8
   },
   {
    "id": "affine",
@@ -30466,8 +30469,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/InigoHernandez/affine/tree/v0.3",
-   "installs": 5,
-   "installs7": 5
+   "installs": 11,
+   "installs7": 11
   },
   {
    "id": "bbbob",
@@ -30614,8 +30617,8 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/ruppert/organvave/tree/v.1.1.0",
-   "installs": 11,
-   "installs7": 11
+   "installs": 8,
+   "installs7": 8
   },
   {
    "id": "vibemachinebeatedition",
@@ -30837,8 +30840,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/salamattder/mino-lab/tree/v0.3",
-   "installs": 3,
-   "installs7": 3
+   "installs": 4,
+   "installs7": 4
   },
   {
    "id": "wt2",
@@ -31060,8 +31063,8 @@
    "dinghy": true,
    "dinghyv": 2,
    "source": "https://github.com/MatejGyarfas/drone-fm1/tree/v1.1",
-   "installs": 8,
-   "installs7": 8
+   "installs": 11,
+   "installs7": 11
   },
   {
    "id": "beatboxed",
@@ -31069,7 +31072,7 @@
    "name": "BeatBoxed",
    "author": "Lunar Eclipse Forge",
    "repo": "MadMooneyham/BeatBoxed",
-   "ident": "FM-1_76010000",
+   "ident": "(?:FM-1_76010000)|FM-1_76010200",
    "what": "A rhythm game: notes fall onto a drawn FM-1 in your browser, and you play them on its keys and knobs. Play well and the music fills out; miss and it thins. 22 synthesized tracks, originals and classics. This firmware makes the FM-1 the game's controller.",
    "devices": [
     "m-vave-fm-1"
@@ -31108,30 +31111,30 @@
    "commits7": 37,
    "commits1": 26,
    "site": "https://github.com/MadMooneyham/BeatBoxed",
-   "version": "1.1",
+   "version": "1.2",
    "date": "2026-12-09",
-   "published": "2026-12-09T00:36:38Z",
-   "pkg": "fw/beatboxed-1.0.fwsc",
-   "product": "FM-1_76010000",
+   "published": "2026-12-09T17:54:53Z",
+   "pkg": "fw/beatboxed-1.2.fwsc",
+   "product": "FM-1_76010200",
    "size": 616831,
-   "sha256": "75e6cfa7ae72ed8e122a2ac5ee9dce86914af12f633bfc449a738e23b7ab9d6a",
-   "release": "https://github.com/MadMooneyham/BeatBoxed/releases/tag/v1.1",
-   "tag": "v1.1",
+   "sha256": "44e8b3cc5ff11398be9bdb5e8bde459e9b4a26d85edb13e990b5c43e627d7ce3",
+   "release": "https://github.com/MadMooneyham/BeatBoxed/releases/tag/v1.2",
+   "tag": "v1.2",
    "srcref": null,
-   "mirror": "src/beatboxed-1.1.tar.gz",
+   "mirror": "src/beatboxed-1.2.tar.gz",
    "beta": false,
    "hid": {
     "keyboard": false,
     "mouse": false
    },
    "chip": "new",
-   "provCheck": "75e6cfa7ae72ed8e122a2ac5ee9dce86914af12f633bfc449a738e23b7ab9d6a 2026-12-09",
-   "asset": "852985008 2026-12-09T00:36:32Z",
+   "provCheck": "44e8b3cc5ff11398be9bdb5e8bde459e9b4a26d85edb13e990b5c43e627d7ce3 2026-12-09",
+   "asset": "856546794 2026-12-09T17:54:47Z",
    "assetPkg": "beatboxed-fm1-[\\d.]+\\.fwsc",
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/MadMooneyham/BeatBoxed/tree/v1.1"
+   "source": "https://github.com/MadMooneyham/BeatBoxed/tree/v1.2"
   },
   {
    "id": "sillon",
@@ -31362,9 +31365,7 @@
    "base": [],
    "dinghy": false,
    "dinghyv": 2,
-   "source": "https://github.com/quadracollision/qc33/tree/fm1-v0.1.0",
-   "installs": 2,
-   "installs7": 2
+   "source": "https://github.com/quadracollision/qc33/tree/fm1-v0.1.0"
   },
   {
    "id": "xchord",
@@ -31437,6 +31438,86 @@
    "dinghy": false,
    "dinghyv": 2,
    "source": "https://github.com/xrcstrecords/fm1-xchord/tree/v0.4.4"
+  },
+  {
+   "id": "kalk",
+   "kind": "groove",
+   "name": "KALK",
+   "author": "ShadyBaklawa",
+   "repo": "ShadyBaklawa/kalk-fm1",
+   "ident": "FM-1_846",
+   "what": "A Limelite-style beat composer on a lime-slice screen: five voices, 8 dark/techno/glitch kits and random kits, patterns and chains, 127 remixes, a gate lane, an XY effect you can record, an animated crusher, tape delay, reverb and a perc that follows your drums' pitch.",
+   "devices": [
+    "m-vave-fm-1"
+   ],
+   "editor": null,
+   "play": null,
+   "added": "2026-12-09",
+   "loader": null,
+   "cheat": null,
+   "install": null,
+   "card": "fw/cards/kalk-7258b31a.w640.webp",
+   "color": "#BEF03C",
+   "video": null,
+   "vintage": false,
+   "ambient": false,
+   "generative": false,
+   "fmhub": {
+    "sha": "a761c6c7",
+    "data": {
+     "what": "A Limelite-style beat composer on a lime-slice screen: five voices, 8 dark/techno/glitch kits and random kits, patterns and chains, 127 remixes, a gate lane, an XY effect you can record, an animated crusher, tape delay, reverb and a perc that follows your drums' pitch.",
+     "kind": "groove",
+     "color": "#BEF03C",
+     "image": "docs/screen.png",
+     "sounds": "own"
+    }
+   },
+   "stars": 0,
+   "talk": "https://github.com/ShadyBaklawa/kalk-fm1/issues",
+   "lic": "GPL-3.0",
+   "starsDay": "2026-12-09",
+   "commits": 21,
+   "commits30": 21,
+   "commits7": 4,
+   "commits1": 3,
+   "site": "https://github.com/ShadyBaklawa/kalk-fm1",
+   "version": "0.8.1",
+   "date": "2026-12-09",
+   "published": "2026-12-09T16:49:53Z",
+   "pkg": "fw/kalk-0.8.1.fwsc",
+   "product": "FM-1_846",
+   "size": 612218,
+   "sha256": "68e7ad9aa4b66d26603f360ae9240613f941c9fdf8656a66a249190da2a9dd27",
+   "release": "https://github.com/ShadyBaklawa/kalk-fm1/releases/tag/v0.8.1",
+   "tag": "v0.8.1",
+   "srcref": null,
+   "mirror": "src/kalk-0.8.1.tar.gz",
+   "beta": true,
+   "hid": {
+    "keyboard": false,
+    "mouse": false
+   },
+   "chip": "new",
+   "provCheck": "68e7ad9aa4b66d26603f360ae9240613f941c9fdf8656a66a249190da2a9dd27 2026-12-09",
+   "provenance": {
+    "sha256": "68e7ad9aa4b66d26603f360ae9240613f941c9fdf8656a66a249190da2a9dd27",
+    "repo": "ShadyBaklawa/kalk-fm1",
+    "commit": "69f52729ce231f6cdda3b7f596121e1a92a3ba30",
+    "ref": "refs/tags/v0.8.1",
+    "workflow": "zvenson/fm1-build/.github/workflows/build.yml@refs/tags/v1",
+    "signer": "https://github.com/zvenson/fm1-build/.github/workflows/build.yml@refs/tags/v1",
+    "run": "https://github.com/ShadyBaklawa/kalk-fm1/actions/runs/48354003421/attempts/1",
+    "verified": true,
+    "by": "cryptography"
+   },
+   "asset": "856316025 2026-12-09T16:52:44Z",
+   "assetPkg": "kalk-[\\d.]+\\.fwsc",
+   "base": [
+    "dinghy"
+   ],
+   "dinghy": true,
+   "dinghyv": 2,
+   "source": "https://github.com/ShadyBaklawa/kalk-fm1/tree/v0.8.1"
   }
  ],
  "smk37": {
@@ -33615,6 +33696,14 @@
    "youtube": null,
    "day": "2026-12-09",
    "name": ""
+  },
+  "shadybaklawa": {
+   "login": "ShadyBaklawa",
+   "avatar": null,
+   "youtube": null,
+   "day": "2026-12-09",
+   "name": "",
+   "default": true
   },
   "shan-sherif": {
    "login": "shan-sherif",

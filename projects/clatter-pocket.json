@@ -1,0 +1,52 @@
+{
+  "id": "clatter-pocket",
+  "name": "CLATTER Pocket",
+  "author": "allmyfriendsaresynths",
+  "summary": "A generative drum machine for the M-VAVE FM-1 with the LXR-02 sound engine and a 64-step sequencer.",
+  "categories": [
+    "drums"
+  ],
+  "links": {
+    "site": "https://github.com/clickysteve/clatter-pocket",
+    "install": "https://clatter-pocket.allmyfriendsaresynths.com/"
+  },
+  "updated": "2026-12-09T18:38:56Z",
+  "recommended": {
+    "release": "v1.0.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0.0",
+      "version": "1.0.0",
+      "channel": "stable",
+      "publishedAt": "2026-11-03T23:34:08Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/clickysteve/clatter-pocket/releases/download/v1.0.0/clatter-pocket-1.0.0-4d661dae.fwsc",
+          "size": 492084,
+          "sha256": "4d661dae903801385adc99abe3387474b059210f1c49037cef3ef1cacb6f5956",
+          "product": "FM-1_8133700",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "clickysteve/clatter-pocket",
+            "tag": "v1.0.0",
+            "assetId": "707493391"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/clickysteve/clatter-pocket/releases/tag/v1.0.0"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T18:38:56Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-09T19:09:13Z",
+  "firmwares": [
+    {
+      "id": "percolator",
+      "name": "Percolator",
+      "author": "R. Luke DuBois",
+      "kind": "drums",
+      "what": "A percussion sequencer with physically modeled shakers, step accents and ratchets.",
+      "version": "1.0",
+      "site": "https://github.com/rev3rend/percolator",
+      "install": "https://rev3rend.github.io/percolator/webapp/installer/",
+      "repo": "rev3rend/percolator",
+      "tag": "v1.0",
+      "asset": "799086673",
+      "pkg": null,
+      "product": "FM-1_900",
+      "size": 610086,
+      "sha256": "3e3f384147c74be3f4c1d4f13d3aeb405e95e766e5673a282c998802361c2f8a",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-11-27T05:15:29Z"
+    }
+  ]
+}

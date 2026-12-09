@@ -33,6 +33,7 @@ class ShrubTests(unittest.TestCase):
         (self.root / 'docs').mkdir()
         self.path = self.root / 'catalogs/shrub.json'
         self.original = json.loads((ROOT / 'catalogs/shrub.json').read_text())
+        self.original['firmwares'][0]['version'] = '1.00'
         self.path.write_text(json.dumps(self.original))
         (self.root / 'docs/verification.md').write_text('Evidence\n')
         self.meta = {'firmware': '2.00', 'date': '2026-11-16', 'commit': 'abc', 'dirty': False}

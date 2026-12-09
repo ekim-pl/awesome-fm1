@@ -1,0 +1,54 @@
+{
+  "id": "bluevocoder",
+  "name": "Blue Vocoder",
+  "author": "R. Luke DuBois",
+  "summary": "A 16-band vocoder with a built-in polyphonic synthesizer.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/rev3rend/bluevocoder",
+    "install": "https://rev3rend.github.io/bluevocoder/webapp/installer/"
+  },
+  "updated": "2026-12-09T19:09:13Z",
+  "recommended": {
+    "release": "v1.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.1",
+      "version": "1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-04T04:44:39Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/bluevocoder/releases/download/v1.1/bluevocoder-1.1.fwsc",
+          "size": 610086,
+          "sha256": "99e9ccc6dd8bda5f09899c64c5fbe351850b18b20fe1f6764dede6f6b8fab3c3",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/bluevocoder",
+            "tag": "v1.1",
+            "assetId": "830501962"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/bluevocoder/releases/tag/v1.1",
+            "https://github.com/rev3rend/bluevocoder/releases/download/v1.1/SHA256SUMS",
+            "https://idmnyu.github.io/audiolab/fm1.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T19:09:13Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

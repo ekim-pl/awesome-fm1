@@ -91,8 +91,6 @@ def verify_same_asset(previous, observed):
     previous_upstream = previous['upstream']
     if previous_upstream.get('assetId') != observed['upstream'].get('assetId'):
         raise ValueError('Reviewed GitHub asset ID changed; investigate manually')
-    if previous_upstream.get('commit', observed['upstream'].get('commit')) != observed['upstream'].get('commit'):
-        raise ValueError('Reviewed publisher build commit changed; investigate manually')
 
 
 def import_shrub(project, observed_at, proposed):
@@ -107,6 +105,8 @@ def import_shrub(project, observed_at, proposed):
     for old in project['releases']:
         if old['id'] == version:
             previous, = (row for row in old['artifacts'] if row['id'] == current['id'])
+            # The editor build can change while serving the same FM-1 package.
+            # Keep the commit recorded when these bytes were first inspected.
             verify_same_asset(previous, artifact)
             if old['id'] != release['id']:
                 raise ValueError('Publisher is serving an older reviewed SHRUB version')
@@ -138,12 +138,20 @@ def import_github(project, config, observed_at, proposed):
         if tag != anchor and published <= anchor_time:
             continue
         version = tag.removeprefix('v')
-        name = config['assetTemplate'].format(version=version)
-        matches = [asset for asset in row['assets'] if asset['name'] == name and asset['state'] == 'uploaded']
+        template = config['assetTemplate']
+        matches = []
+        for asset in row['assets']:
+            digest = re.fullmatch(r'sha256:([0-9a-f]{64})', asset.get('digest') or '')
+            if '{sha8}' in template and not digest:
+                continue
+            name = template.format(version=version, sha8=digest[1][:8] if digest else '')
+            if asset['name'] == name and asset['state'] == 'uploaded':
+                matches.append(asset)
         proposed.append(version)
         if len(matches) != 1:
-            raise ValueError(f'{repo}@{tag}: expected exactly one asset named {name}')
+            raise ValueError(f'{repo}@{tag}: expected exactly one asset matching {template}')
         asset = matches[0]
+        name = asset['name']
         url = asset['browser_download_url']
         if repository.check_github_url(url, repo, tag) != name:
             raise ValueError('GitHub asset URL and configured filename differ')

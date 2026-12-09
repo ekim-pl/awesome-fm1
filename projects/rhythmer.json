@@ -9,7 +9,7 @@
   "links": {
     "site": "https://jazzyrhythmer.github.io/rhythmer/"
   },
-  "updated": "2026-12-06T22:20:12Z",
+  "updated": "2026-12-09T18:40:29Z",
   "recommended": {
     "release": "v0.1.2-dev1",
     "artifact": "default"
@@ -156,7 +156,7 @@
         {
           "id": "default",
           "format": "fwsc",
-          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.2-dev1/Rhythmer.fwsc",
+          "url": "https://github.com/jazzyrhythmer/rhythmer/releases/download/v0.1.2-dev1/Rhythmer-v0.1.2-dev1.fwsc",
           "size": 828061,
           "sha256": "e91b3976880538839fb96d3230ae0f000e8fe3355f16b6e6012176ce1f3a51ac",
           "product": "FM-1_748023",

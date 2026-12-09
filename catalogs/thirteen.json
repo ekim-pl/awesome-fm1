@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-09T19:09:16Z",
+  "firmwares": [
+    {
+      "id": "thirteen",
+      "name": "Thirteen",
+      "author": "Hans Tammen",
+      "kind": "synth",
+      "what": "A microtonal drone instrument with granular sampling and support for custom samples.",
+      "version": "1.6",
+      "site": "https://github.com/hansteg/thirteenedo",
+      "install": "https://hansteg.github.io/thirteenedo/webapp/installer/",
+      "repo": "hansteg/thirteenedo",
+      "tag": "v1.6",
+      "asset": "853064259",
+      "pkg": null,
+      "product": "FM-1_900",
+      "size": 610086,
+      "sha256": "96367af221e3fc0dfeb645d8a5a997b775066da179e955ec61c46ca406154309",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-09T01:02:27Z"
+    }
+  ]
+}

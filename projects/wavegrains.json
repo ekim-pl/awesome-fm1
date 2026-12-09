@@ -1,0 +1,54 @@
+{
+  "id": "wavegrains",
+  "name": "Wavegrains",
+  "author": "R. Luke DuBois",
+  "summary": "A waveguide flute synthesizer with granular sampling and stereo effects.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/rev3rend/wavegrains",
+    "install": "https://rev3rend.github.io/wavegrains/webapp/installer/"
+  },
+  "updated": "2026-12-09T19:09:16Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-06T19:57:01Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/wavegrains/releases/download/v1.0/wavegrains-1.0.fwsc",
+          "size": 610086,
+          "sha256": "ca77c70b40f8ccc55664284b4f0bb3e70853d3c30f52294c008df45ce3ff87ed",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/wavegrains",
+            "tag": "v1.0",
+            "assetId": "842343124"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/wavegrains/releases/tag/v1.0",
+            "https://github.com/rev3rend/wavegrains/releases/download/v1.0/SHA256SUMS",
+            "https://idmnyu.github.io/audiolab/fm1.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T19:09:16Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

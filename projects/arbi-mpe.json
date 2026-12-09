@@ -9,9 +9,9 @@
   "links": {
     "site": "https://github.com/theprinterlightstudio-lab/MPE-Firmware"
   },
-  "updated": "2026-12-06T18:47:11Z",
+  "updated": "2026-12-09T18:40:29Z",
   "recommended": {
-    "release": "v1.0",
+    "release": "v1.0-bdc244a",
     "artifact": "default"
   },
   "releases": [
@@ -39,6 +39,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-06T18:47:11Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.0-bdc244a",
+      "version": "1.0",
+      "channel": "stable",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc",
+          "size": 610304,
+          "sha256": "a85615fb6404d113782f74bc926c9cc2ed4fbe43d343af22142536b9c25d9f23",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct",
+            "commit": "bdc244a3dc88373aaa042735e342594bad7e84a8"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/theprinterlightstudio-lab/MPE-Firmware/commit/bdc244a3dc88373aaa042735e342594bad7e84a8"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T18:40:29Z",
             "method": "fwsc-structure-crc"
           }
         }
