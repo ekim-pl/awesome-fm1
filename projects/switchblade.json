@@ -1,0 +1,55 @@
+{
+  "id": "switchblade",
+  "name": "Switch Blade",
+  "author": "Ollie Nicklin",
+  "summary": "Four-track FM-1 firmware with eight synth engines, scene sequencing and the BEAT-Z drum machine.",
+  "categories": [
+    "synth",
+    "drums"
+  ],
+  "links": {
+    "site": "https://ollienicklin.com/switchblade/",
+    "install": "https://ollienicklin.com/switchblade/flash/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-09T22:00:25Z",
+  "recommended": {
+    "release": "v2.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v2.0",
+      "version": "2.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-09T13:39:48Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/OllieNicklinUK/switchblade/releases/download/v2.0/switchblade-2.0.fwsc",
+          "size": 610260,
+          "sha256": "ac019cb5b67ba4ef3f5bf9e25854be1c18c8b82fc765256901e01805460edd91",
+          "product": "FM-1_9420",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "OllieNicklinUK/switchblade",
+            "tag": "v2.0",
+            "assetId": "855554450"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/OllieNicklinUK/switchblade/releases/tag/v2.0",
+            "https://github.com/OllieNicklinUK/switchblade/releases/download/v2.0/SHA256SUMS"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T22:00:25Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

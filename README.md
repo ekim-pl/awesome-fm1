@@ -40,6 +40,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [ChoralRoot](https://github.com/Quixotic7/ChoralRootFM1), chord instrument | Quixotic7 | [Catalog](catalogs/choralroot.json) · [Verification history](docs/choralroot-verification.md) |
 | FM-1 | [Rhythmer](https://jazzyrhythmer.github.io/rhythmer/), groovebox | Jazzy Rhythmer | [Catalog](catalogs/rhythmer.json) · [GitHub Releases](https://github.com/jazzyrhythmer/rhythmer/releases) · [Verification](docs/jazzy-rhythmer-verification.md) |
 | FM-1 | [JAZZY](https://jazzyrhythmer.github.io/jazzy/), multi-engine synthesizer and drum firmware | Jazzy Rhythmer | [Catalog](catalogs/jazzy.json) · [GitHub Releases](https://github.com/jazzyrhythmer/jazzy/releases) · [Verification](docs/jazzy-rhythmer-verification.md) |
+| FM-1 | [FMPC3000](https://jazzyrhythmer.github.io/fmpc3000/), lo-fi sampler and sequencer | Jazzy Rhythmer | [Catalog](catalogs/fmpc3000.json) · [Verification](docs/fmpc3000-verification.md) |
 | FM-1 | [OG Synth](https://ogsynth.cc/), multi-engine synthesizer | Mike Johnson Beats | [Catalog](catalogs/og-synth.json) · [Verification](docs/og-synth-verification.md) |
 | FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Catalog](catalogs/arbi-mpe.json) · [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
 | FM-1 | [EXS/MT4](https://exsiderurgica.github.io/turing-groovebox-site/mt4/), four-voice generative groovebox | Exsiderurgica | [Catalog](catalogs/exs-mt4.json) · [Verification](docs/exs-mt4-verification.md) |
@@ -48,6 +49,8 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [SUPER16](https://danzaimusic.com/firmware/super16/), 16-bit console-inspired groovebox | DanZai | [Catalog](catalogs/danzai-super16.json) · [Browser installer](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) |
 | FM-1 | [STEPPA](https://danzaimusic.com/firmware/steppa/), bass-music groovebox | DanZai | [Catalog](catalogs/danzai-steppa.json) · [Browser installer](https://danzaimusic.com/firmware/steppa/install/) |
 | FM-1 | [INTREPID](https://danzaimusic.com/firmware/intrepid/), weather-driven generative instrument | DanZai | [Catalog](catalogs/danzai-intrepid.json) · [Browser installer](https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html) |
+| FM-1 | [Switch Blade](https://github.com/OllieNicklinUK/switchblade), four-track synthesizer with a drum machine | Ollie Nicklin | [Catalog](catalogs/switchblade.json) · [Verification](docs/switchblade-verification.md) |
+| FM-1 | [MediAdTor](https://github.com/AdTurntables/MediAdTor), low-latency Bluetooth audio bridge (beta) | AdTurntables | [Catalog](catalogs/mediadtor.json) · [Verification](docs/mediadtor-verification.md) |
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
 

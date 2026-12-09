@@ -1,0 +1,54 @@
+{
+  "id": "mediadtor",
+  "name": "MediAdTor",
+  "author": "AdTurntables",
+  "summary": "Low-latency Bluetooth audio bridge for the M-VAVE FM-1 with 3.5 mm line out or a USB audio interface through a powered hub.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://github.com/AdTurntables/MediAdTor",
+    "install": "https://adturntables.github.io/MediAdTor/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-09T22:04:09Z",
+  "recommended": {
+    "release": "v0.6-beta",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.6-beta",
+      "version": "0.6-beta",
+      "channel": "beta",
+      "publishedAt": "2026-12-09T21:01:38Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/AdTurntables/MediAdTor/releases/download/v0.6-beta/mediadtor-0.6.fwsc",
+          "size": 487988,
+          "sha256": "5f12db5300b906a3892d0a01b020603395b6bbb38c1d61cb1178a302c685494f",
+          "product": "FM-1_8000006",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "AdTurntables/MediAdTor",
+            "tag": "v0.6-beta",
+            "assetId": "857239325"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/AdTurntables/MediAdTor/releases/tag/v0.6-beta",
+            "https://api.github.com/repos/AdTurntables/MediAdTor/releases/assets/857239325"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-09T22:04:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
