@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:25:40Z",
+  "updated": "2026-12-12T10:43:01Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -65,19 +65,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A 16-band vocoder with a built-in polyphonic synthesizer.",
-      "version": "1.1",
+      "version": "1.2",
       "site": "https://github.com/rev3rend/bluevocoder",
       "install": "https://rev3rend.github.io/bluevocoder/webapp/installer/",
       "repo": "rev3rend/bluevocoder",
-      "tag": "v1.1",
-      "asset": "830501962",
+      "tag": "v1.2",
+      "asset": "864286231",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "99e9ccc6dd8bda5f09899c64c5fbe351850b18b20fe1f6764dede6f6b8fab3c3",
+      "sha256": "bc71228e03da42a16aee63a807186a66ccdbb4e9c804a9492831d0cbd4754ab2",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-04T04:44:39Z"
+      "published": "2026-12-11T07:38:52Z"
     },
     {
       "id": "choralroot",
@@ -363,7 +363,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "2.02",
+      "version": "2.17",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -372,8 +372,8 @@
       "asset": null,
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
-      "size": 691864,
-      "sha256": "0ab06220bd1c8b2662739030867946098b93c3c618dec69a24d468a46aa8ca21",
+      "size": 691352,
+      "sha256": "640103ba9c023d90fb52a765263f73f0aeaa510bde6f242c2685c99913b7c5f3",
       "chip": "unknown",
       "beta": true
     },
@@ -439,19 +439,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A paraphonic string ensemble with chord hold and an arpeggiator.",
-      "version": "1.1",
+      "version": "1.2",
       "site": "https://github.com/rev3rend/solinaesque",
       "install": "https://rev3rend.github.io/solinaesque/webapp/installer/",
       "repo": "rev3rend/solinaesque",
-      "tag": "v1.1",
-      "asset": "851247825",
+      "tag": "v1.2",
+      "asset": "868207916",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "5c737cbbdce0ddb63cead2a6bbe9b6c6d097cb570c3bb73de4aeb4ea78bf576e",
+      "sha256": "2e7c7decf71196f0a3037df0b381e36453fb5e73c4824d3dea3d1f9de3f5b1ea",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-08T16:20:18Z"
+      "published": "2026-12-12T02:13:02Z"
     },
     {
       "id": "switchblade",

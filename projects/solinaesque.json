@@ -10,9 +10,9 @@
     "site": "https://github.com/rev3rend/solinaesque",
     "install": "https://rev3rend.github.io/solinaesque/webapp/installer/"
   },
-  "updated": "2026-12-09T19:09:13Z",
+  "updated": "2026-12-12T10:43:01Z",
   "recommended": {
-    "release": "v1.1",
+    "release": "v1.2",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-09T19:09:13Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.2",
+      "version": "1.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-12T02:13:02Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/solinaesque/releases/download/v1.2/solinaesque-1.2.fwsc",
+          "size": 610086,
+          "sha256": "2e7c7decf71196f0a3037df0b381e36453fb5e73c4824d3dea3d1f9de3f5b1ea",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/solinaesque",
+            "tag": "v1.2",
+            "assetId": "868207916"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/solinaesque/releases/tag/v1.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-12T10:43:01Z",
             "method": "fwsc-structure-crc"
           }
         }
