@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:09:13Z",
+  "updated": "2026-12-12T10:43:01Z",
   "firmwares": [
     {
       "id": "solinaesque",
@@ -7,19 +7,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A paraphonic string ensemble with chord hold and an arpeggiator.",
-      "version": "1.1",
+      "version": "1.2",
       "site": "https://github.com/rev3rend/solinaesque",
       "install": "https://rev3rend.github.io/solinaesque/webapp/installer/",
       "repo": "rev3rend/solinaesque",
-      "tag": "v1.1",
-      "asset": "851247825",
+      "tag": "v1.2",
+      "asset": "868207916",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "5c737cbbdce0ddb63cead2a6bbe9b6c6d097cb570c3bb73de4aeb4ea78bf576e",
+      "sha256": "2e7c7decf71196f0a3037df0b381e36453fb5e73c4824d3dea3d1f9de3f5b1ea",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-08T16:20:18Z"
+      "published": "2026-12-12T02:13:02Z"
     }
   ]
 }
