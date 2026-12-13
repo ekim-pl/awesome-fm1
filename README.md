@@ -62,17 +62,18 @@ See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recomme
 - **SMK-37 Factory V16:** The [standalone V16 feed](official/smk37-stock.json) contains the factory packages for SMK-37 Pro and Elite.
 - **The Firmware Hub:** The [daily refresh workflow](.github/workflows/third-party.yml) publishes an unchanged [snapshot of the source catalog](https://ekim-pl.github.io/awesome-fm1/tfh/catalog.json). Resolve relative URLs against the original host. Firmware list by [The Firmware Hub](https://thefirmwarehub.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The makers retain rights to their descriptions and artwork.
 
+- **Mutant Cloud:** The daily refresh publishes the [Awesome FM-1 Mutant Cloud package index](https://ekim-pl.github.io/awesome-fm1/mutant/catalog.json) with metadata credited to Mutant Cloud and the firmware authors. The index links to the original packages. Clients can also use the [upstream catalog](https://mutant.cloud/catalog.json). The [upstream license notice](https://github.com/konsumer/mutantcloud#license) covers code and identifies ownership of maker listings.
 - **Combined catalog:** subscribe to one feed for FM-1, SMK-37 Pro and SMK-37 Elite via [GitHub Pages](https://ekim-pl.github.io/awesome-fm1/catalog.json) or [raw GitHub](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json).
 - **Individual catalogs:** subscribe to a specific project or model from the table above. Using the combined feed alongside an individual feed duplicates its offers. Check the [tested Flasher behavior](docs/migration-rollout.md#zgodność-flashera) for SMK-37 download and install-policy results.
 - **Versioned repository:** the [unsigned index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) contains all project records and their release histories. Signed snapshots require [publisher configuration](docs/firmware-repository.md#publish-a-signed-repository).
 
-FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The Hub is enabled by default and Awesome FM-1 is opt-in. The app also supports custom JSON subscriptions. Unknown hardware compatibility remains subject to the app’s installation policy.
+Android FM-1 Flasher enables Awesome FM-1, Awesome M-VAVE, Awesome The Firmware Hub and Awesome FM-1 Mutant Cloud by default. Direct Mutant Cloud is optional. The app also supports custom JSON subscriptions. Unknown hardware compatibility remains subject to the app’s installation policy.
 
 ## Third-party discovery catalog
 
 [third-party/catalog.json](third-party/catalog.json) is an automatically refreshed discovery list, separate from the reviewed firmware directory above. Candidate projects come from [2bbb's firmware collection](https://github.com/2bbb/fm1-firmware-collection) and the firmware section of [aroum's directory](https://github.com/aroum/fm1-custom-fw).
 
-The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/` or their exports in `catalogs/`. The standalone feeds under `official/`, `tfh/`, and `third-party/` are excluded from the build. The catalog tests check this separation.
+The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/` or their exports in `catalogs/`. The standalone feeds under `official/`, `tfh/`, `mutant/`, and `third-party/` are excluded from the build. The catalog tests check this separation.
 
 Entries are unreviewed and may describe other devices, tools, unavailable projects or works in progress. Entries whose GitHub repository returned HTTP 404 or 410 carry `"active": false`. Filtered duplicates retain this flag in `aggregation.cleanup.removed`. Missing metadata remains null. It does **not** satisfy the installation catalog schema; do not use it by itself to authorize downloads or flashing.
 

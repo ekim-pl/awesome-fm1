@@ -47,6 +47,8 @@ def build():
     shutil.copytree(ROOT / 'official', OUT / 'official', dirs_exist_ok=True)
     (OUT / 'tfh').mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'tfh/catalog.json', OUT / 'tfh/catalog.json')
+    (OUT / 'mutant').mkdir(exist_ok=True)
+    shutil.copyfile(ROOT / 'mutant/catalog.json', OUT / 'mutant/catalog.json')
     (OUT / 'third-party').mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'third-party/catalog.json', OUT / 'third-party/catalog.json')
     for asset in ('logo.svg', 'favicon.ico', 'ekim-logo.webp'):
