@@ -3,6 +3,10 @@ name: Daily GitHub popularity
 on:
   schedule:
     - cron: '17 5 * * *'
+  workflow_run:
+    workflows: ['Refresh third-party catalog']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -19,7 +23,11 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
     permissions:
       contents: write
     uses: ./.github/workflows/popularity-attempt.yml

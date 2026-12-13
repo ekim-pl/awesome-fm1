@@ -41,7 +41,16 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          if [[ "$DRY_RUN" == true || ( "$GITHUB_EVENT_NAME" == schedule && ! -f popularity.json ) ]]; then
+          # The scheduled run backs up the refresh triggered by third-party.yml.
+          if [[ "$GITHUB_EVENT_NAME" == schedule && -f popularity.json ]]; then
+            updated=$(python -c 'import json; print(json.load(open("popularity.json"))["updated"])')
+            cutoff="$(date -u +%F)T03:17:00Z"
+            if [[ "$updated" == "$cutoff" || "$updated" > "$cutoff" ]]; then
+              echo "Popularity already updated at $updated. Skipping scheduled collection." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          if [[ "$DRY_RUN" == true || ( "$GITHUB_EVENT_NAME" != workflow_dispatch && ! -f popularity.json ) ]]; then
             python -m scripts.refresh_popularity --dry-run
           else
             python -m scripts.refresh_popularity
