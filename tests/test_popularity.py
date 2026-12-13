@@ -37,3 +37,23 @@ class PopularityTests(unittest.TestCase):
                        {"extra": "x" * 2097152}, {"algorithmVersion": 2}):
             with self.assertRaises(ValueError):
                 p.validate_index(json.loads(EXAMPLE.read_text()) | change)
+
+    def test_midrank(self):
+        values = dict(enumerate([0, 2, 2, 6, None]))
+        self.assertEqual(p.percentiles(values), dict(enumerate([0, 50, 50, 100, None])))
+        self.assertEqual(p.percentiles({"a": 3}), {"a": 100})
+
+    def test_no_positives(self):
+        for value in (0, None):
+            values = dict.fromkeys("ab", value)
+            self.assertEqual(p.percentiles(values), values)
+
+    def test_example_scores(self):
+        rows = json.loads(EXAMPLE.read_text())["repositories"]
+        expected = {"demo/alpha": 60.0, "demo/beta": 37.5}
+        self.assertEqual(p.score_repos(rows), expected)
+        self.assertEqual(p.score_repos(dict(reversed(rows.items()))), expected)
+
+    def test_half_up(self):
+        rows = {i: dict(stars=i, forks=0, downloads=0) for i in range(1, 21)}
+        self.assertEqual(p.score_repos(rows)[1], 2.3)
