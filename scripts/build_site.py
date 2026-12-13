@@ -5,6 +5,12 @@ import shutil
 from html import escape
 from pathlib import Path
 
+if __package__:
+    from .pages_template.scripts.pages_theme import THEME, document, translation
+else:
+    from pages_template.scripts.pages_theme import THEME, document, translation
+
+PROTECTED_NAMES = r"\b(?:SMK-37(?: Pro| Elite)?|(?:M-VAVE )?FM-1(?: Flasher)?|DX7|V016|OPEN V01)\b"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
 REPO = 'https://github.com/ekim-pl/awesome-fm1'
@@ -41,8 +47,9 @@ def build():
     feeds = [(path.name, json.loads(path.read_text(encoding='utf-8'))['firmwares'])
              for path in sorted((ROOT / 'catalogs').glob('*.json'))]
     OUT.mkdir(exist_ok=True)
-    for asset in ('style.css', 'translate.js'):
-        shutil.copyfile(ROOT / 'website' / asset, OUT / asset)
+    shutil.copyfile(ROOT / 'website/style.css', OUT / 'style.css')
+    for asset in ('translate.css', 'translate.js'):
+        shutil.copyfile(THEME / 'assets' / asset, OUT / asset)
     shutil.copyfile(ROOT / 'catalog.json', OUT / 'catalog.json')
     if (ROOT / 'popularity.json').is_file():
         shutil.copyfile(ROOT / 'popularity.json', OUT / 'popularity.json')
@@ -59,6 +66,7 @@ def build():
     for asset in ('logo.svg', 'favicon.ico', 'ekim-logo.webp'):
         shutil.copyfile(ROOT / 'assets/branding' / asset, OUT / asset)
     script_version = hashlib.sha256((OUT / 'translate.js').read_bytes()).hexdigest()[:12]
+    translation_style_version = hashlib.sha256((OUT / 'translate.css').read_bytes()).hexdigest()[:12]
     style_version = hashlib.sha256((OUT / 'style.css').read_bytes()).hexdigest()[:12]
     logo_version = hashlib.sha256((OUT / 'logo.svg').read_bytes()).hexdigest()[:12]
     personal_logo_version = hashlib.sha256((OUT / 'ekim-logo.webp').read_bytes()).hexdigest()[:12]
@@ -75,14 +83,12 @@ def build():
             f' · {link(prefix + "catalogs/" + filename, t["standaloneFeed"])}</li>'
             for filename, rows in feeds for row in rows
         )
-        html = f'''<!doctype html>
-<html lang="en"><head>{GTM}<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Awesome FM-1 — {escape(t['directory'])}</title><meta name="description" content="{escape(t['intro'], quote=True)}"><link rel="canonical" href="{BASE}/"><link rel="icon" href="{prefix}favicon.ico?v={favicon_version}" sizes="any"><link rel="stylesheet" href="{prefix}style.css?v={style_version}"><meta name="theme-color" content="#121817"></head>
-<body><a class="skip" href="#main">{t['skip']}</a><header><a class="brand" translate="no" href="{prefix or './'}"><img src="{prefix}logo.svg?v={logo_version}" alt="" width="48" height="48"><span class="brand-name">AWESOME <span>FM-1</span></span></a><nav class="languages" aria-label="Choose language">
-<div class="gtranslate_wrapper notranslate" translate="no" data-preferred="{preferred}"></div>
-<span class="translation-help">Use your browser’s Translate option</span>
-<script defer src="{prefix}translate.js?v={script_version}"></script>
-<script defer src="https://cdn.gtranslate.net/widgets/latest/globe.js"></script>
-</nav>{icon_link(REPO, 'GitHub', ICONS['GitHub'], 'github')}</header>
+        language_control = translation(
+            f"{prefix}translate.js?v={script_version}", preferred=preferred, protected_pattern=PROTECTED_NAMES,
+        )
+        head = f'''{GTM}<title>Awesome FM-1 — {escape(t['directory'])}</title><meta name="description" content="{escape(t['intro'], quote=True)}"><link rel="canonical" href="{BASE}/"><link rel="icon" href="{prefix}favicon.ico?v={favicon_version}" sizes="any"><link rel="stylesheet" href="{prefix}style.css?v={style_version}"><link rel="stylesheet" href="{prefix}translate.css?v={translation_style_version}"><meta name="theme-color" content="#121817">'''
+        body = f'''<a class="skip" href="#main">{t['skip']}</a><header><a class="brand" translate="no" href="{prefix or './'}"><img src="{prefix}logo.svg?v={logo_version}" alt="" width="48" height="48"><span class="brand-name">AWESOME <span>FM-1</span></span></a><nav class="languages" aria-label="Choose language">
+{language_control}</nav>{icon_link(REPO, 'GitHub', ICONS['GitHub'], 'github')}</header>
 <main id="main"><section class="hero"><div><p class="kicker">{t['eyebrow']}</p><h1>{t['title']}</h1><p class="intro">{t['intro']}</p><div class="actions">{link('#catalog', t['directory'], 'button')}{link('#contribute', t['contribute'])}</div></div><div class="synth" translate="no" aria-hidden="true"><div class="synth-top">AWESOME FM-1 <span>COMMUNITY / 001</span></div><div class="display"><span>FIND YOUR NEXT SOUND</span><svg viewBox="0 0 400 120"><path d="M0 60H25L45 12 70 108 95 12 120 108 145 12 170 108 195 12 220 108 245 12 270 108 295 12 320 108 345 12 370 60H400"/></svg><b>FM—1</b></div><div class="knobs"><i></i><i></i><i></i><span>EXPLORE<br>CREATE<br>CONTRIBUTE</span></div></div></section>
 <section class="companion"><p class="kicker">01 / FM-1 FLASHER</p><h2>{t['flasherTitle']}</h2><p>{t['flasherText']}</p><div class="links">{link(FLASHER + '/', t['flasherLink'])}{link('https://github.com/ekim-pl/android-fm1-flasher', t['flasherRepo'])}</div></section>
 <section id="contribute" class="contribute"><div><p class="kicker">02 / PULL REQUEST</p><h2>{t['joinTitle']}</h2><p>{t['joinText']}</p>{link(REPO + '/blob/main/README.md#contributing', t['guidelines'], 'button')}</div><div><ol>{''.join('<li>' + escape(step) + '</li>' for step in t['steps'])}</ol><p class="note">{t['rules']}</p></div></section>
@@ -99,7 +105,8 @@ def build():
 </ul>
 <p>{escape(t['sourcesThanks'])}</p>
 <p>{link(REPO + '/blob/main/docs/firmware-repository.md#licensing-and-external-sources', t['sourcesGuide'])}</p>
-</section></main><footer><span class="footer-brand" translate="no"><img src="{prefix}logo.svg?v={logo_version}" alt="" width="28" height="28">Awesome FM-1</span><p>{t['footer']} {link(REPO + '/blob/main/LICENSE.md', t['licenseLink'])}</p><nav class="footer-links" aria-label="{t['socialLabel']}"><a class="personal-site" href="https://ekim-pl.github.io/" aria-label="{escape(t['home'], quote=True)}" title="{escape(t['home'], quote=True)}"><img class="personal-site-logo" src="{prefix}ekim-logo.webp?v={personal_logo_version}" alt="" width="70" height="28" loading="lazy" decoding="async"></a>{icon_link('https://github.com/ekim-pl', t['githubProfile'], ICONS['GitHub'])}{icon_link('https://www.youtube.com/@ekim-pl', 'YouTube', ICONS['YouTube'])}{icon_link('https://www.instagram.com/ekimpl/', 'Instagram', ICONS['Instagram'])}{icon_link('https://www.tiktok.com/@ekim_pl', 'TikTok', ICONS['TikTok'])}{icon_link('https://discord.com/users/1422549758785880215', 'Discord', ICONS['Discord'])}</nav></footer></body></html>'''
+</section></main><footer><span class="footer-brand" translate="no"><img src="{prefix}logo.svg?v={logo_version}" alt="" width="28" height="28">Awesome FM-1</span><p>{t['footer']} {link(REPO + '/blob/main/LICENSE.md', t['licenseLink'])}</p><nav class="footer-links" aria-label="{t['socialLabel']}"><a class="personal-site" href="https://ekim-pl.github.io/" aria-label="{escape(t['home'], quote=True)}" title="{escape(t['home'], quote=True)}"><img class="personal-site-logo" src="{prefix}ekim-logo.webp?v={personal_logo_version}" alt="" width="70" height="28" loading="lazy" decoding="async"></a>{icon_link('https://github.com/ekim-pl', t['githubProfile'], ICONS['GitHub'])}{icon_link('https://www.youtube.com/@ekim-pl', 'YouTube', ICONS['YouTube'])}{icon_link('https://www.instagram.com/ekimpl/', 'Instagram', ICONS['Instagram'])}{icon_link('https://www.tiktok.com/@ekim_pl', 'TikTok', ICONS['TikTok'])}{icon_link('https://discord.com/users/1422549758785880215', 'Discord', ICONS['Discord'])}</nav></footer>'''
+        html = document('en', head, body)
         target = OUT / preferred
         target.mkdir(exist_ok=True)
         (target / 'index.html').write_text(html, encoding='utf-8')

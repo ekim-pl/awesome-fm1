@@ -94,7 +94,7 @@ Keep the cache under `.cache/fm1-catalog` between runs to limit Hub catalog requ
 
 The [project website](https://ekim-pl.github.io/awesome-fm1/) is published in English. The GTranslate globe in the header offers automatic translation. Older language links open the English page and request the corresponding translation.
 
-Build locally with `python3 scripts/build_site.py`. Output goes to `_site/`. Edit [English content](website/content.json), [styles](website/style.css) and [GTranslate settings](website/translate.js). The website lists recommended releases from the generated standalone catalogs and links to the original publishers, JSON feeds, and contribution guidelines. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys from `main` after pushes, successful discovery refreshes, manual runs and on a weekly schedule. GitHub Pages must use **GitHub Actions** as its source.
+Build locally with `python3 scripts/build_site.py`. Output goes to `_site/`. Edit [English content](website/content.json), [styles](website/style.css) and [shared Pages translation component](scripts/pages_template/theme/assets/translate.js). The website lists recommended releases from the generated standalone catalogs and links to the original publishers, JSON feeds, and contribution guidelines. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys from `main` after pushes, successful discovery refreshes, manual runs and on a weekly schedule. GitHub Pages must use **GitHub Actions** as its source.
 
 ## Contributing
 

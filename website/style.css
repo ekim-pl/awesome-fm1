@@ -19,18 +19,4 @@ header nav{align-items:center}
 
 .flasher-promo .store-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.flasher-promo .store-badges img{width:auto;height:28px;border-radius:0}
 
-/* Keep the browser translation hint available if the CDN is blocked. */
-.gtranslate_wrapper { line-height: 0; }
-.gtranslate_wrapper .gglobe { opacity: 1; }
-.gtranslate_wrapper:empty, .gtranslate_wrapper:not(:empty):not(.unavailable) + .translation-help { display: none; }
-.translation-help { color: var(--muted); font-size: .8rem; }
-.gglobe:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 50%; }
-header .languages .gsatelite { background: var(--panel); border-radius: 50%; box-shadow: 0 0 0 3px var(--bg); }
-.gtranslate_wrapper .gsatelites { position: absolute; top: 0; left: 0; }
-@media (max-width: 760px) {
-  /* Keep the smaller globe easy to tap without changing its orbit geometry. */
-  .gtranslate_wrapper .gglobe { position: relative; }
-  .gtranslate_wrapper .gglobe::before { content: ""; position: absolute; inset: -6px; }
-  .gtranslate_wrapper .gsatelite.gt-current-lang img { transform: none; box-shadow: 0 0 0 2px var(--accent); }
-}
 @media (max-width: 760px) { header:has(.gtranslate_wrapper:is(:empty, .unavailable)) { flex-wrap: wrap; } }
