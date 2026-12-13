@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Publish a package index using metadata from the Mutant Cloud catalog."""
+
+import argparse
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from aggregate_third_party import Fetcher, atomic_write
+
+UPSTREAM = "https://mutant.cloud/catalog.json"
+SUPPORTED_PRODUCT = re.compile(r"(?:FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}")
+PACKAGE_FIELDS = ("pkg", "product", "size", "sha256")
+LISTING_FIELDS = (
+    "id", "entry", "name", "author", "repo", "version", "date", "kind", "chip",
+    "beta", "lic", "site",
+)
+
+
+def supported_package(row):
+    return bool(SUPPORTED_PRODUCT.fullmatch(row["product"])) and 960 <= row["size"] <= 4_194_304
+
+
+def https_url(value):
+    if not isinstance(value, str):
+        return False
+    url = urlsplit(value)
+    return url.scheme == "https" and bool(url.hostname) and url.username is None
+
+
+def package_index(data):
+    rows = data.get("firmwares")
+    updated = data.get("updated")
+    if (not isinstance(rows, list) or not 1 <= len(rows) <= 5000 or data.get("count") != len(rows)
+            or not isinstance(updated, str) or not updated.strip()):
+        raise ValueError("Invalid Mutant Cloud catalog header")
+
+    def package(row):
+        if (not isinstance(row, dict) or not https_url(row.get("pkg"))
+                or not isinstance(row.get("product"), str) or not row["product"].strip()
+                or type(row.get("size")) is not int
+                or not isinstance(row.get("sha256"), str) or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])):
+            raise ValueError("Invalid Mutant Cloud package")
+        return {key: row[key] for key in PACKAGE_FIELDS}
+
+    ids = set()
+    firmwares = []
+    for row in rows:
+        record = package(row)
+        id_, name = row.get("id"), row.get("name")
+        if (not isinstance(id_, str) or not 1 <= len(id_) <= 256 or id_ == "mvave-stock" or id_ in ids
+                or not isinstance(name, str) or not name.strip()):
+            raise ValueError("Invalid or duplicate Mutant Cloud listing")
+        ids.add(id_)
+        if not supported_package(record):
+            continue
+        record.update({key: row[key] for key in LISTING_FIELDS if row.get(key) is not None})
+        firmwares.append(record)
+
+    if not firmwares:
+        raise ValueError("No compatible FM-1 or SMK-37 packages in Mutant Cloud catalog")
+    result = {"updated": updated, "hub": "https://mutant.cloud", "upstream": UPSTREAM,
+              "count": len(firmwares), "firmwares": firmwares}
+    stock = data.get("stock")
+    if stock is not None:
+        record = package(stock)
+        if not https_url(stock.get("source")):
+            raise ValueError("Invalid Mutant Cloud stock source")
+        if supported_package(record):
+            result["stock"] = {**record, "source": stock["source"]}
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=Path("mutant/catalog.json"))
+    parser.add_argument("--cache-dir", type=Path, default=Path(".cache/fm1-catalog"))
+    parser.add_argument("--offline", action="store_true", help="Use the cached catalog")
+    args = parser.parse_args()
+    response = Fetcher(args.cache_dir, args.offline).get(UPSTREAM)
+    index = package_index(json.loads(response["text"]))
+    atomic_write(args.output, json.dumps(index, ensure_ascii=False, indent=2) + "\n")
+    print(f"Written: {args.output} ({index['count']} packages)")
+
+
+if __name__ == "__main__":
+    main()
