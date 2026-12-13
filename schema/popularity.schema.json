@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schemaVersion", "algorithmVersion", "updated", "repositories", "aliases"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "algorithmVersion": {"const": 1},
+    "updated": {"$ref": "#/$defs/time"},
+    "repositories": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/key"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["stars", "downloads", "forks", "score", "observedAt"],
+        "properties": {
+          "stars": {"$ref": "#/$defs/count"},
+          "forks": {"$ref": "#/$defs/count"},
+          "downloads": {"anyOf": [{"$ref": "#/$defs/count"}, {"type": "null"}]},
+          "score": {"type": "number", "minimum": 0, "maximum": 100},
+          "observedAt": {"$ref": "#/$defs/time"}
+        }
+      }
+    },
+    "aliases": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/key"},
+      "additionalProperties": {"$ref": "#/$defs/key"}
+    }
+  },
+  "$defs": {
+    "key": {"type": "string", "pattern": "^[a-z0-9-]+/(?![.]{1,2}$)[a-z0-9_.-]+(?![\\s\\S])"},
+    "time": {"type": "string", "format": "date-time", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", "maxLength": 20},
+    "count": {"type": "integer", "minimum": 0, "maximum": 9223372036854775807}
+  }
+}

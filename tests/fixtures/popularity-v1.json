@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "algorithmVersion": 1,
+  "updated": "2026-12-13T04:00:00Z",
+  "repositories": {
+    "demo/alpha": {
+      "stars": 12, "downloads": 0, "forks": 2,
+      "score": 60.0, "observedAt": "2026-12-13T04:00:00Z"
+    },
+    "demo/beta": {
+      "stars": 6, "downloads": null, "forks": 0,
+      "score": 37.5, "observedAt": "2026-12-13T04:00:00Z"
+    }
+  },
+  "aliases": {"old/alpha": "demo/alpha"}
+}
