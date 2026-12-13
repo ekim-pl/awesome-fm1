@@ -4,7 +4,7 @@
 
 [![Catalog CI](https://github.com/ekim-pl/awesome-fm1/actions/workflows/catalog-ci.yml/badge.svg)](https://github.com/ekim-pl/awesome-fm1/actions/workflows/catalog-ci.yml)
 [![Website build](https://github.com/ekim-pl/awesome-fm1/actions/workflows/pages.yml/badge.svg)](https://github.com/ekim-pl/awesome-fm1/actions/workflows/pages.yml)
-[![Project website](https://img.shields.io/badge/website-awesome--fm1-blue)](https://ekim-pl.github.io/awesome-fm1/en/)
+[![Project website](https://img.shields.io/badge/website-awesome--fm1-blue)](https://ekim-pl.github.io/awesome-fm1/)
 
 A community-maintained directory of firmware for the **M-VAVE FM-1**, **SMK-37 Pro** and **SMK-37 Elite**. Discover projects, find their original publishers, and help keep firmware sources accurate and accessible.
 
@@ -54,7 +54,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
 
-See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
+See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
 
 ## Use the catalogs
 
@@ -92,9 +92,9 @@ Keep the cache under `.cache/fm1-catalog` between runs to limit Hub catalog requ
 
 ## Project website
 
-The GitHub Pages website is available in [English](https://ekim-pl.github.io/awesome-fm1/en/), [Polish](https://ekim-pl.github.io/awesome-fm1/pl/) and [Simplified Chinese](https://ekim-pl.github.io/awesome-fm1/zh-CN/).
+The [project website](https://ekim-pl.github.io/awesome-fm1/) is published in English. The GTranslate globe in the header offers automatic translation. Older language links open the English page and request the corresponding translation.
 
-Build locally with `python3 scripts/build_site.py`; output goes to `_site/`. Translations are in [website/locales.json](website/locales.json), with shared styling in [website/style.css](website/style.css). The website lists recommended releases from the generated standalone catalogs and links to the original publishers, JSON feeds, and contribution guidelines. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys from `main` after pushes, successful discovery refreshes, manual runs and on a weekly schedule. GitHub Pages must use **GitHub Actions** as its source.
+Build locally with `python3 scripts/build_site.py`. Output goes to `_site/`. Edit [English content](website/content.json), [styles](website/style.css) and [GTranslate settings](website/translate.js). The website lists recommended releases from the generated standalone catalogs and links to the original publishers, JSON feeds, and contribution guidelines. The [Pages workflow](.github/workflows/pages.yml) checks PR builds and deploys from `main` after pushes, successful discovery refreshes, manual runs and on a weekly schedule. GitHub Pages must use **GitHub Actions** as its source.
 
 ## Contributing
 
