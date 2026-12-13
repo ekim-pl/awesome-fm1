@@ -2,6 +2,12 @@
 
 Awesome FM-1 keeps reviewed firmware metadata in Git. GitHub Actions checks pull requests, prepares publisher updates and publishes the website and catalog feeds through GitHub Pages. Signed publication can also publish catalog snapshots through GitHub Releases. Firmware files stay at the listed publisher URLs. Each project keeps its own release history so reviews can distinguish a new release, a replacement download and a withdrawal.
 
+## Licensing and external sources
+
+The [license notice](../LICENSE.md) separates original code under MIT from original reviewed metadata under CC BY 4.0. Keep upstream attribution with each source. A signed export authenticates the publisher and leaves the rights to each component unchanged.
+
+[Mutant Cloud](https://mutant.cloud/) serves its [package catalog](https://mutant.cloud/catalog.json) directly to clients. The client handles local caching, source priority and duplicate packages. Keep this response out of Git, the daily workflow, Pages artifacts and signed exports. The [legacy preset example](../config/app-source-presets.json) is independent of the Android app’s built-in sources.
+
 ## Contribute a project or release
 
 Open the **Suggest a firmware project** issue form with the publisher URL, or open a PR against `projects/<project-id>.json`. Use the [repository schema](../schema/repository.schema.json) and a [reviewed example](../projects/sloop.json). Keep project IDs stable. An FM-1 package product code identifies a package family and can occur in more than one project.

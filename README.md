@@ -22,7 +22,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 
 - [Firmware directory](#firmware-directory) · [Use the catalogs](#use-the-catalogs)
 - [Contributing](#contributing) · [Format and maintenance](#format-and-maintenance)
-- [Project website](#project-website) · [Attribution](#attribution)
+- [Project website](#project-website) · [Licenses and attribution](#attribution)
 
 ## Firmware directory
 
@@ -62,11 +62,12 @@ See the [website](https://ekim-pl.github.io/awesome-fm1/en/#catalog) for recomme
 - **SMK-37 Factory V16:** The [standalone V16 feed](official/smk37-stock.json) contains the factory packages for SMK-37 Pro and Elite.
 - **The Firmware Hub:** The [daily refresh workflow](.github/workflows/third-party.yml) publishes an unchanged [snapshot of the source catalog](https://ekim-pl.github.io/awesome-fm1/tfh/catalog.json). Resolve relative URLs against the original host. Firmware list by [The Firmware Hub](https://thefirmwarehub.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The makers retain rights to their descriptions and artwork.
 
+- **Mutant Cloud** provides its own [package catalog](https://mutant.cloud/catalog.json) for FM-1 and SMK-37. Clients can request it directly from [Mutant Cloud](https://mutant.cloud/). Awesome FM-1 does not mirror it. See the [integration notes](docs/superpowers/specs/2026-12-13-mutant-cloud-and-source-priority.md).
 - **Combined catalog:** subscribe to one feed for FM-1, SMK-37 Pro and SMK-37 Elite via [GitHub Pages](https://ekim-pl.github.io/awesome-fm1/catalog.json) or [raw GitHub](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json).
 - **Individual catalogs:** subscribe to a specific project or model from the table above. Using the combined feed alongside an individual feed duplicates its offers. Check the [tested Flasher behavior](docs/migration-rollout.md#zgodność-flashera) for SMK-37 download and install-policy results.
 - **Versioned repository:** the [unsigned index](https://ekim-pl.github.io/awesome-fm1/repo/v1/index.json) contains all project records and their release histories. Signed snapshots require [publisher configuration](docs/firmware-repository.md#publish-a-signed-repository).
 
-FM-1 Flasher includes The Firmware Hub and Awesome FM-1 as built-in sources. The Hub is enabled by default and Awesome FM-1 is opt-in. The app also supports custom JSON subscriptions. Unknown hardware compatibility remains subject to the app’s installation policy.
+Android FM-1 Flasher enables Awesome FM-1, Awesome M-VAVE and Awesome The Firmware Hub by default. Other sources are optional. See the [app documentation](https://github.com/ekim-pl/android-fm1-flasher) for source settings available in your version. Unknown hardware compatibility remains subject to the app’s installation policy.
 
 ## Third-party discovery catalog
 
@@ -98,6 +99,8 @@ Build locally with `python3 scripts/build_site.py`; output goes to `_site/`. Tra
 ## Contributing
 
 Open a **Suggest a firmware project** issue with the publisher link, or submit a pull request. Maintainers can help with the catalog details.
+
+Contribute original code under MIT and original reviewed catalog metadata under CC BY 4.0. Identify third-party material, preserve its notices and include the source URL. See the [license scope](LICENSE.md).
 
 ### Submit a firmware source
 
@@ -163,5 +166,7 @@ python3 -m venv .venv
 The [legacy catalog schema](schema/catalog.schema.json) still applies to the generated `catalog.json` and `catalogs/*.json` exports used by current flasher builds. The Hub's package rules remain specific to that source. [Hub catalog terms](https://thefirmwarehub.com/kb/#catalog)
 
 ## Attribution
+
+[Awesome FM-1 licenses](LICENSE.md) cover original code under MIT and original reviewed metadata under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing the metadata, credit [Awesome FM-1 contributors](https://github.com/ekim-pl/awesome-fm1), link to the license and indicate changes. External catalogs retain their own terms.
 
 Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The installation catalog uses reviewed publisher records. The discovery feed and inventory include attribution for upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.
