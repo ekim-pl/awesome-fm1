@@ -2,6 +2,22 @@
 
 Awesome FM-1 keeps reviewed firmware metadata in Git. GitHub Actions checks pull requests, prepares publisher updates and publishes the website and catalog feeds through GitHub Pages. Signed publication can also publish catalog snapshots through GitHub Releases. Firmware files stay at the listed publisher URLs. Each project keeps its own release history so reviews can distinguish a new release, a replacement download and a withdrawal.
 
+## Licensing and external sources
+
+Keep upstream attribution and license notices with each source. A signed export authenticates the repository publisher and preserves the rights of each upstream contributor.
+
+- **Firmware authors and publishers.** The main catalog and versioned repository use reviewed records in `projects/` based on upstream release pages, repositories and installers. Each entry credits the publisher and links back to the original source. [Firmware directory](../README.md#firmware-directory) · [Publisher import configuration](../config/publishers.json)
+- **The Firmware Hub (TFH), maintained by Sven (zvenson) and contributors.** The refresh workflow copies the catalog unchanged to `tfh/catalog.json`. Resolve relative URLs against the Hub's origin. The Hub is also a format reference and supplies observations used to identify overlap in the discovery feed. Its firmware list is licensed under CC BY 4.0, and individual makers retain the rights to their descriptions and artwork. [Upstream catalog](https://thefirmwarehub.com/catalog.json) · [Catalog terms](https://thefirmwarehub.com/kb/#catalog) · [Local snapshot](../tfh/catalog.json)
+- **Mutant Cloud, by David Konsumer (konsumer) and contributors.** The upstream catalog is available directly to clients, which handle local caching, source priority and duplicate packages. Keep the full response out of Git, Pages artifacts and signed exports. The refresh workflow publishes a separate `mutant/catalog.json` index with package metadata and upstream links for FM-1, SMK-37 Pro and SMK-37 Elite. Its `count` describes the filtered array. Check the separate `stock` object independently. [Upstream catalog](https://mutant.cloud/catalog.json) · [Source repository](https://github.com/konsumer/mutantcloud) · [Package index](../mutant/catalog.json)
+- **M-VAVE.** The official OPEN workbenches supply the FM-1 OPEN and SMK-37 Pro and Elite OPEN and factory entries in `official/mvave-open.json`. The standalone SMK-37 factory V16 feed links to packages in M-VAVE's official repository. [M-VAVE OPEN](https://open.m-vave.com/) · [SMK-37 firmware repository](https://github.com/m-vave/smk37_open) · [OPEN feed](../official/mvave-open.json) · [Factory V16 feed](../official/smk37-stock.json)
+- **2bbb and aroum.** Their FM-1 firmware collections supply candidates for the discovery feed. The discovery inventory also records TFH entries and observations from the local comparison CSV. [2bbb's collection](https://github.com/2bbb/fm1-firmware-collection) · [aroum's directory](https://github.com/aroum/fm1-custom-fw) · [Discovery feed](../third-party/catalog.json) · [Comparison CSV](../porownanie-firmware-hub.csv)
+
+The [daily refresh workflow](../.github/workflows/third-party.yml) updates the TFH snapshot, M-VAVE OPEN feed, Mutant Cloud index and discovery data. The [legacy preset example](../config/app-source-presets.json) is independent of the Android app’s built-in sources.
+
+### Acknowledgments
+
+Thank you to the catalog maintainers and every firmware author who publishes releases and keeps project information up to date. Thank you to Julius Vitkauskas (jvitkauskas) and contributors for M-Flasher, the desktop flashing and backup tool, and m-bootloader, the community bootloader with recovery support. We are grateful to the FM-1 and SMK-37 community for testing firmware, reporting compatibility, documenting fixes and helping other musicians. [M-Flasher](https://github.com/jvitkauskas/m-flasher) · [m-bootloader](https://github.com/jvitkauskas/m-bootloader)
+
 ## Contribute a project or release
 
 Open the **Suggest a firmware project** issue form with the publisher URL, or open a PR against `projects/<project-id>.json`. Use the [repository schema](../schema/repository.schema.json) and a [reviewed example](../projects/sloop.json). Keep project IDs stable. An FM-1 package product code identifies a package family and can occur in more than one project.
