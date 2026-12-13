@@ -4,7 +4,7 @@ Awesome FM-1 keeps reviewed firmware metadata in Git. GitHub Actions checks pull
 
 ## Licensing and external sources
 
-Keep upstream attribution and license notices with each source. A signed export authenticates the repository publisher and preserves the rights of each upstream contributor.
+The [license notice](../LICENSE.md) separates original code under MIT from original reviewed metadata under CC BY 4.0. Keep upstream attribution with each source. A signed export authenticates the publisher and leaves the rights to each component unchanged.
 
 - **Firmware authors and publishers.** The main catalog and versioned repository use reviewed records in `projects/` based on upstream release pages, repositories and installers. Each entry credits the publisher and links back to the original source. [Firmware directory](../README.md#firmware-directory) · [Publisher import configuration](../config/publishers.json)
 - **The Firmware Hub (TFH), maintained by Sven (zvenson) and contributors.** The refresh workflow copies the catalog unchanged to `tfh/catalog.json`. Resolve relative URLs against the Hub's origin. The Hub is also a format reference and supplies observations used to identify overlap in the discovery feed. Its firmware list is licensed under CC BY 4.0, and individual makers retain the rights to their descriptions and artwork. [Upstream catalog](https://thefirmwarehub.com/catalog.json) · [Catalog terms](https://thefirmwarehub.com/kb/#catalog) · [Local snapshot](../tfh/catalog.json)
