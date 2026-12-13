@@ -1,0 +1,15 @@
+[
+  {"data":{"rateLimit":{"cost":1,"remaining":50,"resetAt":"2026-12-13T05:00:00Z"},
+    "r0":{"id":"R","nameWithOwner":"Demo/Alpha","isPrivate":false,"stargazerCount":12,"forkCount":2,
+      "releases":{"pageInfo":{"hasNextPage":true,"endCursor":"rel"},"nodes":[
+        {"id":"L","isDraft":false,"releaseAssets":{"pageInfo":{"hasNextPage":true,"endCursor":"assets"},"nodes":[
+          {"id":"A","name":"a.fwsc","downloadCount":7},{"id":"Z","name":"editor.zip","downloadCount":100}]}}
+      ]}}}},
+  {"data":{"rateLimit":{"cost":1,"remaining":49,"resetAt":"2026-12-13T05:00:00Z"},
+    "node":{"releaseAssets":{"pageInfo":{"hasNextPage":false,"endCursor":null},"nodes":[
+      {"id":"A","name":"a.fwsc","downloadCount":7},{"id":"B","name":"b.FWSC","downloadCount":3}]}}}},
+  {"data":{"rateLimit":{"cost":1,"remaining":48,"resetAt":"2026-12-13T05:00:00Z"},
+    "node":{"releases":{"pageInfo":{"hasNextPage":false,"endCursor":null},"nodes":[
+      {"id":"D","isDraft":true,"releaseAssets":{"pageInfo":{"hasNextPage":false,"endCursor":null},"nodes":[
+        {"id":"C","name":"draft.fwsc","downloadCount":20}]}}]}}}}
+]
