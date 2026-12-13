@@ -10,6 +10,8 @@ from urllib.parse import urlsplit
 from aggregate_third_party import Fetcher, atomic_write
 
 UPSTREAM = "https://mutant.cloud/catalog.json"
+# These copies inherit the player's author, license and H1 simulator link.
+POCKET_PLAYER_BUNDLE = "https://github.com/slowphase/fm1-pocket-player/releases/download/pocket-packages/"
 SUPPORTED_PRODUCT = re.compile(r"(?:FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}")
 PACKAGE_FIELDS = ("pkg", "product", "size", "sha256")
 LISTING_FIELDS = (
@@ -53,7 +55,7 @@ def package_index(data):
                 or not isinstance(name, str) or not name.strip()):
             raise ValueError("Invalid or duplicate Mutant Cloud listing")
         ids.add(id_)
-        if not supported_package(record):
+        if not supported_package(record) or record["pkg"].lower().startswith(POCKET_PLAYER_BUNDLE):
             continue
         record.update({key: row[key] for key in LISTING_FIELDS if row.get(key) is not None})
         firmwares.append(record)
