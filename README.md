@@ -22,7 +22,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 
 - [Firmware directory](#firmware-directory) · [Use the catalogs](#use-the-catalogs)
 - [Contributing](#contributing) · [Format and maintenance](#format-and-maintenance)
-- [Project website](#project-website) · [Attribution](#attribution)
+- [Project website](#project-website) · [Attribution and acknowledgments](#attribution)
 
 ## Firmware directory
 
@@ -166,3 +166,12 @@ The [legacy catalog schema](schema/catalog.schema.json) still applies to the gen
 ## Attribution
 
 Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The installation catalog uses reviewed publisher records. The discovery feed and inventory include attribution for upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.
+
+### Acknowledgments
+
+- Thank you to Sven (zvenson) and The Firmware Hub contributors for maintaining the catalog that Awesome FM-1 mirrors and uses as a format reference. [The Firmware Hub](https://thefirmwarehub.com/) · [Catalog terms](https://thefirmwarehub.com/kb/#catalog)
+- Thank you to David Konsumer (konsumer) and the Mutant Cloud contributors for publishing the catalog behind our FM-1 and SMK-37 package index. [Mutant Cloud](https://mutant.cloud/) · [Source repository](https://github.com/konsumer/mutantcloud)
+- Thank you to M-VAVE for publishing the firmware behind our OPEN and factory feeds, and to 2bbb and aroum for maintaining the collections we use to discover community projects. [M-VAVE OPEN](https://open.m-vave.com/) · [SMK-37 firmware repository](https://github.com/m-vave/smk37_open) · [2bbb's collection](https://github.com/2bbb/fm1-firmware-collection) · [aroum's directory](https://github.com/aroum/fm1-custom-fw)
+- Thank you to Julius Vitkauskas (jvitkauskas) and the contributors to M-Flasher and m-bootloader for building firmware installation, backup and recovery tools for the community. [M-Flasher](https://github.com/jvitkauskas/m-flasher) · [m-bootloader](https://github.com/jvitkauskas/m-bootloader)
+
+Thank you to all the firmware authors, maintainers, testers, musicians and everyone in the FM-1 and SMK-37 community who shares releases, writes guides, reports problems or helps others get started. The [firmware directory](#firmware-directory) credits individual publishers, and the [repository documentation](docs/firmware-repository.md#licensing-and-external-sources) records where each feed gets its data.
