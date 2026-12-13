@@ -7,7 +7,7 @@
     "contribute": "Add a firmware source",
     "directory": "Firmware directory",
     "flasherTitle": "Discover here. Explore FM-1 Flasher.",
-    "flasherText": "FM-1 Flasher is an experimental Android app for browsing and installing firmware over USB MIDI. It supports built-in and custom sources; Awesome FM-1 is disabled by default. A listing does not establish compatibility.",
+    "flasherText": "FM-1 Flasher is an experimental Android app for browsing and installing firmware over USB MIDI. It supports built-in sources and custom subscriptions. A listing does not establish compatibility.",
     "flasherLink": "FM-1 Flasher website",
     "flasherRepo": "App source code",
     "joinTitle": "Found a firmware project?",
@@ -35,7 +35,10 @@
     "beta": "beta",
     "repositoryGuide": "Firmware repository guide",
     "verificationText": "Package checks cover the firmware file. Hardware compatibility requires separate evidence. Flasher support depends on the device and app version.",
-    "inventoryLink": "Upstream inventory"
+    "inventoryLink": "Upstream inventory",
+    "licenseLink": "Code and catalog licenses",
+    "mutantLink": "External catalog served directly by Mutant Cloud",
+    "hubCredit": "Firmware list and inventory source"
   },
   "pl": {
     "label": "Polski",
@@ -45,7 +48,7 @@
     "contribute": "Zgłoś źródło firmware",
     "directory": "Katalog firmware",
     "flasherTitle": "Odkrywaj tutaj. Poznaj FM-1 Flasher.",
-    "flasherText": "FM-1 Flasher to eksperymentalna aplikacja na Androida do przeglądania i instalowania firmware przez USB MIDI. Obsługuje źródła wbudowane i własne; Awesome FM-1 jest domyślnie wyłączone. Wpis nie potwierdza zgodności.",
+    "flasherText": "FM-1 Flasher to eksperymentalna aplikacja na Androida do przeglądania i instalowania firmware przez USB MIDI. Obsługuje wbudowane źródła i własne subskrypcje. Wpis nie potwierdza zgodności.",
     "flasherLink": "Strona FM-1 Flasher",
     "flasherRepo": "Kod źródłowy aplikacji",
     "joinTitle": "Znasz projekt firmware?",
@@ -73,7 +76,10 @@
     "beta": "beta",
     "repositoryGuide": "Przewodnik po repozytorium firmware",
     "verificationText": "Weryfikacja pakietu dotyczy pliku firmware. Zgodność sprzętowa wymaga osobnego potwierdzenia. Obsługa we Flasherze zależy od urządzenia i wersji aplikacji.",
-    "inventoryLink": "Inwentarz źródeł"
+    "inventoryLink": "Inwentarz źródeł",
+    "licenseLink": "Licencje kodu i katalogu",
+    "mutantLink": "Zewnętrzny katalog pobierany bezpośrednio z Mutant Cloud",
+    "hubCredit": "Lista firmware i źródło danych inwentarza"
   },
   "zh-CN": {
     "label": "简体中文",
@@ -83,7 +89,7 @@
     "contribute": "提交固件来源",
     "directory": "固件目录",
     "flasherTitle": "在这里发现固件，了解 FM-1 Flasher。",
-    "flasherText": "FM-1 Flasher 是一款实验性 Android 应用，可浏览固件并通过 USB MIDI 安装。它支持内置和自定义来源；Awesome FM-1 默认关闭。收录项目并不代表兼容。",
+    "flasherText": "FM-1 Flasher 是一款实验性 Android 应用，可浏览固件并通过 USB MIDI 安装。它支持内置和自定义来源。收录项目并不代表兼容。",
     "flasherLink": "FM-1 Flasher 网站",
     "flasherRepo": "应用源代码",
     "joinTitle": "发现了新的固件项目？",
@@ -111,6 +117,9 @@
     "beta": "测试版",
     "repositoryGuide": "固件仓库指南",
     "verificationText": "软件包检查仅针对固件文件。硬件兼容性需要单独验证。Flasher 的支持情况取决于设备和应用版本。",
-    "inventoryLink": "上游来源清单"
+    "inventoryLink": "上游来源清单",
+    "licenseLink": "代码与目录许可",
+    "mutantLink": "直接由 Mutant Cloud 提供的外部目录",
+    "hubCredit": "固件列表和上游清单来源"
   }
 }
