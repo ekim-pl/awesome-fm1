@@ -98,3 +98,37 @@ class RefreshTests(unittest.TestCase):
             self.run_refresh()
         for path, data in before.items():
             self.assertEqual(path.read_bytes(), data)
+
+    def test_artifact(self):
+        from scripts.refresh_popularity import install
+        self.run_refresh()
+        bundle = self.root / ".cache/popularity/bundle"
+        original = self.index.read_bytes()
+        self.index.unlink()
+        install(self.root, bundle)
+        self.assertEqual(self.index.read_bytes(), original)
+        self.index.unlink()
+        (bundle / "history.json").write_text("{}")
+        with self.assertRaises(ValueError):
+            install(self.root, bundle)
+        self.assertFalse(self.index.exists())
+
+    def test_schema_failure_preserves_history(self):
+        self.run_refresh()
+        before = {p: p.read_bytes() for p in [self.index, *self.history.iterdir()]}
+        self.pages[0]["data"]["r0"]["nameWithOwner"] = "demo/.."
+        with self.assertRaises(ValueError):
+            self.run_refresh()
+        for path, data in before.items():
+            self.assertEqual(path.read_bytes(), data)
+
+    def test_stale_not_in_history(self):
+        from scripts.refresh_popularity import daily_history
+        results = samples(10)
+        previous, _ = build_index(results, results, None, NOW)
+        results["a/r1"] = FetchError("network")
+        results["a/r2"] = replace(results["a/r2"], stars=0)
+        doc, _ = build_index(results, results, previous, NOW)
+        self.assertNotEqual(doc["repositories"]["a/r1"]["score"],
+                            previous["repositories"]["a/r1"]["score"])
+        self.assertNotIn("a/r1", daily_history(results, results))

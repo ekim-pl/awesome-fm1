@@ -1,0 +1,37 @@
+name: Daily GitHub popularity
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Collect and report without publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-popularity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/popularity-attempt.yml
+    with:
+      attempt: first
+      dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+  retry:
+    needs: refresh
+    if: github.ref == 'refs/heads/main' && needs.refresh.outputs.moved == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/popularity-attempt.yml
+    with:
+      attempt: retry
+      dry_run: false

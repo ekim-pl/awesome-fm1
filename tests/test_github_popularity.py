@@ -72,3 +72,14 @@ class GithubTests(unittest.TestCase):
                                     TimeoutError(), TimeoutError()])
         self.assertIsInstance(fetch_batch(["a/b"], request)["a/b"], FetchError)
         self.assertEqual([c.args[0] for c in sleep.call_args_list], [5, 8])
+
+    def test_incomplete_counters_and_private(self):
+        for field, value in [("stargazerCount", None), ("forkCount", -1), ("id", 1)]:
+            with self.subTest(field=field), patch.dict(self.data["r0"], {field: value}):
+                self.assertIsInstance(self.single(), FetchError)
+        self.data["r0"]["isPrivate"] = True
+        self.assertEqual(self.single().category, "private")
+
+    def test_malformed_page(self):
+        self.pages[-1]["data"]["node"]["releases"]["nodes"] = [None]
+        self.assertIsInstance(self.single(), FetchError)
