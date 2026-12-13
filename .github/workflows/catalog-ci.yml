@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -23,3 +24,11 @@ jobs:
       - run: python scripts/catalog.py --check
       - run: python scripts/repository.py --check
       - run: python -m unittest discover -s tests -v
+      - name: Validate popularity after its first publication
+        run: |
+          first=$(git log -1 --format=%H --diff-filter=A HEAD -- popularity.json)
+          if [[ -f popularity.json || -n "$first" || -d history/popularity ]]; then
+            python -m scripts.refresh_popularity --check
+            python scripts/build_site.py
+            cmp popularity.json _site/popularity.json
+          fi

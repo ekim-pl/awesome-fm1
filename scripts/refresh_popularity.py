@@ -11,7 +11,7 @@ from pathlib import Path
 
 from scripts.aggregate_third_party import atomic_write
 from scripts.github_popularity import Client, FetchError, Measurement, fetch_batch, post
-from scripts.popularity import LIMIT, inventory, score_repos, serialize, validate_index
+from scripts.popularity import LIMIT, collect_repos, inventory, score_repos, serialize, validate_index
 
 PERMANENT = {"private", "missing"}
 WEEK = timedelta(days=7)
@@ -113,7 +113,41 @@ def publish(root, doc, history):
             path.unlink()
 
 
-def refresh(root, request, clock, dry_run):
+def install(root, bundle):
+    """Reconstruct the validated candidate from data only, using the checked-out base."""
+    doc = check(bundle / "popularity.json")
+    history = json.loads((bundle / "history.json").read_text())
+    errors = json.loads((bundle / "errors.json").read_text())
+    path = root / "popularity.json"
+    previous = check(path) if path.exists() else None
+    if previous and previous["updated"] >= doc["updated"]:
+        raise ValueError("Non-increasing publication time")
+    results = {}
+    names = collect_repos(root)
+    for name in names:
+        if name in errors:
+            results[name] = FetchError(errors[name])
+            continue
+        key = doc["aliases"].get(name, name)
+        row = history.get(key, {})
+        node = row.get("nodeId")
+        if not isinstance(node, str) or not node:
+            raise ValueError("Missing node ID")
+        results[name] = Measurement(node, key, row["stars"], row["forks"],
+                                    row["downloads"], row["observedAt"])
+    rebuilt, _ = build_index(names, results, previous, datetime.fromisoformat(doc["updated"]))
+    expected = daily_history(names, results)
+    if serialize(doc) != serialize(rebuilt) or serialize(history) != serialize(expected):
+        raise ValueError("Inconsistent publication artifact")
+    publish(root, rebuilt, expected)
+
+
+def daily_history(names, results):
+    return {m.name_with_owner: dict(nodeId=m.node_id, **counters(m))
+            for m in group(names, results).values()}
+
+
+def refresh(root, request, clock, dry_run, summary=None):
     start = time.monotonic()
     sources = inventory(root)
     counts = sum((counts for counts, _ in sources.values()), Counter())
@@ -124,10 +158,12 @@ def refresh(root, request, clock, dry_run):
     results = fetch_batch(names, client)
     now = clock().astimezone(UTC).replace(microsecond=0)
     cache = root / ".cache/popularity"
-    report = {"cost": client.cost, "sources": {}, "seconds": round(time.monotonic() - start, 2)}
+    report = {"cost": client.cost, "sources": {}}
     for src, (keys, skipped) in sources.items():
         fresh = sum(isinstance(results[k], Measurement) for k in keys)
-        report["sources"][src] = dict(fresh=fresh, total=len(keys), skipped=skipped)
+        report["sources"][src] = dict(
+            fresh=fresh, total=len(keys), skipped=skipped,
+            coveragePercent=round(100 * fresh / len(keys), 2) if keys else None)
     failures = Counter(r.category for r in results.values() if isinstance(r, FetchError))
     report.update(errors=failures, permanent=sum(failures[k] for k in PERMANENT),
                   transient=sum(n for k, n in failures.items() if k not in PERMANENT))
@@ -138,22 +174,28 @@ def refresh(root, request, clock, dry_run):
         doc, stats = build_index(names, results, previous, now)
         report.update(stats)
         rows = doc["repositories"]
+        for field in ("null", "zero"):
+            report[field + "Percent"] = round(100 * report[field] / len(rows), 2)
         report["bytes"] = len(serialize(doc).encode())
         report["top30"] = {k: rows[k] for k in sorted(rows, key=lambda k: (-rows[k]["score"], k))[:30]}
         shared = Counter()
         for key in names:
             shared[doc["aliases"].get(key, key)] += counts[key]
         report["shared"] = {key: n for key, n in shared.items() if n > 1}
-        history = {m.name_with_owner: dict(nodeId=m.node_id, **counters(m))
-                   for m in group(names, results).values()}
         if dry_run:
             atomic_write(cache / "popularity.json", serialize(doc))
         else:
+            history = daily_history(names, results)
+            bundle = cache / "bundle"
+            errors = {k: v.category for k, v in results.items() if isinstance(v, FetchError)}
+            atomic_write(bundle / "errors.json", serialize(errors))
+            atomic_write(bundle / "history.json", serialize(history))
+            atomic_write(bundle / "popularity.json", serialize(doc))
             publish(root, doc, history)
     finally:
         report["seconds"] = round(time.monotonic() - start, 2)
         atomic_write(cache / "report.json", json.dumps(report, indent=2) + "\n")
-        if summary := os.getenv("GITHUB_STEP_SUMMARY"):
+        if summary:
             with open(summary, "a", encoding="utf-8") as stream:
                 stream.write("## Popularity\n\n```json\n" + json.dumps(report, indent=2) + "\n```\n")
     return report
@@ -164,12 +206,15 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true")
     mode.add_argument("--check", action="store_true")
+    mode.add_argument("--install", type=Path, metavar="BUNDLE")
     args = parser.parse_args()
     root = Path(".")
-    if args.check:
+    if args.install:
+        install(root, args.install)
+    elif args.check:
         check(root / "popularity.json")
     else:
-        refresh(root, post, lambda: datetime.now(UTC), args.dry_run)
+        refresh(root, post, lambda: datetime.now(UTC), args.dry_run, os.getenv("GITHUB_STEP_SUMMARY"))
 
 
 if __name__ == "__main__":

@@ -59,6 +59,14 @@ def retry_after(value):
     return (parsedate_to_datetime(value) - datetime.now(UTC)).total_seconds()
 
 
+def valid_id(node):
+    return isinstance(node["id"], str) and bool(node["id"])
+
+
+def valid_counter(value):
+    return type(value) is int and 0 <= value < 2**63
+
+
 class Client:
     def __init__(self, request):
         self.request = request
@@ -124,17 +132,19 @@ class Client:
     def measure(self, repo):
         if repo["isPrivate"] is True:
             return FetchError("private")
-        if repo["isPrivate"] is not False or not repo["id"]:
+        if repo["isPrivate"] is not False or not valid_id(repo):
+            raise ValueError
+        if not all(valid_counter(repo[k]) for k in ("stargazerCount", "forkCount")):
             raise ValueError
         assets = {}
         for release in self.nodes(repo, "releases"):
             if release["isDraft"] is True:
                 continue
-            if release["isDraft"] is not False or not release["id"]:
+            if release["isDraft"] is not False or not valid_id(release):
                 raise ValueError
             for asset in self.nodes(release, "releaseAssets"):
                 count = asset["downloadCount"]
-                if not asset["id"] or type(count) is not int or count < 0:
+                if not valid_id(asset) or not valid_counter(count):
                     raise ValueError
                 if asset["name"].lower().endswith(".fwsc"):
                     assets[asset["id"]] = count

@@ -1,9 +1,13 @@
+import json
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from scripts import build_site
+from scripts.popularity import SOURCES
+from scripts.refresh_popularity import refresh
 
 
 class SiteTests(unittest.TestCase):
@@ -33,3 +37,31 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(["flasher-en.png"], [p.name for p in (Path(output) / "images").glob("flasher-*.png")])
             for feed in ("catalog.json", "tfh/catalog.json", "mutant/catalog.json", "third-party/catalog.json"):
                 self.assertEqual((build_site.ROOT / feed).read_bytes(), (Path(output) / feed).read_bytes())
+
+    def test_popularity_copy(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("website", "assets", "catalogs", "official"):
+                (root / name).symlink_to(build_site.ROOT / name, target_is_directory=True)
+            for src in SOURCES:
+                (root / src).parent.mkdir(exist_ok=True)
+                (root / src).write_text('{"firmwares":[{"repo":"Demo/Alpha"}]}')
+            pages = json.loads(Path("tests/fixtures/github-popularity/pages.json").read_text())
+            stamp = "2026-12-13T04:00:00Z"
+            output = root / "_site"
+            with patch.object(build_site, "ROOT", root), patch.object(build_site, "OUT", output), \
+                    patch("scripts.github_popularity.timestamp", return_value=stamp):
+                def generate():
+                    refresh(root, Mock(side_effect=pages), lambda: datetime.fromisoformat(stamp), False)
+                    build_site.build()
+
+                generate()
+                original = (root / "popularity.json").read_bytes()
+                self.assertEqual(original, (output / "popularity.json").read_bytes())
+                self.assertFalse((output / "history").exists())
+                generate()
+                pages[-1]["errors"] = [{"path": ["node"]}]
+                with self.assertRaises(ValueError):
+                    generate()
+                self.assertEqual(original, (root / "popularity.json").read_bytes())
+                self.assertEqual(original, (output / "popularity.json").read_bytes())

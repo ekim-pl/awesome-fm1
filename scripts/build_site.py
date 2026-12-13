@@ -44,6 +44,10 @@ def build():
     for asset in ('style.css', 'translate.js'):
         shutil.copyfile(ROOT / 'website' / asset, OUT / asset)
     shutil.copyfile(ROOT / 'catalog.json', OUT / 'catalog.json')
+    if (ROOT / 'popularity.json').is_file():
+        shutil.copyfile(ROOT / 'popularity.json', OUT / 'popularity.json')
+    else:
+        (OUT / 'popularity.json').unlink(missing_ok=True)
     shutil.copytree(ROOT / 'catalogs', OUT / 'catalogs', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'official', OUT / 'official', dirs_exist_ok=True)
     (OUT / 'tfh').mkdir(exist_ok=True)

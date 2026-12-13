@@ -165,6 +165,39 @@ python3 -m venv .venv
 
 The [legacy catalog schema](schema/catalog.schema.json) still applies to the generated `catalog.json` and `catalogs/*.json` exports used by current flasher builds. The Hub's package rules remain specific to that source. [Hub catalog terms](https://thefirmwarehub.com/kb/#catalog)
 
+## Daily repository popularity
+
+The production URL for FM-1 Flasher is [popularity.json on main](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/popularity.json). It becomes available after the first approved publication. The 05:17 UTC job reads the local root, TFH, Mutant and third-party catalog snapshots. Only explicit GitHub `firmwares[].repo` values contribute. Packages sharing a GitHub node share one score. Lowercase aliases point directly to the current repository name. This signal describes repository popularity only. It gives no assurance of package safety or compatibility and stays outside the signed firmware manifest.
+
+[Schema v1](schema/popularity.schema.json) limits the public UTF-8 document to 2 MiB. Clients can ignore extra fields and sort on the published score. An absent repository has no rank. Algorithm v1 weights stars, downloads and forks by 45, 40 and 15. Each metric gives zeros zero points and ranks positive values from 1, averaging ties and multiplying by 100 divided by the positive count. The weighted mean rounds once to one decimal place, half up. Change `algorithmVersion` for a new formula and `schemaVersion` for incompatible format changes.
+
+Downloads sum distinct GitHub release asset IDs ending in `.fwsc` case-insensitively across public releases, including prereleases and excluding drafts. Deleted files disappear from the count. Reuploads have new IDs. Zero means matching assets exist with no downloads. With no matching assets, downloads are `null` and the remaining weights divide by 60. This can put a repository ahead of one with a measured zero.
+
+`updated` records generation time in UTC. On transient failures the last complete observation keeps its original `observedAt` for at most seven days and receives a new score in the current population. Private, missing and removed projects drop out. At least 90% of unique input names must return complete fresh measurements before merging aliases. Validate this initial threshold on Unstable. Exhausted budget with unfinished work, invalid input catalogs, an empty population or failed validation prevent publication. The last published file stays available. Only fresh counts, node IDs and observation times enter the 31-day UTC history under `history/popularity/`. A repeat run replaces that day's snapshot. Pages excludes history. There is no trend ranking in v1.
+
+### Pilot and first publication
+
+1. Use Python 3.12 with `requirements-dev.txt`. Run **Daily GitHub popularity** on `main` with **dry_run** selected, or supply a read-only `GITHUB_TOKEN` through the collection process environment and run `python -m scripts.refresh_popularity --dry-run`. Scheduled runs remain trials until the index exists. Offline tests use synthetic responses and never establish production coverage.
+2. Review the Actions summary or local `.cache/popularity/report.json` alongside `.cache/popularity/popularity.json`. Record per-source coverage and skipped rows, GraphQL points, elapsed seconds, bytes, stale and missing counts, shared repositories and the top 30 in the change description. Review null and zero shares separately. Compare stars, forks and release downloads manually for five projects, including a multi-release project and one with no matching asset. Explain discrepancies before approval. If the run exceeds the budget, keep publication disabled and split collection across reset windows using intermediate Actions artifacts. Merge all observations before scoring and validating a single candidate.
+3. After review, repeat the full collection without the flag using `python -m scripts.refresh_popularity` locally or dispatch on `main` with **dry_run** cleared for the first bot publication. Only the read job fetches statistics. The write job reconstructs the candidate against the same SHA and pushes only the index and dated history. A changed base triggers one new collection. If it changes again, dispatch a fresh run. Never force push.
+4. Verify two consecutive successful updates with increasing timestamps and run the checks below on the published commit. Fetch the Raw URL and compare its bytes to that commit before enabling Flasher sorting. Allow for cache propagation. A [bot push may skip push workflows](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow). After the next normal Pages build compare [the Pages copy](https://ekim-pl.github.io/awesome-fm1/popularity.json) with `git show "$PAGES_SHA:popularity.json"` for that build. Keep the existing firmware signing schedule.
+
+```sh
+python -m scripts.refresh_popularity --check
+python -m unittest discover -s tests -v
+python scripts/catalog.py --check
+python scripts/repository.py --check
+python scripts/build_site.py
+cmp popularity.json _site/popularity.json
+curl -fsS https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/popularity.json | cmp popularity.json -
+```
+
+Before first publication the site builds without the index. The strict offline check and byte comparisons require a file. Catalog CI checks Git history to detect deletion after publication.
+
+### Recovery
+
+Disable **Daily GitHub popularity** and stop pending writes. Restore verified counters and aliases from a known good commit, keeping each original `observedAt`. Remove expired and withdrawn entries and dangling aliases. Recompute every score with `scripts.popularity.score_repos`. Set `updated` to the current UTC second strictly later than the faulty publication, since clients reject older versions. If coverage cannot be recovered, collect again before publishing. Correct affected history only from verified fresh observations. Run the offline checks above, review and publish the corrected files on main, verify Raw, then re-enable the schedule.
+
 ## Attribution
 
 [Awesome FM-1 licenses](LICENSE.md) cover original code under MIT and original reviewed metadata under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing the metadata, credit [Awesome FM-1 contributors](https://github.com/ekim-pl/awesome-fm1), link to the license and indicate changes. External catalogs retain their own terms.
