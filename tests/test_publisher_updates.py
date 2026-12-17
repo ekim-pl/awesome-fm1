@@ -149,12 +149,15 @@ class ExsMt4ImporterTests(unittest.TestCase):
         now = '2099-01-01T00:00:00Z'
         package = bytes(960)
         digest = hashlib.sha256(package).hexdigest()
+        config[project_id]['productTransitions']['v1.0-p7731']['sha256'] = digest
 
-        for build, payload, reason in [
-            (7729, package, None),
-            (7729, b'bad package', 'SHA-256 does not match'),
-            (7727, package, 'went backwards'),
-            (7728, package, 'Reviewed release asset changed'),
+        for build, product, payload, reason in [
+            (7729, 'FM-1_928', package, None),
+            (7731, 'FM-1_931', package, None),
+            (7732, 'FM-1_931', package, 'Unexpected package identity'),
+            (7729, 'FM-1_928', b'bad package', 'SHA-256 does not match'),
+            (7727, 'FM-1_928', package, 'went backwards'),
+            (7728, 'FM-1_928', package, 'Reviewed release asset changed'),
         ]:
             with self.subTest(build=build, reason=reason):
                 index = importer.repository.build_index()
@@ -169,17 +172,18 @@ class ExsMt4ImporterTests(unittest.TestCase):
                     return next(data for ending, data in responses.items() if url.endswith(ending))
 
                 with patch.object(importer, 'fetch_publisher_page', side_effect=fetch), \
-                        patch.object(importer.shrub, 'inspect', return_value='FM-1_928'):
+                        patch.object(importer.shrub, 'inspect', return_value=product):
                     changed, results = importer.prepare(index, config, {project_id}, now)
 
                 if reason is None:
                     self.assertEqual(results[0]['status'], 'updated', results[0])
                     project, = changed
                     self.assertEqual([release['id'] for release in project['releases']],
-                                     ['v1.0-p7728', 'v1.0-p7729'])
+                                     ['v1.0-p7728', f'v1.0-p{build}'])
                     release, artifact = importer.repository.recommended(project)
-                    self.assertEqual(release['id'], 'v1.0-p7729')
+                    self.assertEqual(release['id'], f'v1.0-p{build}')
                     self.assertEqual(artifact['sha256'], digest)
+                    self.assertEqual(artifact['product'], product)
                 else:
                     self.assertEqual(results[0]['status'], 'rejected', results[0])
                     self.assertIn(reason, results[0]['reason'])
