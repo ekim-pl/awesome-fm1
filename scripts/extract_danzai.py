@@ -8,7 +8,10 @@ from import_publishers import fetch_publisher_page, inspect_installer
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('project', choices=['danzai-' + name for name in ('intrepid', 'sampla', 'steppa', 'super16')])
+    publishers = repository.read(repository.ROOT / 'config' / 'publishers.json')
+    parser.add_argument('project', choices=sorted(
+        project_id for project_id, settings in publishers.items() if settings['type'] == 'danzai-installer'
+    ))
     parser.add_argument('output', type=Path)
     args = parser.parse_args()
     project = repository.read(repository.ROOT / 'projects' / (args.project + '.json'))

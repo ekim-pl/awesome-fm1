@@ -229,7 +229,7 @@ def import_danzai_installer(project, observed_at, proposed):
     site = project['links']['site']
     hosts = {'danzaimusic.com'}
     page = repository.https(site)
-    if page.hostname not in hosts or not re.fullmatch(r'/firmware/[a-z0-9]+/', page.path):
+    if page.hostname not in hosts or not re.fullmatch(r'/firmware/[a-z0-9]+(?:-[a-z0-9]+)*/', page.path):
         raise ValueError('Expected an official DanZai firmware page')
     versioned_path = re.compile(
         re.escape(page.path + project['name']) + r'-([0-9]+(?:\.[0-9]+)+)-Installer\.html',
