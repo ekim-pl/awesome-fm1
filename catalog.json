@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:43:01Z",
+  "updated": "2026-12-17T06:34:22Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -134,6 +134,22 @@
       "product": "FM-1_900",
       "size": 610090,
       "sha256": "3980de26b60a25d5f07c835ea9f1e7c37dd1ecd7b68c62a3b3d53bd1f88b6380",
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "version": "1.0",
+      "product": "FM-1_93010000",
+      "size": 614938,
+      "sha256": "15a4338d695a514e765bc0baaa5ea538b9f65cf97aa749fa217fbecde39d42de",
+      "id": "danzai-fm-ai",
+      "name": "FM-AI",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Generative groovebox that continues the parts you play using an on-device neural network.",
+      "site": "https://danzaimusic.com/firmware/fm-ai/",
+      "install": "https://danzaimusic.com/firmware/fm-ai/install/",
+      "pkg": null,
       "chip": "unknown",
       "beta": false
     },

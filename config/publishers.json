@@ -5,6 +5,9 @@
     "tagPattern": "v[0-9]+(?:\\.[0-9]+)+(?:-(?:alpha|beta|rc)[.-]?[0-9]*)?",
     "assetTemplate": "choralroot-{version}.fwsc"
   },
+  "danzai-fm-ai": {
+    "type": "danzai-installer"
+  },
   "danzai-intrepid": {
     "type": "danzai-installer"
   },

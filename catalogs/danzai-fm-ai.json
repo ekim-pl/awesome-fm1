@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-17T06:34:22Z",
+  "firmwares": [
+    {
+      "version": "1.0",
+      "product": "FM-1_93010000",
+      "size": 614938,
+      "sha256": "15a4338d695a514e765bc0baaa5ea538b9f65cf97aa749fa217fbecde39d42de",
+      "id": "danzai-fm-ai",
+      "name": "FM-AI",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Generative groovebox that continues the parts you play using an on-device neural network.",
+      "site": "https://danzaimusic.com/firmware/fm-ai/",
+      "install": "https://danzaimusic.com/firmware/fm-ai/install/",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

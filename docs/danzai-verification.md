@@ -27,3 +27,9 @@ The following packages were decoded from the official installers without executi
 | [SUPER16 1.0.2](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) | `fw-data` | `FM-1_86010002` | 614,938 | `4fcf3f1ca0523c148baad7834b16fa2ad3c9db5ba3beb40d8cb48465d3205e07` |
 
 Hardware installation and chip compatibility remain unverified for these hashes.
+
+## FM-AI 1.0
+
+On 17 December 2026, the package embedded in the [official browser installer](https://danzaimusic.com/firmware/fm-ai/install/) was decoded from the `fw-data` field. It passed the FWSC header, file table, firmware and loader CRC checks. The product ID is `FM-1_93010000` and the package is 614,938 bytes. Its SHA-256 matches the installer metadata at `15a4338d695a514e765bc0baaa5ea538b9f65cf97aa749fa217fbecde39d42de`.
+
+The catalog links to the browser installer. The installer also embeds official V15 for recovery. Hardware installation and chip compatibility remain unverified for FM-AI.

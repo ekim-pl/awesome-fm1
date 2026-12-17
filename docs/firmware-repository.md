@@ -59,12 +59,12 @@ The **Prepare publisher catalog updates** workflow runs daily and accepts a proj
 
 ## Refresh DanZai installers
 
-The publisher workflow follows official installer links for SAMPLA, STEPPA, INTREPID and SUPER16. It selects the highest numbered installer, or the permanent `install/` link, and inspects the embedded FWSC. Reviewed records store the version, product, byte count and SHA-256 in `extensions.embeddedFirmware`. The catalog exports the installer link with `pkg: null`. Use the publisher installer for the full installation, including any sound banks.
+The publisher workflow follows official installer links for FM-AI, SAMPLA, STEPPA, INTREPID and SUPER16. It selects the highest numbered installer, or the permanent `install/` link, and inspects the embedded FWSC. Reviewed records store the version, product, byte count and SHA-256 in `extensions.embeddedFirmware`. The catalog exports the installer link with `pkg: null`. Use the publisher installer for the full installation, including any sound banks.
 
 To refresh the metadata and optionally extract a reviewed FWSC to a local file:
 
 ```sh
-.venv/bin/python scripts/import_publishers.py danzai-sampla danzai-steppa danzai-intrepid danzai-super16
+.venv/bin/python scripts/import_publishers.py danzai-fm-ai danzai-sampla danzai-steppa danzai-intrepid danzai-super16
 .venv/bin/python scripts/extract_danzai.py danzai-super16 /tmp/SUPER16.fwsc
 ```
 
