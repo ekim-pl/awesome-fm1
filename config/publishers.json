@@ -21,13 +21,33 @@
     "type": "danzai-installer"
   },
   "exs-mt4": {
-    "type": "exs-mt4"
+    "type": "exs-mt4",
+    "productTransitions": {
+      "v1.0-p7731": {
+        "product": "FM-1_931",
+        "sha256": "e7153b3100623dcaa6efae28d65951fa0b2f67bdbc2ccc342cb375312766d28d"
+      }
+    }
   },
   "og-synth": {
     "type": "github-release",
     "repository": "mikejohnsonbeats/OG-Synth-source",
     "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+",
-    "assetTemplate": "ogs-{version}.fwsc"
+    "assetTemplate": "ogs-{version}.fwsc",
+    "productTransitions": {
+      "v3.0.0": {
+        "product": "FM-1_1313030000",
+        "sha256": "e4c85498478d5a60ff15ebf7cf776e85d2855e9dfa9f74389ce0015ae1a80bc2"
+      },
+      "v3.1.0": {
+        "product": "FM-1_1313030100",
+        "sha256": "019fc7911123ed194100a2688773e455ec9286b9900bda6a151d40fbb554eafd"
+      },
+      "v3.1.1": {
+        "product": "FM-1_1313030101",
+        "sha256": "90e72b4f48929442fdb9ff830a72343c78c579547402ffce47a1f04c53c1e85e"
+      }
+    }
   },
   "shrub": {
     "type": "shrub"

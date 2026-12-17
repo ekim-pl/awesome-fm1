@@ -52,13 +52,20 @@ def utc_now():
     return datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
-def inspect_artifact(raw, current, url, upstream, evidence, observed_at, mutable):
+def inspect_artifact(raw, current, url, upstream, evidence, observed_at, mutable, *, transition=None):
     product = shrub.inspect(raw)
-    if product != current['product']:
+    digest = hashlib.sha256(raw).hexdigest()
+    if transition is not None:
+        if digest != transition['sha256']:
+            raise ValueError('Package SHA-256 differs from the verified product transition')
+        expected_product = transition['product']
+    else:
+        expected_product = current['product']
+    if product != expected_product:
         raise ValueError(f'Unexpected package identity: {product}')
     return {
         'id': current['id'], 'format': 'fwsc', 'url': url, 'size': len(raw),
-        'sha256': hashlib.sha256(raw).hexdigest(), 'product': product, 'legacyChip': 'unknown',
+        'sha256': digest, 'product': product, 'legacyChip': 'unknown',
         'upstream': upstream, 'mutable': mutable, 'available': True, 'evidence': evidence,
         'inspection': {'checkedAt': observed_at, 'method': 'fwsc-structure-crc'},
     }
@@ -165,7 +172,10 @@ def import_github(project, config, observed_at, proposed):
             raw = github_fetch(url, ASSET_HOSTS, shrub.MAX_PACKAGE, 'application/octet-stream')
             upstream = {'type': 'github-release', 'repository': repo, 'tag': tag, 'assetId': str(asset['id'])}
             evidence = [f'https://github.com/{repo}/releases/tag/{quote(tag, safe="")}']
-            artifact = inspect_artifact(raw, current, url, upstream, evidence, observed_at, mutable=False)
+            artifact = inspect_artifact(
+                raw, previous if existing else current, url, upstream, evidence, observed_at, mutable=False,
+                transition=None if existing else config.get('productTransitions', {}).get(tag),
+            )
             if len(raw) != asset['size'] or (digest and digest != f"sha256:{artifact['sha256']}"):
                 raise ValueError('GitHub API metadata does not match downloaded bytes')
             # Re-read the exact asset after downloading from its potentially reusable URL.
@@ -237,26 +247,32 @@ def import_danzai_installer(project, observed_at, proposed):
     )
     installers = {}
 
+    def add_installer(href):
+        url = urldefrag(urljoin(site, href)).url
+        if urlsplit(url).netloc != page.netloc or not url.startswith('https://'):
+            return
+        parts = repository.https(url)
+        if parts.query:
+            return
+        match = versioned_path.fullmatch(parts.path)
+        if match:
+            installers[url] = tuple(map(int, match[1].split('.')))
+        elif parts.path == page.path + 'install/':
+            installers[url] = ()
+
     class Links(HTMLParser):
         def handle_starttag(self, tag, attrs):
-            href = dict(attrs).get('href')
-            if tag != 'a' or not href:
-                return
-            url = urldefrag(urljoin(site, href)).url
-            if urlsplit(url).netloc != page.netloc or not url.startswith('https://'):
-                return
-            parts = repository.https(url)
-            if parts.query:
-                return
-            match = versioned_path.fullmatch(parts.path)
-            if match:
-                installers[url] = tuple(map(int, match[1].split('.')))
-            elif parts.path == page.path + 'install/':
-                installers[url] = ()
+            if tag == 'a' and (href := dict(attrs).get('href')):
+                add_installer(href)
 
     parser = Links()
     parser.feed(fetch_publisher_page(site, hosts, 1024 * 1024, 'text/html').decode('utf-8'))
     parser.close()
+    previous = project.get('extensions', {}).get('embeddedFirmware')
+    reviewed_url = project['links'].get('install')
+    use_reviewed = not installers and previous is not None and reviewed_url is not None
+    if use_reviewed:
+        add_installer(reviewed_url)
     if not installers:
         raise ValueError('No official DanZai installer link found')
     latest = max(installers.values())
@@ -269,7 +285,8 @@ def import_danzai_installer(project, observed_at, proposed):
     version = tuple(map(int, metadata['version'].split('.')))
     if latest and latest != version:
         raise ValueError('Installer version differs from the version in the URL')
-    previous = project.get('extensions', {}).get('embeddedFirmware')
+    if use_reviewed and metadata != previous:
+        raise ValueError('DanZai installer is missing from the publisher page and reviewed firmware has changed')
     if previous:
         if version < tuple(map(int, previous['version'].split('.'))):
             raise ValueError('Installer version went backwards')
@@ -282,7 +299,7 @@ def import_danzai_installer(project, observed_at, proposed):
         project['updated'] = max(project['updated'], observed_at)
 
 
-def import_exs_mt4(project, observed_at, proposed):
+def import_exs_mt4(project, config, observed_at, proposed):
     site = 'https://exsiderurgica.github.io/turing-groovebox-site/mt4/'
     hosts = {'exsiderurgica.github.io'}
     html = fetch_publisher_page(site, hosts, 1024 * 1024, 'text/html').decode('utf-8')
@@ -315,7 +332,9 @@ def import_exs_mt4(project, observed_at, proposed):
     if hashlib.sha256(raw).hexdigest() != digest[1]:
         raise ValueError('EXS/MT4 package SHA-256 does not match the installer')
     artifact = inspect_artifact(raw, current, url, {'type': 'direct'},
-                                [site, script_url], observed_at, mutable=True)
+                                [site, script_url], observed_at, mutable=True,
+                                transition=None if release_id == previous['id']
+                                else config.get('productTransitions', {}).get(release_id))
     if release_id == previous['id']:
         verify_same_asset(current, artifact)
         return
@@ -396,7 +415,7 @@ def prepare(index, config, selected, observed_at):
             elif settings['type'] == 'shrub':
                 import_shrub(project, observed_at, proposed)
             elif settings['type'] == 'exs-mt4':
-                import_exs_mt4(project, observed_at, proposed)
+                import_exs_mt4(project, settings, observed_at, proposed)
             elif settings['type'] == 'github-release':
                 import_github(project, settings, observed_at, proposed)
             elif settings['type'] == 'danzai-installer':

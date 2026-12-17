@@ -94,11 +94,27 @@ class RepositoryTests(unittest.TestCase):
         original = deepcopy(self.project(project_id))
         config = {project_id: {'type': 'danzai-installer'}}
         html = b'<a href="https://example.com/firmware/intrepid/INTREPID-99.0-Installer.html">Install</a>'
-        with patch.object(import_publishers, 'fetch_publisher_page', return_value=html):
+        fallback = {**original['extensions']['embeddedFirmware'], 'sha256': '0' * 64}
+        with patch.object(import_publishers, 'fetch_publisher_page', side_effect=[html, b'installer']), \
+                patch.object(import_publishers, 'inspect_installer', return_value=(fallback, b'')):
             changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
         self.assertEqual(changed, [])
         self.assertEqual(results[0]['status'], 'rejected')
         self.assertEqual(self.project(project_id), original)
+
+    def test_danzai_refresh_checks_recorded_installer_when_landing_page_has_no_link(self):
+        project_id = 'danzai-fm-ai'
+        project = self.project(project_id)
+        metadata = project['extensions']['embeddedFirmware']
+        config = {project_id: {'type': 'danzai-installer'}}
+        for observed, status in [(metadata, 'current'), ({**metadata, 'version': '2.0'}, 'rejected')]:
+            with self.subTest(status=status), patch.object(
+                import_publishers, 'fetch_publisher_page', side_effect=[b'<html></html>', b'installer'],
+            ) as fetch, patch.object(import_publishers, 'inspect_installer', return_value=(observed, b'')):
+                changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
+                self.assertEqual(changed, [])
+                self.assertEqual(results[0]['status'], status, results[0])
+                self.assertEqual(fetch.call_args.args[0], project['links']['install'])
 
     def test_github_token_stays_on_metadata_requests(self):
         requests = []
@@ -247,6 +263,24 @@ class RepositoryTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Reviewed release asset changed'):
                 import_publishers.import_github(project, config, OBSERVED, [])
         self.assertEqual(project, original)
+
+    def test_github_product_transition_requires_the_reviewed_digest(self):
+        project, config, _, package, release, anchor = self.github_fixture()
+        tag = 'v9.99'
+        candidate = release(tag, '14')
+        product = 'FM-1_999'
+        digest = hashlib.sha256(package).hexdigest()
+        for approved in ['0' * 64, digest]:
+            with self.subTest(approved=approved), patch.object(import_publishers, 'github_fetch', side_effect=[
+                json.dumps([candidate, anchor]).encode(), package, json.dumps(candidate['assets'][0]).encode(),
+            ]), patch.object(import_publishers.shrub, 'inspect', return_value=product):
+                settings = {**config, 'productTransitions': {tag: {'product': product, 'sha256': approved}}}
+                if approved != digest:
+                    with self.assertRaisesRegex(ValueError, 'SHA-256 differs from the verified product transition'):
+                        import_publishers.import_github(project, settings, OBSERVED, [])
+                else:
+                    import_publishers.import_github(project, settings, OBSERVED, [])
+                    self.assertEqual(repository.recommended(project)[1]['product'], product)
 
 
     def test_clatter_filename_matches_digest_prefix(self):
