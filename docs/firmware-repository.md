@@ -18,6 +18,16 @@ The [refresh workflow](../.github/workflows/third-party.yml) runs every eight ho
 
 Thank you to the catalog maintainers and every firmware author who publishes releases and keeps project information up to date. Thank you to Julius Vitkauskas (jvitkauskas) and contributors for M-Flasher, the desktop flashing and backup tool, and m-bootloader, the community bootloader with recovery support. We are grateful to the FM-1 and SMK-37 community for testing firmware, reporting compatibility, documenting fixes and helping other musicians. [M-Flasher](https://github.com/jvitkauskas/m-flasher) · [m-bootloader](https://github.com/jvitkauskas/m-bootloader)
 
+## Automatic package imports
+
+For a single FM-1 Flasher source, use [catalog.json](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json). The list shown on the website, individual feeds and the signed repository continue to use reviewed projects. The main feed also includes the automatic offers in `imports/verified.json`. These carry `origin` and `chip: "unknown"`. Package inspection cannot establish authorship, hardware compatibility or safe behavior on the device.
+
+Run `.venv/bin/python scripts/import_sources.py` after refreshing the source snapshots. This downloads new packages into memory. Keep the generated metadata file between runs. The importer processes Mutant Cloud, The Firmware Hub and third-party offers in that order. It resolves relative Hub paths and includes FWSC assets of the latest listed GitHub release from each discovery record. Projects without downloadable packages, unsupported origins, inactive entries and stock objects stay outside this import.
+
+The importer checks allowed HTTPS origins and redirects, enforces the size limit, inspects the FWSC header, product and file CRCs, computes SHA-256 and compares declared values. It reuses inspection results for unchanged package identities. Duplicate hashes, historical reviewed artifacts and withdrawn hashes are excluded. The same product code may be shared by unrelated projects.
+
+A newer package can replace a reviewed recommendation in the main feed under its existing ID only for a unique repository and product match with a direct release URL in that GitHub repository. Ambiguous offers remain separate. Automatic updates compare numeric versions or publication dates and keep stable releases from switching to beta. A failed download keeps the last inspected offer for that source ID. Offers missing from the source snapshots drop out on refresh. Empty inputs or a loss of more than 10% of imported entries stop publication. Inspect the Actions summary for counts.
+
 ## Contribute a project or release
 
 Open the **Suggest a firmware project** issue form with the publisher URL, or open a PR against `projects/<project-id>.json`. Use the [repository schema](../schema/repository.schema.json) and a [reviewed example](../projects/sloop.json). Keep project IDs stable. An FM-1 package product code identifies a package family and can occur in more than one project.

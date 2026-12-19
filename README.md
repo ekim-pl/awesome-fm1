@@ -86,7 +86,9 @@ Android FM-1 Flasher enables Awesome FM-1, Awesome M-VAVE, Awesome The Firmware 
 
 [third-party/catalog.json](third-party/catalog.json) is an automatically refreshed discovery list, separate from the reviewed firmware directory above. Candidate projects come from [2bbb's firmware collection](https://github.com/2bbb/fm1-firmware-collection) and the firmware section of [aroum's directory](https://github.com/aroum/fm1-custom-fw).
 
-The main [catalog.json](catalog.json) is generated only from reviewed project records under `projects/` or their exports in `catalogs/`. The standalone feeds under `official/`, `tfh/`, `mutant/`, and `third-party/` are excluded from the build. The catalog tests check this separation.
+The main [catalog.json](catalog.json) combines reviewed projects with automatically inspected packages from Mutant Cloud, The Firmware Hub and the discovery feed. Subscribe to this single URL for all three sources. The refresh checks the FWSC structure, CRC, product, size and SHA-256. Entries with an `origin` field are automatic imports with unknown hardware compatibility. See [import rules](docs/firmware-repository.md#automatic-package-imports). The versioned signed index and individual project feeds retain their reviewed recommendations.
+
+The following limitations apply to the raw discovery list.
 
 Entries are unreviewed and may describe other devices, tools, unavailable projects or works in progress. Entries whose GitHub repository returned HTTP 404 or 410 carry `"active": false`. Filtered duplicates retain this flag in `aggregation.cleanup.removed`. Missing metadata remains null. It does **not** satisfy the installation catalog schema; do not use it by itself to authorize downloads or flashing.
 
@@ -162,7 +164,7 @@ A hash records which bytes were reviewed. Distinguish package inspection from ha
 
 Edit the reviewed records under `projects/`. GitHub Actions checks the records, prepares candidate publisher updates and publishes the [versioned repository](docs/firmware-repository.md). The separate [FM-1 Flasher integration plan](docs/android-fm1-flasher-repository-plan.md) covers signed subscriptions and migration of existing app data.
 
-To rebuild just the root `catalog.json` from the generated files in `catalogs/`, run `python3 scripts/catalog.py` with the development dependencies installed. On `main`, the **Rebuild main firmware catalog** workflow runs after component or generator changes and can also be started manually in GitHub Actions. It verifies the result against the reviewed project records before committing a changed `catalog.json`.
+To rebuild just the root `catalog.json` from `catalogs/` and `imports/verified.json`, run `python3 scripts/catalog.py` with the development dependencies installed. On `main`, the **Rebuild main firmware catalog** workflow runs after component or generator changes and can also be started manually in GitHub Actions. It verifies the result against the reviewed project records before committing a changed `catalog.json`.
 
 Run these commands before submitting a change.
 
@@ -215,7 +217,7 @@ Disable **Daily GitHub popularity** and stop pending writes. Restore verified co
 
 [Awesome FM-1 licenses](LICENSE.md) cover original code under MIT and original reviewed metadata under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing the metadata, credit [Awesome FM-1 contributors](https://github.com/ekim-pl/awesome-fm1), link to the license and indicate changes. External catalogs retain their own terms.
 
-Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The installation catalog uses reviewed publisher records. The discovery feed and inventory include attribution for upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.
+Catalog format reference: [The Firmware Hub](https://thefirmwarehub.com/). The installation catalog combines reviewed publisher records and automatically inspected packages. The discovery feed and inventory include attribution for upstream-derived metadata. Firmware, artwork and publisher descriptions remain their authors' work. Listing a download URL does not grant permission to redistribute its binary. No license is asserted here for third-party firmware.
 
 ### Acknowledgments
 

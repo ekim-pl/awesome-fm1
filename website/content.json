@@ -27,7 +27,7 @@
   "rules": "Credit the author, respect distribution rights, disclose beta status, and keep claims factual. Do not upload firmware binaries. Full catalog contributions are also welcome.",
   "guidelines": "Read contribution guidelines",
   "catalogTitle": "Recommended firmware releases",
-  "catalogText": "The combined feed covers FM-1, SMK-37 Pro and SMK-37 Elite. Individual feeds are also available.",
+  "catalogText": "The list below shows reviewed recommendations. The combined feed also includes automatically inspected FM-1 and SMK-37 packages from Mutant Cloud, The Firmware Hub and our third-party directory.",
   "catalogLink": "Combined firmware catalog",
   "skip": "Skip to content",
   "footer": "Community-maintained firmware metadata for FM-1 and SMK-37. Firmware and artwork belong to their respective authors.",

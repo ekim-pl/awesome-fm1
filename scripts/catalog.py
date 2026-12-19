@@ -2,6 +2,7 @@
 import argparse
 from datetime import datetime
 import json
+import re
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -38,12 +39,95 @@ def combine(catalogs):
     return result
 
 
+def exclusions(projects):
+    blocked = set()
+    for project in projects:
+        blocked.update(w['sha256'] for w in project.get('withdrawals', []))
+        for release in project['releases']:
+            blocked.update(a['sha256'] for a in release['artifacts'])
+        embedded = project.get('extensions', {}).get('embeddedFirmware')
+        if embedded:
+            blocked.add(embedded['sha256'])
+    return blocked
+
+
+def newer(candidate, current):
+    if candidate.get('version') and candidate.get('version') == current.get('version'):
+        return False
+    if candidate.get('beta') and not current.get('beta'):
+        return False
+
+    def version(row):
+        match = re.fullmatch(r'[vV]?(\d{1,15}(?:\.\d{1,15}){0,5})', row.get('version', ''))
+        if match:
+            return tuple(int(i) for i in match[1].split('.'))
+
+    left, right = version(candidate), version(current)
+    if left and right:
+        return left > right
+    dates = [(row.get('published') or row.get('date') or '')[:10] for row in (candidate, current)]
+    try:
+        return datetime.strptime(dates[0], '%Y-%m-%d') > datetime.strptime(dates[1], '%Y-%m-%d')
+    except ValueError:
+        return False
+
+
+def with_imports(root, combined, projects):
+    path = root / 'imports/verified.json'
+    if not path.is_file():
+        return combined
+    imported = json.loads(path.read_bytes())
+    validate(imported)
+    blocked = exclusions(projects)
+    reviewed = combined['firmwares']
+    blocked.update(r['sha256'] for r in reviewed)
+    rows = {r['id']: r for r in reviewed}
+
+    # A product number alone never identifies the publisher or device variant.
+    def key(row):
+        return ((row.get('repo') or '').lower(), row['product'])
+
+    matches = {}
+    for row in reviewed:
+        if row.get('repo'):
+            matches.setdefault(key(row), []).append(row)
+    offers = {}
+    for row in imported['firmwares']:
+        if row['sha256'] in blocked:
+            continue
+        blocked.add(row['sha256'])
+        offers.setdefault(key(row), []).append(row)
+    for identity, variants in offers.items():
+        targets = matches.get(identity, [])
+        for row in variants:
+            if len(targets) == len(variants) == 1:
+                target = targets[0]
+                prefix = f"https://github.com/{identity[0]}/releases/download/"
+                if row['pkg'].lower().startswith(prefix) and newer(row, target):
+                    rows[target['id']] = dict(row, id=target['id'], name=target['name'],
+                                              author=target.get('author', ''))
+                continue
+            if row['id'] in rows:
+                raise ValueError('Automatic ID conflicts with reviewed project')
+            rows[row['id']] = row
+    merged = combine([{'updated': combined['updated'], 'firmwares': list(rows.values())},
+                      {'updated': imported['updated'], 'firmwares': []}])
+    merged['sources'] = {'tfh': 'The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)',
+                         'mutant': 'https://mutant.cloud/',
+                         'third-party': 'https://github.com/ekim-pl/awesome-fm1/tree/main/third-party'}
+    if len(json.dumps(merged, ensure_ascii=False, indent=2).encode()) + 1 > 4 * 1024 * 1024:
+        raise ValueError('Main catalog exceeds the FM-1 Flasher limit of 4 MiB')
+    return merged
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check without writing catalog.json")
     args = parser.parse_args()
     paths = sorted((ROOT / "catalogs").glob("*.json"))
     combined = combine([json.loads(path.read_text()) for path in paths])
+    projects = [json.loads(p.read_bytes()) for p in (ROOT / 'projects').glob('*.json')]
+    combined = with_imports(ROOT, combined, projects)
     target = ROOT / "catalog.json"
     if args.check:
         existing = json.loads(target.read_text())
