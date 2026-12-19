@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-19T18:31:37Z",
+  "firmwares": [
+    {
+      "id": "fm1-d50-xrcstrecords",
+      "name": "fm1-d50 (xrcstrecords)",
+      "author": "xrcstrecords",
+      "kind": "synth",
+      "what": "Roland D-50 emulation for the M-VAVE FM-1, forked from mwedmark/fm1-d50. Requires a user-supplied D-50 data file (.fmd5).",
+      "version": "1.0",
+      "site": "https://github.com/xrcstrecords/fm1-d50",
+      "install": "https://xrcstrecords.github.io/fm1-d50/install/",
+      "repo": "xrcstrecords/fm1-d50",
+      "tag": "v1.0",
+      "asset": "886436058",
+      "pkg": null,
+      "product": "FM-1_50010000",
+      "size": 333475,
+      "sha256": "81c0f48741b259626b498c01da8c9d404b8aebe4e91c82b635eab41943bbf0bb",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-15T18:02:46Z"
+    }
+  ]
+}
