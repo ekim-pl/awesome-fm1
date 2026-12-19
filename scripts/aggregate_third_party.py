@@ -61,15 +61,16 @@ def atomic_write(path, text):
 
 
 class Fetcher:
-    """Cache all requests for 24h, including catalog access and redirect checks."""
+    """Cache requests for 24h by default. Always respect the Hub minimum interval."""
 
     def __init__(self, directory, offline=False):
         self.directory = Path(directory)
         self.offline = offline
 
-    def get(self, url, redirect_only=False):
+    def get(self, url, redirect_only=False, *, fresh=False):
         path = self.directory / (hashlib.sha256(url.encode()).hexdigest() + ".json")
-        if path.exists() and (self.offline or time.time() - path.stat().st_mtime < 86400):
+        use_cache = not fresh or url == HUB
+        if path.exists() and (self.offline or (use_cache and time.time() - path.stat().st_mtime < 86400)):
             return json.loads(path.read_text(encoding="utf-8"))
         if self.offline:
             raise ValueError(f"Missing offline cache for {url}; run online first")
@@ -371,7 +372,14 @@ def main():
         if args.exclude_hub or args.unique_code or args.unique_names:
             clean_catalog(catalog, hub, args.exclude_hub, args.unique_code, args.unique_names)
         add_projects_without_git(catalog, hub, readme, args.exclude_hub)
-        atomic_write(args.output, json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        rendered = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+        if args.output.exists():
+            previous = json.loads(args.output.read_bytes())
+            current = json.loads(rendered)
+            if previous.get("updated") and previous == dict(current, updated=previous["updated"]):
+                print(f"Unchanged: {args.output}")
+                return 0
+        atomic_write(args.output, rendered)
     except (OSError, URLError, ValueError, TypeError, KeyError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 1

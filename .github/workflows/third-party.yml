@@ -2,7 +2,7 @@ name: Refresh third-party catalog
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3,11,19 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +31,7 @@ jobs:
         run: |
           python scripts/refresh_thefirmwarehub.py
           python scripts/refresh_mvave_open.py
-          python scripts/refresh_mutant_cloud.py
+          python scripts/refresh_mutant_cloud.py --fresh
       - name: Inventory all upstream records before filtering
         run: python scripts/inventory.py
       - name: Generate catalog
