@@ -105,7 +105,16 @@ class CatalogTests(unittest.TestCase):
                 first = fetch.get(catalog.HUB)
                 self.assertEqual(fetch.get(catalog.HUB), first)
                 self.assertEqual(catalog.Fetcher(directory, True).get(catalog.HUB), first)
+                self.assertEqual(fetch.get(catalog.HUB, fresh=True), first)
                 request.assert_called_once()
+                mutant = "https://mutant.cloud/catalog.json"
+                response.url = mutant
+                fetch.get(mutant)
+                response.read.return_value = b'{"updated":"new"}'
+                latest = fetch.get(mutant, fresh=True)
+                self.assertEqual(latest["text"], '{"updated":"new"}')
+                self.assertEqual(catalog.Fetcher(directory, True).get(mutant), latest)
+                self.assertEqual(request.call_count, 3)
                 with self.assertRaisesRegex(ValueError, "Missing offline cache"):
                     catalog.Fetcher(directory, True).get(catalog.AROUM)
 

@@ -12,7 +12,7 @@ The [license notice](../LICENSE.md) separates original code under MIT from origi
 - **M-VAVE.** The official OPEN workbenches supply the FM-1 OPEN and SMK-37 Pro and Elite OPEN and factory entries in `official/mvave-open.json`. The standalone SMK-37 factory V16 feed links to packages in M-VAVE's official repository. [M-VAVE OPEN](https://open.m-vave.com/) · [SMK-37 firmware repository](https://github.com/m-vave/smk37_open) · [OPEN feed](../official/mvave-open.json) · [Factory V16 feed](../official/smk37-stock.json)
 - **2bbb and aroum.** Their FM-1 firmware collections supply candidates for the discovery feed. The discovery inventory also records TFH entries and observations from the local comparison CSV. [2bbb's collection](https://github.com/2bbb/fm1-firmware-collection) · [aroum's directory](https://github.com/aroum/fm1-custom-fw) · [Discovery feed](../third-party/catalog.json) · [Comparison CSV](../porownanie-firmware-hub.csv)
 
-The [daily refresh workflow](../.github/workflows/third-party.yml) updates the TFH snapshot, M-VAVE OPEN feed, Mutant Cloud index and discovery data. The [legacy preset example](../config/app-source-presets.json) is independent of the Android app’s built-in sources.
+The [refresh workflow](../.github/workflows/third-party.yml) runs every eight hours. Each run fetches Mutant Cloud with `--fresh` and uses a 24-hour cache for The Firmware Hub, M-VAVE OPEN and discovery sources. The [legacy preset example](../config/app-source-presets.json) is independent of the Android app’s built-in sources.
 
 ### Acknowledgments
 
@@ -73,7 +73,7 @@ To refresh the metadata and optionally extract a reviewed FWSC to a local file:
 
 ## Refresh discovery and GitHub Pages
 
-The [daily discovery workflow](../.github/workflows/third-party.yml) records observations from The Firmware Hub, 2bbb, aroum and the local comparison CSV in [inventory.jsonl](../third-party/inventory.jsonl). It then builds the experimental discovery feed from 2bbb and aroum. The [migration report](migration-rollout.md#inwentarz-i-pokrycie) explains how observations are matched to reviewed packages and how prior observations are retained. The discovery feed is intended for research and source review. It uses a different schema from FM-1 Flasher subscriptions.
+The [discovery workflow](../.github/workflows/third-party.yml) records observations from The Firmware Hub, 2bbb, aroum and the local comparison CSV in [inventory.jsonl](../third-party/inventory.jsonl). It then builds the experimental discovery feed from 2bbb and aroum. The [migration report](migration-rollout.md#inwentarz-i-pokrycie) explains how observations are matched to reviewed packages and how prior observations are retained. The discovery feed is intended for research and source review. It uses a different schema from FM-1 Flasher subscriptions.
 
 The [Pages workflow](../.github/workflows/pages.yml) builds English, Polish and Simplified Chinese HTML, copies the legacy and discovery feeds, and generates the unsigned repository index. Its directory uses the same standalone exports as the feeds, so recommended versions follow changes to the reviewed catalog. Production runs build from `main` after pushes, successful discovery workflow runs, manual dispatches and on the weekly schedule.
 
