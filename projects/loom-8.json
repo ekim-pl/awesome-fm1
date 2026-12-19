@@ -1,0 +1,53 @@
+{
+  "id": "loom-8",
+  "name": "LOOM-8",
+  "author": "Charles Vestal",
+  "summary": "FM-1 groovebox with a step sequencer that can follow an incoming MIDI clock.",
+  "categories": [
+    "groove",
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/charlesvestal/fm1-loom"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.40",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.40",
+      "version": "0.40",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T11:21:30Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.40/loom-0.40.fwsc",
+          "size": 723476,
+          "sha256": "bbc5dba409676f644b9b3e7575b95eb9d4f7e45452c22d1f999608727045c0af",
+          "product": "FM-1_10004000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "charlesvestal/fm1-loom",
+            "tag": "v0.40",
+            "assetId": "905666492"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/charlesvestal/fm1-loom/releases/tag/v0.40",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

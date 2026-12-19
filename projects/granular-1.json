@@ -1,0 +1,52 @@
+{
+  "id": "granular-1",
+  "name": "GRANULAR-1",
+  "author": "P#",
+  "summary": "Polyphonic granular synthesizer for the M-VAVE FM-1.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/psharp5/granular-1"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T02:17:11Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/psharp5/granular-1/releases/download/v1.0/GRANULAR-1-FM-1_00000005.fwsc",
+          "size": 166040,
+          "sha256": "59867ee30a9014cf18104894a72674057853d4e0d2930f0bc9a265f7a3113f94",
+          "product": "FM-1_00000005",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "psharp5/granular-1",
+            "tag": "v1.0",
+            "assetId": "904030374"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/psharp5/granular-1/releases/tag/v1.0",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

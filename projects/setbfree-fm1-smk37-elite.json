@@ -1,0 +1,53 @@
+{
+  "id": "setbfree-fm1-smk37-elite",
+  "name": "setBfree B3 Organ (SMK-37 Elite)",
+  "author": "R-Jeb",
+  "summary": "Drawbar organ firmware with the setBfree and Vintage B3 tone-generator voicings.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/R-Jeb/setBfree-fm1",
+    "install": "https://r-jeb.github.io/setBfree-fm1/"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.8",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.8",
+      "version": "0.8",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T07:08:10Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/R-Jeb/setBfree-fm1/releases/download/v0.8/b3organ-0.8-smk37-elite.fwsc",
+          "size": 651338,
+          "sha256": "aef7e9a6bc8cef02330268296675b76548b29ce0cad786d18111246a31c6fbd7",
+          "product": "SMK-37 Elite_953",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "R-Jeb/setBfree-fm1",
+            "tag": "v0.8",
+            "assetId": "904850369"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/R-Jeb/setBfree-fm1/releases/tag/v0.8",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-19T18:49:31Z",
+  "firmwares": [
+    {
+      "id": "setbfree-fm1-smk37-pro",
+      "name": "setBfree B3 Organ (SMK-37 Pro)",
+      "author": "R-Jeb",
+      "kind": "synth",
+      "what": "Drawbar organ firmware with the setBfree and Vintage B3 tone-generator voicings.",
+      "version": "0.8",
+      "site": "https://github.com/R-Jeb/setBfree-fm1",
+      "install": "https://r-jeb.github.io/setBfree-fm1/",
+      "repo": "R-Jeb/setBfree-fm1",
+      "tag": "v0.8",
+      "asset": "904850370",
+      "pkg": null,
+      "product": "SMK-37 Pro_953",
+      "size": 651338,
+      "sha256": "4c5a79f3d956ca04c339992f7bcba763e96f5a596e9b30a40a58272a93b24726",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-19T07:08:10Z"
+    }
+  ]
+}

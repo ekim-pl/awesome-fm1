@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-19T18:49:31Z",
+  "firmwares": [
+    {
+      "id": "granular-1",
+      "name": "GRANULAR-1",
+      "author": "P#",
+      "kind": "synth",
+      "what": "Polyphonic granular synthesizer for the M-VAVE FM-1.",
+      "version": "1.0",
+      "site": "https://github.com/psharp5/granular-1",
+      "repo": "psharp5/granular-1",
+      "tag": "v1.0",
+      "asset": "904030374",
+      "pkg": null,
+      "product": "FM-1_00000005",
+      "size": 166040,
+      "sha256": "59867ee30a9014cf18104894a72674057853d4e0d2930f0bc9a265f7a3113f94",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-19T02:17:11Z"
+    }
+  ]
+}

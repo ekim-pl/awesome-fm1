@@ -1,0 +1,53 @@
+{
+  "id": "loom-8-card",
+  "name": "LOOM-8 (Card)",
+  "author": "Charles Vestal",
+  "summary": "FM-1 groovebox with a step sequencer that can follow an incoming MIDI clock. This is the Card build published alongside the standard build.",
+  "categories": [
+    "groove",
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/charlesvestal/fm1-loom"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.40",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.40",
+      "version": "0.40",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T11:21:30Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.40/loom-card-0.40.fwsc",
+          "size": 739860,
+          "sha256": "b74a6a34216e8e1d2f9e4bd7f4bfdec9c25bd1c82138e2e44c80d2871319aa6f",
+          "product": "FM-1_16004000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "charlesvestal/fm1-loom",
+            "tag": "v0.40",
+            "assetId": "905666495"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/charlesvestal/fm1-loom/releases/tag/v0.40",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

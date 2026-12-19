@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-19T18:49:31Z",
+  "firmwares": [
+    {
+      "id": "loom-8-card",
+      "name": "LOOM-8 (Card)",
+      "author": "Charles Vestal",
+      "kind": [
+        "groove",
+        "synth"
+      ],
+      "what": "FM-1 groovebox with a step sequencer that can follow an incoming MIDI clock. This is the Card build published alongside the standard build.",
+      "version": "0.40",
+      "site": "https://github.com/charlesvestal/fm1-loom",
+      "repo": "charlesvestal/fm1-loom",
+      "tag": "v0.40",
+      "asset": "905666495",
+      "pkg": null,
+      "product": "FM-1_16004000",
+      "size": 739860,
+      "sha256": "b74a6a34216e8e1d2f9e4bd7f4bfdec9c25bd1c82138e2e44c80d2871319aa6f",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-19T11:21:30Z"
+    }
+  ]
+}
