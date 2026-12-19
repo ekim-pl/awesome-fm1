@@ -1,0 +1,53 @@
+{
+  "id": "fune",
+  "name": "Fune (FM-1)",
+  "author": "Hügelton Instruments",
+  "summary": "A multitrack music studio from Hügelton. The publisher labels the FM-1 build beta.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/hugelton/Fune",
+    "install": "https://hugelton.com/fune/install/"
+  },
+  "updated": "2026-12-19T18:27:09Z",
+  "recommended": {
+    "release": "v0.0.3-alpha",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.0.3-alpha",
+      "version": "0.0.3-alpha",
+      "channel": "beta",
+      "publishedAt": "2026-11-29T00:47:29Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/hugelton/Fune/releases/download/v0.0.3-alpha/fune-fm1.fwsc",
+          "size": 612223,
+          "sha256": "f08eb467cf37feac2f76f8dae7bb2ca4cc174344f37bb9ebf2de1cf746197fba",
+          "product": "FM-1_1300",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "hugelton/Fune",
+            "tag": "v0.0.3-alpha",
+            "assetId": "806553066"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/hugelton/Fune/releases/tag/v0.0.3-alpha",
+            "docs/fune-sloop-multichannel-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:27:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
