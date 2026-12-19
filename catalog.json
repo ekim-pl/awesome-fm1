@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:19:28Z",
+  "updated": "2026-12-19T19:20:19Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -23373,6 +23373,24 @@
       "chip": "unknown",
       "origin": "tfh",
       "site": "https://github.com/HanzVolt/P-Vox"
+    },
+    {
+      "name": "Quantum GammaWave",
+      "author": "Guille Lauría",
+      "version": "3.4.59",
+      "kind": "groove",
+      "date": "2026-12-19",
+      "published": "2026-12-19T08:08:16Z",
+      "size": 610871,
+      "product": "FM-1_965",
+      "sha256": "fba2ff5d9c9d6fb3503584fc1146934b4398b44d540d444cd791cc0377ba8354",
+      "id": "tfh-quantumgammawave",
+      "pkg": "https://thefirmwarehub.com/fw/quantumgammawave-3.4.59.fwsc",
+      "repo": "Guillel51/Quantum-GammaWave",
+      "beta": false,
+      "chip": "unknown",
+      "origin": "tfh",
+      "site": "https://github.com/Guillel51/Quantum-GammaWave"
     },
     {
       "name": "Rainbow Mode",
