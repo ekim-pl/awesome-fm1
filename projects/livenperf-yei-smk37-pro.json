@@ -1,0 +1,53 @@
+{
+  "id": "livenperf-yei-smk37-pro",
+  "name": "LIVEnPERF Yei Edition (SMK-37 Pro)",
+  "author": "jimmhyaraya",
+  "summary": "Beta firmware combining five synthesizers in a shared performance interface. The publisher reports that the Pro build has yet to be tested on hardware.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/jimmhyaraya/livenperf-yei",
+    "install": "https://livenperf.jimmhy.band/yei/install/"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.2",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.2",
+      "version": "0.2",
+      "channel": "beta",
+      "publishedAt": "2026-12-19T00:57:49Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jimmhyaraya/livenperf-yei/releases/download/v0.2/livenperf-yei-smk37-pro-0.2.fwsc",
+          "size": 651566,
+          "sha256": "0f8074435987c031ae8e5e0eb817dedcb74205fc23a266a6d567eeb7400f5f1a",
+          "product": "SMK-37 Pro_568020",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jimmhyaraya/livenperf-yei",
+            "tag": "v0.2",
+            "assetId": "903802184"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jimmhyaraya/livenperf-yei/releases/tag/v0.2",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

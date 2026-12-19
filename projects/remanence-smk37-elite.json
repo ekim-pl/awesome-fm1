@@ -1,0 +1,52 @@
+{
+  "id": "remanence-smk37-elite",
+  "name": "Remanence (SMK-37 Elite)",
+  "author": "jaak-stjaaques",
+  "summary": "A live looper with a single tape loop that progressively degrades during playback.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/jaak-stjaaques/Remanence"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.0.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.0.1",
+      "version": "0.0.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-18T22:11:40Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.1/remanence-0.0.1-smk37-elite.fwsc",
+          "size": 651327,
+          "sha256": "e25126c79928c90b8c9df8315abe75142e3bb5a8cef96fe957b7e3370feec9e2",
+          "product": "SMK-37 Elite_990",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jaak-stjaaques/Remanence",
+            "tag": "v0.0.1",
+            "assetId": "903253888"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jaak-stjaaques/Remanence/releases/tag/v0.0.1",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

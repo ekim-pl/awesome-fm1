@@ -1,0 +1,52 @@
+{
+  "id": "remanence-smk37-pro",
+  "name": "Remanence (SMK-37 Pro)",
+  "author": "jaak-stjaaques",
+  "summary": "A live looper with a single tape loop that progressively degrades during playback.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/jaak-stjaaques/Remanence"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.0.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.0.1",
+      "version": "0.0.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-18T22:11:40Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.1/remanence-0.0.1-smk37.fwsc",
+          "size": 651327,
+          "sha256": "5dd7cb8dafa0ac02d4b7d19df648d04919398ab16fe46b14bedd8a4c1a04e262",
+          "product": "SMK-37 Pro_990",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jaak-stjaaques/Remanence",
+            "tag": "v0.0.1",
+            "assetId": "903253891"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jaak-stjaaques/Remanence/releases/tag/v0.0.1",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

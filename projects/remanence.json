@@ -1,0 +1,52 @@
+{
+  "id": "remanence",
+  "name": "Remanence",
+  "author": "jaak-stjaaques",
+  "summary": "A live looper with a single tape loop that progressively degrades during playback.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/jaak-stjaaques/Remanence"
+  },
+  "updated": "2026-12-19T18:49:31Z",
+  "recommended": {
+    "release": "v0.0.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.0.1",
+      "version": "0.0.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-18T22:11:40Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.1/remanence-0.0.1.fwsc",
+          "size": 612222,
+          "sha256": "6f0bcd53058d4b2a2936666f18cd1b945099a1ed3dbf6c58d30e03a1fc19abb4",
+          "product": "FM-1_736218",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "jaak-stjaaques/Remanence",
+            "tag": "v0.0.1",
+            "assetId": "903253890"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jaak-stjaaques/Remanence/releases/tag/v0.0.1",
+            "docs/mutant-cloud-firmware-verification-2026-12-19.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
