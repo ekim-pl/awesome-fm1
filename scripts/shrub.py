@@ -1,4 +1,5 @@
 """Prepare a reviewed SHRUB catalog update from the publisher's current package."""
+from binascii import crc_hqx
 import hashlib
 import re
 from datetime import datetime, timezone
@@ -50,12 +51,7 @@ class Links(HTMLParser):
 
 
 def crc(data):
-    value = 0
-    for byte in data:
-        value ^= byte << 8
-        for _ in range(8):
-            value = ((value << 1) ^ (0x1021 if value & 0x8000 else 0)) & 0xffff
-    return value
+    return crc_hqx(data, 0)
 
 
 def decrypt(data):

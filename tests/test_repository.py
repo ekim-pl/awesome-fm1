@@ -147,6 +147,8 @@ class RepositoryTests(unittest.TestCase):
                 path = root / name
                 path.parent.mkdir()
                 path.write_bytes((repository.ROOT / name).read_bytes())
+            if (repository.ROOT / 'imports').is_dir():
+                (root / 'imports').symlink_to(repository.ROOT / 'imports', target_is_directory=True)
             (root / 'projects').symlink_to(repository.ROOT / 'projects', target_is_directory=True)
             repository.export_legacy(repository.build_index(root), root=root)
             for name in ('catalog.json', 'catalogs/choralroot.json', 'catalogs/shrub.json', 'catalogs/sloop.json'):
