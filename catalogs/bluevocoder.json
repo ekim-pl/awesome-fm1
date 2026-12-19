@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:43:01Z",
+  "updated": "2026-12-19T18:51:22Z",
   "firmwares": [
     {
       "id": "bluevocoder",
@@ -7,19 +7,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A 16-band vocoder with a built-in polyphonic synthesizer.",
-      "version": "1.2",
+      "version": "1.5",
       "site": "https://github.com/rev3rend/bluevocoder",
       "install": "https://rev3rend.github.io/bluevocoder/webapp/installer/",
       "repo": "rev3rend/bluevocoder",
-      "tag": "v1.2",
-      "asset": "864286231",
+      "tag": "v1.5",
+      "asset": "896441644",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "bc71228e03da42a16aee63a807186a66ccdbb4e9c804a9492831d0cbd4754ab2",
+      "sha256": "513188e366cf29427bf9f094bb801e8e7ecc5b83a07ba9ddbab68154a1019863",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-11T07:38:52Z"
+      "published": "2026-12-17T15:24:23Z"
     }
   ]
 }

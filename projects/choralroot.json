@@ -9,9 +9,9 @@
   "links": {
     "site": "https://github.com/Quixotic7/ChoralRootFM1"
   },
-  "updated": "2026-12-04T02:51:41Z",
+  "updated": "2026-12-19T18:51:21Z",
   "recommended": {
-    "release": "v0.46",
+    "release": "v0.47",
     "artifact": "default"
   },
   "releases": [
@@ -197,6 +197,64 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-04T02:51:41Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.47",
+      "version": "0.47",
+      "channel": "stable",
+      "publishedAt": "2026-12-15T23:07:53Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.47/choralroot-0.47.fwsc",
+          "size": 676628,
+          "sha256": "8d23af9e0c6634058ded1cf74c8d22cd2b593894f3962ff1c503b0262069a2b1",
+          "product": "FM-1_920",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "Quixotic7/ChoralRootFM1",
+            "tag": "v0.47",
+            "assetId": "887589330"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.47",
+            "docs/2026-12-19-publisher-updates-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:51:21Z",
+            "method": "fwsc-structure-crc"
+          }
+        },
+        {
+          "id": "single-core",
+          "format": "fwsc",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.47/choralroot-0.47-1core.fwsc",
+          "size": 676628,
+          "sha256": "1f3e003c5e7a28a957961a14c16b05b611954041aa031169071e51fdb9da71ad",
+          "product": "FM-1_920",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "Quixotic7/ChoralRootFM1",
+            "tag": "v0.47",
+            "assetId": "887589326"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/Quixotic7/ChoralRootFM1/releases/tag/v0.47",
+            "docs/2026-12-19-publisher-updates-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:51:21Z",
             "method": "fwsc-structure-crc"
           }
         }
