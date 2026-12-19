@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-19T18:51:22Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -65,19 +65,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A 16-band vocoder with a built-in polyphonic synthesizer.",
-      "version": "1.2",
+      "version": "1.5",
       "site": "https://github.com/rev3rend/bluevocoder",
       "install": "https://rev3rend.github.io/bluevocoder/webapp/installer/",
       "repo": "rev3rend/bluevocoder",
-      "tag": "v1.2",
-      "asset": "864286231",
+      "tag": "v1.5",
+      "asset": "896441644",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "bc71228e03da42a16aee63a807186a66ccdbb4e9c804a9492831d0cbd4754ab2",
+      "sha256": "513188e366cf29427bf9f094bb801e8e7ecc5b83a07ba9ddbab68154a1019863",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-11T07:38:52Z"
+      "published": "2026-12-17T15:24:23Z"
     },
     {
       "id": "choralroot",
@@ -85,18 +85,18 @@
       "author": "Quixotic7",
       "kind": "synth",
       "what": "A chord instrument firmware for the M-VAVE FM-1.",
-      "version": "0.46",
+      "version": "0.47",
       "site": "https://github.com/Quixotic7/ChoralRootFM1",
       "repo": "Quixotic7/ChoralRootFM1",
-      "tag": "v0.46",
-      "asset": "786185436",
+      "tag": "v0.47",
+      "asset": "887589330",
       "pkg": null,
       "product": "FM-1_920",
       "size": 676628,
-      "sha256": "8f1501b681a26c3985bf9188239023065c80807b731a22c27c22f9549c51f288",
+      "sha256": "8d23af9e0c6634058ded1cf74c8d22cd2b593894f3962ff1c503b0262069a2b1",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-11-24T07:37:16Z"
+      "published": "2026-12-15T23:07:53Z"
     },
     {
       "id": "clatter-pocket",
@@ -524,18 +524,18 @@
       "author": "Mike Johnson Beats",
       "kind": "synth",
       "what": "A multi-engine synthesizer firmware for the M-VAVE FM-1 with effects, an arpeggiator and a sequencer.",
-      "version": "2.2.0",
+      "version": "3.2.0",
       "site": "https://ogsynth.cc/",
       "repo": "mikejohnsonbeats/OG-Synth-source",
-      "tag": "v2.2.0",
-      "asset": "810297549",
+      "tag": "v3.2.0",
+      "asset": "896713010",
       "pkg": null,
-      "product": "FM-1_1313020200",
-      "size": 617737,
-      "sha256": "e8024a9f2223b3011abfee73927808542c5b034b108e1bf983ad78fef58669a1",
+      "product": "FM-1_1313030200",
+      "size": 735764,
+      "sha256": "c7bc23383a20dc14b0f8ecc5267f92e41c31ed3d23987e47645b77fd22b19d77",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-11-29T23:32:24Z"
+      "published": "2026-12-17T16:29:45Z"
     },
     {
       "id": "percolator",
