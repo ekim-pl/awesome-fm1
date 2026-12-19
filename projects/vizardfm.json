@@ -1,0 +1,55 @@
+{
+  "id": "vizardfm",
+  "name": "VizardFM",
+  "author": "grownseed",
+  "summary": "Audio-reactive visual synthesizer and live VJ controller with nine built-in visual engines and a browser companion for projection and custom shaders.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://github.com/grownseed/vizardfm",
+    "install": "https://vizardfm.com/",
+    "manual": "https://vizardfm.com/playground/?docs=1"
+  },
+  "license": "MPL-2.0",
+  "updated": "2026-12-19T18:17:10Z",
+  "recommended": {
+    "release": "v1.0.2",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0.2",
+      "version": "1.0.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T23:00:30Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/grownseed/vizardfm/releases/download/v1.0.2/vizard-v1.0.2.fwsc",
+          "size": 616708,
+          "sha256": "d90252f04aadee377f4756613434dddbf5bdbcfb8218e3f0bce0a7c4c544371f",
+          "product": "FM-1_5891",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "grownseed/vizardfm",
+            "tag": "v1.0.2",
+            "assetId": "852689587"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/grownseed/vizardfm/releases/tag/v1.0.2",
+            "https://github.com/grownseed/vizardfm/releases/download/v1.0.2/SHA256SUMS.txt"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:17:10Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

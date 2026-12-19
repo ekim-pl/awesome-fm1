@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-19T18:17:10Z",
+  "firmwares": [
+    {
+      "id": "vizardfm",
+      "name": "VizardFM",
+      "author": "grownseed",
+      "kind": "other",
+      "what": "Audio-reactive visual synthesizer and live VJ controller with nine built-in visual engines and a browser companion for projection and custom shaders.",
+      "version": "1.0.2",
+      "site": "https://github.com/grownseed/vizardfm",
+      "install": "https://vizardfm.com/",
+      "repo": "grownseed/vizardfm",
+      "tag": "v1.0.2",
+      "asset": "852689587",
+      "pkg": null,
+      "product": "FM-1_5891",
+      "size": 616708,
+      "sha256": "d90252f04aadee377f4756613434dddbf5bdbcfb8218e3f0bce0a7c4c544371f",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T23:00:30Z"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sum-1",
+  "name": "SUM-1",
+  "author": "grownseed",
+  "summary": "Four-channel USB audio mixer with per-channel and master effects, plus a four-port USB-MIDI controller mode. The project is in beta.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://sum-1.io/",
+    "manual": "https://sum-1.io/docs.html"
+  },
+  "license": "MPL-2.0",
+  "updated": "2026-12-19T18:15:09Z",
+  "recommended": {
+    "release": "v0.10.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.10.0",
+      "version": "0.10.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-15T17:17:47Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/grownseed/sum-1/releases/download/v0.10.0/sum1-v0.10.0.fwsc",
+          "size": 616708,
+          "sha256": "72ec15b4b3c731b7316f67e08375c4eab6f992899a8f361fa553a5a38ad30ac8",
+          "product": "FM-1_8915",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "grownseed/sum-1",
+            "tag": "v0.10.0",
+            "assetId": "886256157"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/grownseed/sum-1/releases/tag/v0.10.0",
+            "https://github.com/grownseed/sum-1/releases/download/v0.10.0/SHA256SUMS.txt"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:15:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
