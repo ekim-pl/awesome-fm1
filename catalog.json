@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:34:22Z",
+  "updated": "2026-12-19T18:17:10Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -216,6 +216,26 @@
       "pkg": null,
       "chip": "unknown",
       "beta": false
+    },
+    {
+      "id": "dco-2",
+      "name": "DCO-2",
+      "author": "Conte Audio Lab",
+      "kind": "synth",
+      "what": "Six-voice synthesizer inspired by the Roland Alpha Juno-2, with 512 tones, an arpeggiator, a Euclidean sequencer, and Ableton Link.",
+      "version": "1.0.0",
+      "site": "https://github.com/fredconte-code/dco-2",
+      "editor": "https://fredconte-code.github.io/dco-2/",
+      "repo": "fredconte-code/dco-2",
+      "tag": "v1.0.0",
+      "asset": "905792520",
+      "pkg": null,
+      "product": "FM-1_2502010000",
+      "size": 616895,
+      "sha256": "3dd25ac1a7f64b076d34932fb2c35e07e6412fe38bb1cac545bb4d52ceee3ec0",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-19T12:00:36Z"
     },
     {
       "id": "exs-mt4",
@@ -470,6 +490,25 @@
       "published": "2026-12-12T02:13:02Z"
     },
     {
+      "id": "sum-1",
+      "name": "SUM-1",
+      "author": "grownseed",
+      "kind": "other",
+      "what": "Four-channel USB audio mixer with per-channel and master effects, plus a four-port USB-MIDI controller mode. The project is in beta.",
+      "version": "0.10.0",
+      "site": "https://sum-1.io/",
+      "repo": "grownseed/sum-1",
+      "tag": "v0.10.0",
+      "asset": "886256157",
+      "pkg": null,
+      "product": "FM-1_8915",
+      "size": 616708,
+      "sha256": "72ec15b4b3c731b7316f67e08375c4eab6f992899a8f361fa553a5a38ad30ac8",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-15T17:17:47Z"
+    },
+    {
       "id": "switchblade",
       "name": "Switch Blade",
       "author": "Ollie Nicklin",
@@ -511,6 +550,26 @@
       "chip": "unknown",
       "beta": false,
       "published": "2026-12-09T01:02:27Z"
+    },
+    {
+      "id": "vizardfm",
+      "name": "VizardFM",
+      "author": "grownseed",
+      "kind": "other",
+      "what": "Audio-reactive visual synthesizer and live VJ controller with nine built-in visual engines and a browser companion for projection and custom shaders.",
+      "version": "1.0.2",
+      "site": "https://github.com/grownseed/vizardfm",
+      "install": "https://vizardfm.com/",
+      "repo": "grownseed/vizardfm",
+      "tag": "v1.0.2",
+      "asset": "852689587",
+      "pkg": null,
+      "product": "FM-1_5891",
+      "size": 616708,
+      "sha256": "d90252f04aadee377f4756613434dddbf5bdbcfb8218e3f0bce0a7c4c544371f",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T23:00:30Z"
     },
     {
       "id": "wavegrains",

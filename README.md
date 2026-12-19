@@ -30,6 +30,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | --- | --- | --- | --- |
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Catalog](catalogs/shrub.json) · [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
+| FM-1 | [DCO-2](https://github.com/fredconte-code/dco-2), six-voice synthesizer inspired by the Roland Alpha Juno-2 | Conte Audio Lab | [Catalog](catalogs/dco-2.json) · [GitHub Releases](https://github.com/fredconte-code/dco-2/releases) · [Browser editor](https://fredconte-code.github.io/dco-2/) |
 | FM-1 | [Solinaesque](https://github.com/rev3rend/solinaesque) | R. Luke DuBois | [Catalog](catalogs/solinaesque.json) · [Browser installer](https://rev3rend.github.io/solinaesque/webapp/installer/) |
 | FM-1 | [Looching 2026](https://github.com/rev3rend/looching2026) | R. Luke DuBois and Brad Garton | [Catalog](catalogs/looching2026.json) · [Browser installer](https://rev3rend.github.io/looching2026/webapp/installer/) |
 | FM-1 | [Percolator](https://github.com/rev3rend/percolator) | R. Luke DuBois | [Catalog](catalogs/percolator.json) · [Browser installer](https://rev3rend.github.io/percolator/webapp/installer/) |
@@ -52,6 +53,8 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [FM-AI](https://danzaimusic.com/firmware/fm-ai/), groovebox with an on-device neural network | DanZai | [Catalog](catalogs/danzai-fm-ai.json) · [Browser installer](https://danzaimusic.com/firmware/fm-ai/install/) · [Verification](docs/danzai-verification.md#fm-ai-10) |
 | FM-1 | [Switch Blade](https://github.com/OllieNicklinUK/switchblade), four-track synthesizer with a drum machine | Ollie Nicklin | [Catalog](catalogs/switchblade.json) · [Verification](docs/switchblade-verification.md) |
 | FM-1 | [MediAdTor](https://github.com/AdTurntables/MediAdTor), low-latency Bluetooth audio bridge (beta) | AdTurntables | [Catalog](catalogs/mediadtor.json) · [Verification](docs/mediadtor-verification.md) |
+| FM-1 | [SUM-1](https://sum-1.io/), four-channel USB audio mixer and USB-MIDI controller (beta) | grownseed | [Catalog](catalogs/sum-1.json) · [GitHub Releases](https://github.com/grownseed/sum-1/releases) · [Browser installer](https://sum-1.io/#flash) |
+| FM-1 | [VizardFM](https://github.com/grownseed/vizardfm), audio-reactive visual synthesizer and live VJ controller | grownseed | [Catalog](catalogs/vizardfm.json) · [GitHub Releases](https://github.com/grownseed/vizardfm/releases) · [Browser installer](https://vizardfm.com/) |
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
 
