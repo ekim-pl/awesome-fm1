@@ -1,0 +1,52 @@
+{
+  "id": "fm1-d50-xrcstrecords",
+  "name": "fm1-d50 (xrcstrecords)",
+  "author": "xrcstrecords",
+  "summary": "Roland D-50 emulation for the M-VAVE FM-1, forked from mwedmark/fm1-d50. Requires a user-supplied D-50 data file (.fmd5).",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/xrcstrecords/fm1-d50",
+    "install": "https://xrcstrecords.github.io/fm1-d50/install/"
+  },
+  "updated": "2026-12-19T18:31:37Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-15T18:02:46Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/xrcstrecords/fm1-d50/releases/download/v1.0/d50-1.0.fwsc",
+          "size": 333475,
+          "sha256": "81c0f48741b259626b498c01da8c9d404b8aebe4e91c82b635eab41943bbf0bb",
+          "product": "FM-1_50010000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "xrcstrecords/fm1-d50",
+            "tag": "v1.0",
+            "assetId": "886436058"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/xrcstrecords/fm1-d50/releases/tag/v1.0"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:31:37Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
