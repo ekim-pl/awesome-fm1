@@ -1,0 +1,53 @@
+{
+  "id": "fune-smk37-elite",
+  "name": "Fune (SMK-37 Elite)",
+  "author": "Hügelton Instruments",
+  "summary": "A multitrack music studio from Hügelton. The publisher labels this keyboard build alpha and reports it as untested on hardware.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/hugelton/Fune",
+    "install": "https://hugelton.com/fune/install/"
+  },
+  "updated": "2026-12-19T18:27:09Z",
+  "recommended": {
+    "release": "v0.0.3-alpha",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.0.3-alpha",
+      "version": "0.0.3-alpha",
+      "channel": "beta",
+      "publishedAt": "2026-11-29T00:47:29Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/hugelton/Fune/releases/download/v0.0.3-alpha/fune-smk37-elite.fwsc",
+          "size": 653206,
+          "sha256": "5639e786fdf1d7d6c139ac1bdfdde648c4405d7357b084b0ba404f6170a63c95",
+          "product": "SMK-37 Elite_913",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "hugelton/Fune",
+            "tag": "v0.0.3-alpha",
+            "assetId": "806553070"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/hugelton/Fune/releases/tag/v0.0.3-alpha",
+            "docs/fune-sloop-multichannel-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:27:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

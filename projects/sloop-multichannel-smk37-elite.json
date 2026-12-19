@@ -1,0 +1,54 @@
+{
+  "id": "sloop-multichannel-smk37-elite",
+  "name": "SLOOP Multichannel (SMK-37 Elite)",
+  "author": "MiloMeowzers",
+  "summary": "A SLOOP groovebox build with six 24-bit USB audio stems and per-stem punch-in effects.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/MiloMeowzers/mewcoder-smk37",
+    "install": "https://milomeowzers.github.io/sloop-smk37/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-19T18:27:09Z",
+  "recommended": {
+    "release": "v2.8.1-smk37.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v2.8.1-smk37.1",
+      "version": "2.8.1",
+      "channel": "stable",
+      "publishedAt": "2026-10-28T08:43:50Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/MiloMeowzers/mewcoder-smk37/releases/download/v2.8.1-smk37.1/sloop-smk37-elite.fwsc",
+          "size": 651384,
+          "sha256": "33b46fc0bb4b52979c90f1ae30f5e4fe0a1ecc12f0dc9add36c6719dd082cfad",
+          "product": "SMK-37 Elite_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "MiloMeowzers/mewcoder-smk37",
+            "tag": "v2.8.1-smk37.1",
+            "assetId": "684374580"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/MiloMeowzers/mewcoder-smk37/releases/tag/v2.8.1-smk37.1",
+            "docs/fune-sloop-multichannel-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-19T18:27:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

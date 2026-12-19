@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-19T18:27:09Z",
+  "firmwares": [
+    {
+      "id": "fune-smk37-elite",
+      "name": "Fune (SMK-37 Elite)",
+      "author": "Hügelton Instruments",
+      "kind": "groove",
+      "what": "A multitrack music studio from Hügelton. The publisher labels this keyboard build alpha and reports it as untested on hardware.",
+      "version": "0.0.3-alpha",
+      "site": "https://github.com/hugelton/Fune",
+      "install": "https://hugelton.com/fune/install/",
+      "repo": "hugelton/Fune",
+      "tag": "v0.0.3-alpha",
+      "asset": "806553070",
+      "pkg": null,
+      "product": "SMK-37 Elite_913",
+      "size": 653206,
+      "sha256": "5639e786fdf1d7d6c139ac1bdfdde648c4405d7357b084b0ba404f6170a63c95",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-11-29T00:47:29Z"
+    }
+  ]
+}

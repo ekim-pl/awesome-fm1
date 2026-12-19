@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-19T18:27:09Z",
+  "firmwares": [
+    {
+      "id": "sloop-multichannel-smk37-pro",
+      "name": "SLOOP Multichannel (SMK-37 Pro)",
+      "author": "MiloMeowzers",
+      "kind": "groove",
+      "what": "A SLOOP groovebox build with six 24-bit USB audio stems and per-stem punch-in effects.",
+      "version": "2.8.1",
+      "site": "https://github.com/MiloMeowzers/mewcoder-smk37",
+      "install": "https://milomeowzers.github.io/sloop-smk37/",
+      "repo": "MiloMeowzers/mewcoder-smk37",
+      "tag": "v2.8.1-smk37.1",
+      "asset": "684374577",
+      "pkg": null,
+      "product": "SMK-37 Pro_900",
+      "size": 651380,
+      "sha256": "917409b0f4e6daacbdb7c3f4661a0168d28b77df05c09e9373559f4dea8371c6",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-10-28T08:43:50Z"
+    }
+  ]
+}

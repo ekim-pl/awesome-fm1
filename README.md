@@ -30,6 +30,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | --- | --- | --- | --- |
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Catalog](catalogs/shrub.json) · [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Catalog](catalogs/sloop.json) · [Verification history](docs/sloop-verification.md) |
+| FM-1 | [Fune](https://github.com/hugelton/Fune), multitrack music studio (beta on FM-1) | Hügelton Instruments | [Catalog](catalogs/fune.json) · [Verification](docs/fune-sloop-multichannel-verification.md) |
 | FM-1 | [DCO-2](https://github.com/fredconte-code/dco-2), six-voice synthesizer inspired by the Roland Alpha Juno-2 | Conte Audio Lab | [Catalog](catalogs/dco-2.json) · [GitHub Releases](https://github.com/fredconte-code/dco-2/releases) · [Browser editor](https://fredconte-code.github.io/dco-2/) |
 | FM-1 | [Solinaesque](https://github.com/rev3rend/solinaesque) | R. Luke DuBois | [Catalog](catalogs/solinaesque.json) · [Browser installer](https://rev3rend.github.io/solinaesque/webapp/installer/) |
 | FM-1 | [Looching 2026](https://github.com/rev3rend/looching2026) | R. Luke DuBois and Brad Garton | [Catalog](catalogs/looching2026.json) · [Browser installer](https://rev3rend.github.io/looching2026/webapp/installer/) |
@@ -57,6 +58,8 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [VizardFM](https://github.com/grownseed/vizardfm), audio-reactive visual synthesizer and live VJ controller | grownseed | [Catalog](catalogs/vizardfm.json) · [GitHub Releases](https://github.com/grownseed/vizardfm/releases) · [Browser installer](https://vizardfm.com/) |
 | SMK-37 Pro | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Pro catalog](catalogs/snoop37-pro.json) · [Verification](docs/migration-rollout.md) |
 | SMK-37 Elite | [Snoop37](https://github.com/genkigenki/sloop-fm1), unofficial SLOOP port | genkigenki | [Elite catalog](catalogs/snoop37-elite.json) · [Verification](docs/migration-rollout.md) |
+| SMK-37 Pro / Elite | [SLOOP Multichannel](https://github.com/MiloMeowzers/mewcoder-smk37/releases/tag/v2.8.1-smk37.1), groovebox with six USB audio stems | MiloMeowzers | [Pro catalog](catalogs/sloop-multichannel-smk37-pro.json) · [Elite catalog](catalogs/sloop-multichannel-smk37-elite.json) · [Verification](docs/fune-sloop-multichannel-verification.md) |
+| SMK-37 Pro / Elite | [Fune](https://github.com/hugelton/Fune), multitrack music studio (alpha on SMK-37) | Hügelton Instruments | [Pro catalog](catalogs/fune-smk37-pro.json) · [Elite catalog](catalogs/fune-smk37-elite.json) · [Verification](docs/fune-sloop-multichannel-verification.md) |
 
 See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
 
