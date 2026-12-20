@@ -5,7 +5,7 @@
     "attribution": "Firmware list: The Firmware Hub – https://thefirmwarehub.com",
     "terms": "Name The Firmware Hub with its address: a working link to https://thefirmwarehub.com where links work; on a device without a browser the address written out where people see it (the list's title or info screen, About). Card texts and pictures belong to their makers (their fmhub.json and repositories), not under this licence: name each maker and link its repository. Read this file at most once a day; rules: https://thefirmwarehub.com/kb/#catalog"
   },
-  "updated": "2026-12-19 09:22 UTC",
+  "updated": "2026-12-20 09:32 UTC",
   "firmwares": [
     {
       "id": "github-1andesc__fm1-firmware-downloader",
@@ -98,11 +98,11 @@
       }
     },
     {
-      "id": "github-28spawn__pocket-onyx",
+      "id": "github-28spawn__m-vave-pocket-amp-onyx",
       "kind": null,
       "name": "M-VAVE Pocket AMP Custom Firmware (Onyx)",
       "author": "28spawn",
-      "repo": "28spawn/pocket-onyx",
+      "repo": "28spawn/m-vave-pocket-amp-onyx",
       "ident": null,
       "what": "Concept: Open-source guitar multi-effects processor, amp modeler, IR loader, and drum machine firmware for the sister JieLi AC791N hardware platform (M-VAVE / Donner Pocket AMP). Features: • 8 Reorderable Effect Blocks: Dynamic signal chain (DYN → DRIVE → AMP → CAB → EQ → MOD → DELAY → REVERB) with live on-screen drag-and-drop reordering. • Neural Amp Modeling (NAM): Float32 WaveNet inference for Neural Amp Modeler (NAM A2 / A2-Lite) captures. • Cabinet Impulse Response: 2048-tap convolution engine with low/high cut filters and user IR loading. • DSP Algorithms: TS-808/Klon/OCD/RAT/Big Muff/Fuzz Face clipping overdrives, 5-band and 3-band parametric EQ, modulation (chorus, phaser, flanger, tremolo, univibe, auto-filter), 9 delay types (analog, tape, ducking, lofi, reverse, etc.), and 8 reverb engines (shimmer, cloud, plate, spring, etc.). • Groove Station Drum Machine: 49 rhythm patterns (48-step grid) with synthesized PCM/ADPCM/G.711 drums (kick, snare, hats, toms, cymbals, ride). • Hardware UI & Controls: 240×240 LCD interface, chromatic needle tuner (435–445 Hz), 80 tone presets, USB MIDI/SysEx, and Bluetooth LE MIDI support.",
       "editor": null,
@@ -120,7 +120,7 @@
       "talk": null,
       "lic": null,
       "starsDay": null,
-      "site": "https://github.com/28spawn/pocket-onyx",
+      "site": "https://github.com/28spawn/m-vave-pocket-amp-onyx",
       "version": null,
       "date": null,
       "published": null,
@@ -138,14 +138,12 @@
       "base": null,
       "dinghy": null,
       "dinghyv": null,
-      "source": "https://github.com/28spawn/pocket-onyx",
+      "source": "https://github.com/28spawn/m-vave-pocket-amp-onyx",
       "catalog_meta": {
         "sources": [
           "https://raw.githubusercontent.com/aroum/fm1-custom-fw/main/README.md"
         ],
-        "aliases": [
-          "28spawn/m-vave-pocket-amp-onyx"
-        ],
+        "aliases": [],
         "aroum": [
           {
             "repo": "28spawn/m-vave-pocket-amp-onyx",
@@ -155,8 +153,10 @@
             "section": "1.4. Independent & Original Engine Firmwares"
           }
         ],
-        "collection": []
-      }
+        "collection": [],
+        "repository_http_status": 404
+      },
+      "active": false
     },
     {
       "id": "github-78hz__kist",
@@ -296,87 +296,6 @@
             "needs_ci_build": false,
             "buildable": false,
             "path": "firmwares/88LD88/fm1-audio-core",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "github-a-popa-apps__felucca-cpu-202",
-      "kind": null,
-      "name": "felucca-cpu-202",
-      "author": "a-popa-apps",
-      "repo": "a-popa-apps/felucca-cpu-202",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/a-popa-apps/felucca-cpu-202",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/a-popa-apps/felucca-cpu-202",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "a-popa-apps__Felucca-CPU-202",
-            "repo": "a-popa-apps/Felucca-CPU-202",
-            "url": "https://github.com/a-popa-apps/Felucca-CPU-202",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-12-09T17:12:29Z",
-            "branch": "main",
-            "head": "a099e112dafc1654127ad5c9e560257dd0d31159",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/a-popa-apps/Felucca-CPU-202",
             "status": "ok"
           }
         ]
@@ -2289,9 +2208,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 5,
-            "pushed": "2026-12-17T13:31:18Z",
+            "pushed": "2026-12-18T13:03:45Z",
             "branch": "main",
-            "head": "2af6ea0053b15ceea3f72803d72575fa4f33f584",
+            "head": "bdb04f9e2c54739373149d6de887e44b92c2fbd9",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -4822,6 +4741,87 @@
       }
     },
     {
+      "id": "github-apelley42-blip__topo",
+      "kind": null,
+      "name": "topo",
+      "author": "apelley42-blip",
+      "repo": "apelley42-blip/topo",
+      "ident": null,
+      "what": "Custom firmware for M-VAVE FM-1",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/apelley42-blip/topo",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/apelley42-blip/topo",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "apelley42-blip__Topo",
+            "repo": "apelley42-blip/Topo",
+            "url": "https://github.com/apelley42-blip/Topo",
+            "description": "Custom firmware for M-VAVE FM-1",
+            "sources": [
+              "search-fork"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": "hugelton/Felucca",
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-19T02:21:38Z",
+            "branch": "main",
+            "head": "f3e9da02a807533de2db46b5e54af062d8570965",
+            "has_submodules": true,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
+            "buildable": true,
+            "path": "firmwares/apelley42-blip/Topo",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
       "id": "github-apiel__fm1-lila",
       "kind": null,
       "name": "LILA",
@@ -5351,9 +5351,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T21:50:11Z",
+            "pushed": "2026-12-18T21:17:41Z",
             "branch": "main",
-            "head": "33635e0f3b40d1da1215f976121e8c641a90bcc2",
+            "head": "5fd2dca4bcdd7bb49138b5037ce95db4d7bd9eca",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -5432,7 +5432,7 @@
             "fork_of": "hugelton/Felucca",
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T06:49:13Z",
+            "pushed": "2026-12-18T21:18:09Z",
             "branch": "main",
             "head": "7d3906b03c53ee2925ddf9fd526d1bf961ef7685",
             "has_submodules": true,
@@ -5656,7 +5656,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 4,
+      "stars": 5,
       "talk": null,
       "lic": "MIT",
       "starsDay": null,
@@ -5699,7 +5699,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 4,
+            "stars": 5,
             "pushed": "2026-12-16T05:24:25Z",
             "branch": "main",
             "head": "81c15c579d549a67260f7723e4926bb250f8da97",
@@ -5794,6 +5794,87 @@
             "needs_ci_build": false,
             "buildable": false,
             "path": "firmwares/atomoutput/loom8-fm1-guide",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-atsushieno__fm1ump",
+      "kind": null,
+      "name": "fm1ump",
+      "author": "atsushieno",
+      "repo": "atsushieno/fm1ump",
+      "ident": null,
+      "what": "Tiny FM-1 USB-MIDI 2.0 driver based on Dinghy",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/atsushieno/fm1ump",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/atsushieno/fm1ump",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "atsushieno__fm1ump",
+            "repo": "atsushieno/fm1ump",
+            "url": "https://github.com/atsushieno/fm1ump",
+            "description": "Tiny FM-1 USB-MIDI 2.0 driver based on Dinghy",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-19T06:12:03Z",
+            "branch": "main",
+            "head": "0dd87e60ad50db33939cfef5a977a899cbe439a2",
+            "has_submodules": false,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
+            "buildable": true,
+            "path": "firmwares/atsushieno/fm1ump",
             "status": "ok"
           }
         ]
@@ -5945,9 +6026,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T08:59:21Z",
+            "pushed": "2026-12-18T16:36:02Z",
             "branch": "main",
-            "head": "9b74868e227436ebabb4d4273e25d3b0586d5939",
+            "head": "71303f0b5cf9592d8e021e465967baff2ae24027",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -6074,7 +6155,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 18,
+      "stars": 19,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -6117,7 +6198,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 18,
+            "stars": 19,
             "pushed": "2026-11-30T20:36:52Z",
             "branch": "main",
             "head": "a652cd658e6a3b7e0f661d5c66b4d872915ce08b",
@@ -6460,6 +6541,87 @@
             "needs_ci_build": false,
             "buildable": false,
             "path": "firmwares/balancechiang/fm1-midi-converter",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-ballantine70__hapaxcompanion",
+      "kind": null,
+      "name": "hapaxcompanion",
+      "author": "ballantine70",
+      "repo": "ballantine70/hapaxcompanion",
+      "ident": null,
+      "what": "A M-Vave FM-1 Firmware for Squarp Hapax users.",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/ballantine70/hapaxcompanion",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/ballantine70/hapaxcompanion",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "ballantine70__hapaxcompanion",
+            "repo": "ballantine70/hapaxcompanion",
+            "url": "https://github.com/ballantine70/hapaxcompanion",
+            "description": "A M-Vave FM-1 Firmware for Squarp Hapax users.",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-18T16:05:19Z",
+            "branch": "main",
+            "head": "77808f9f6d9c9c24391fee738039debbd0001e34",
+            "has_submodules": true,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
+            "buildable": true,
+            "path": "firmwares/ballantine70/hapaxcompanion",
             "status": "ok"
           }
         ]
@@ -7374,87 +7536,6 @@
       }
     },
     {
-      "id": "github-bigmarkelldavis-art__feluccampc",
-      "kind": null,
-      "name": "feluccampc",
-      "author": "bigmarkelldavis-art",
-      "repo": "bigmarkelldavis-art/feluccampc",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/bigmarkelldavis-art/feluccampc",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/bigmarkelldavis-art/feluccampc",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "bigmarkelldavis-art__Feluccampc",
-            "repo": "bigmarkelldavis-art/Feluccampc",
-            "url": "https://github.com/bigmarkelldavis-art/Feluccampc",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-11-15T03:26:06Z",
-            "branch": "main",
-            "head": "ca1db43a78455ae747766a2738f8580380d40bc1",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/bigmarkelldavis-art/Feluccampc",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-birkmann__ravel_fm1",
       "kind": null,
       "name": "ravel_fm1",
@@ -7799,7 +7880,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 0,
+      "stars": 1,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -7842,7 +7923,7 @@
             "redistributable": true,
             "fork_of": "joakimeriksson/fm1-dock",
             "archived": false,
-            "stars": 0,
+            "stars": 1,
             "pushed": "2026-11-17T18:59:25Z",
             "branch": "main",
             "head": "8b57f803deaf509f59df447e228ca5833d852614",
@@ -8272,9 +8353,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T16:58:51Z",
+            "pushed": "2026-12-18T14:29:27Z",
             "branch": "main",
-            "head": "1c9bac31d1c98bcd9da581368859809577fcf334",
+            "head": "ac513b2739cdc262cf9ada08d6de02ded182018f",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -8785,13 +8866,13 @@
       }
     },
     {
-      "id": "github-briksquared__fm1-emulator",
+      "id": "github-brian-cervino__hyperlands",
       "kind": null,
-      "name": "fm1-emulator",
-      "author": "briksquared",
-      "repo": "briksquared/fm1-emulator",
+      "name": "hyperlands",
+      "author": "brian-cervino",
+      "repo": "brian-cervino/hyperlands",
       "ident": null,
-      "what": "Welcome, this is my FM-1 project there are many like this and yes,I know there's already an emulator. This is my personal app that I use at home for loading firmwares and trying firmwares.Enjoy",
+      "what": "Industrial, EBM and synthpop firmware for the M-VAVE FM-1, built on Felucca",
       "editor": null,
       "play": null,
       "added": null,
@@ -8803,11 +8884,11 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 2,
+      "stars": 0,
       "talk": null,
-      "lic": "MIT",
+      "lic": "GPL-3.0",
       "starsDay": null,
-      "site": "https://github.com/briksquared/fm1-emulator",
+      "site": "https://github.com/brian-cervino/hyperlands",
       "version": null,
       "date": null,
       "published": null,
@@ -8825,7 +8906,7 @@
       "base": null,
       "dinghy": null,
       "dinghyv": null,
-      "source": "https://github.com/briksquared/fm1-emulator",
+      "source": "https://github.com/brian-cervino/hyperlands",
       "catalog_meta": {
         "sources": [
           "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
@@ -8834,43 +8915,32 @@
         "aroum": [],
         "collection": [
           {
-            "id": "briksquared__fm1-emulator",
-            "repo": "briksquared/fm1-emulator",
-            "url": "https://github.com/briksquared/fm1-emulator",
-            "description": "Welcome, this is my FM-1 project there are many like this and yes,I know there's already an emulator. This is my personal app that I use at home for loading firmwares and trying firmwares.Enjoy",
+            "id": "brian-cervino__hyperlands",
+            "repo": "brian-cervino/hyperlands",
+            "url": "https://github.com/brian-cervino/hyperlands",
+            "description": "Industrial, EBM and synthpop firmware for the M-VAVE FM-1, built on Felucca",
             "sources": [
               "search"
             ],
             "hub": null,
-            "license": "MIT",
+            "license": "GPL-3.0",
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 2,
-            "pushed": "2026-12-13T06:00:13Z",
+            "stars": 0,
+            "pushed": "2026-12-19T06:27:37Z",
             "branch": "main",
-            "head": "ef9c582c36a6430dc0f17f17bf6fe71c7d782401",
-            "has_submodules": false,
-            "auto_recipe": "none",
-            "recipe": "none",
+            "head": "18a8976700be0d556f32f1ce9eb5fbca58f0f7fd",
+            "has_submodules": true,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
             "prepare": null,
             "upstream_releases": [],
-            "tree_fwsc": [
-              "site/archive/AMB-1-Evolved/amb1-evolved-e1.fwsc",
-              "site/archive/AURORA/aurora-0.9.1.fwsc",
-              "site/archive/BOP-1/bop1-0.1.0.fwsc",
-              "site/archive/CINCO/cinco.fwsc",
-              "site/archive/CRT-4/crt4-0.1.2.fwsc",
-              "site/archive/Crepuscular_Homunculus/Crepuscular-Homunculus-0.26.19.fwsc",
-              "site/archive/DREADNOUGHT/DREADNOUGHT-0.44.fwsc",
-              "site/archive/FM1-Mighty-Arp/mightyarp-1.1.fwsc",
-              "site/archive/Fantasma/Fantasma-1.1.fwsc",
-              "site/archive/Felucca-opx/opx-0.2.0.fwsc"
-            ],
-            "has_build": true,
-            "needs_ci_build": false,
-            "buildable": false,
-            "path": "firmwares/briksquared/fm1-emulator",
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
+            "buildable": true,
+            "path": "firmwares/brian-cervino/hyperlands",
             "status": "ok"
           }
         ]
@@ -9029,14 +9099,22 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T14:17:33Z",
+            "pushed": "2026-12-18T15:40:56Z",
             "branch": "main",
-            "head": "a3117a3f60ff4c5cb0278f4a0f6f832dedfe7c6c",
+            "head": "0b94cb2b8b2a0cba9de3bb411065c07cb1ef5952",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
             "prepare": null,
             "upstream_releases": [
+              {
+                "tag": "v0.4.0",
+                "name": "bleep-fm1.fwsc",
+                "url": "https://github.com/bruer80/fm1-bleep/releases/download/v0.4.0/bleep-fm1.fwsc",
+                "size": 616895,
+                "prerelease": false,
+                "published": "2026-12-18T15:40:56Z"
+              },
               {
                 "tag": "v0.3.1",
                 "name": "bleep-fm1.fwsc",
@@ -9052,14 +9130,6 @@
                 "size": 616895,
                 "prerelease": false,
                 "published": "2026-12-16T21:21:31Z"
-              },
-              {
-                "tag": "v0.2",
-                "name": "bleep-fm1.fwsc",
-                "url": "https://github.com/bruer80/fm1-bleep/releases/download/v0.2/bleep-fm1.fwsc",
-                "size": 616895,
-                "prerelease": false,
-                "published": "2026-12-15T17:23:20Z"
               }
             ],
             "tree_fwsc": [],
@@ -10186,6 +10256,89 @@
       }
     },
     {
+      "id": "github-cdcompany-co__gaia-fm1",
+      "kind": null,
+      "name": "gaia-fm1",
+      "author": "cdcompany-co",
+      "repo": "cdcompany-co/gaia-fm1",
+      "ident": null,
+      "what": "GAIA — An earth-inspired groovebox firmware for the M-VAVE FM-1. Developed by CDCompany, based on SLOOP.",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/cdcompany-co/gaia-fm1",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/cdcompany-co/gaia-fm1",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "cdcompany-co__gaia-fm1",
+            "repo": "cdcompany-co/gaia-fm1",
+            "url": "https://github.com/cdcompany-co/gaia-fm1",
+            "description": "GAIA — An earth-inspired groovebox firmware for the M-VAVE FM-1. Developed by CDCompany, based on SLOOP.",
+            "sources": [
+              "search-fork"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": "isod89/sloop-fm1",
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-19T09:21:33Z",
+            "branch": "main",
+            "head": "b212465f5d3a6bab0db3f9c38b931d57acf080d5",
+            "has_submodules": false,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [
+              "docs/firmware/sloop-2.8.5.fwsc"
+            ],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": true,
+            "path": "firmwares/cdcompany-co/gaia-fm1",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
       "id": "github-cdmgaming__tilt-fm",
       "kind": null,
       "name": "tilt-fm",
@@ -10973,9 +11126,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 58,
-            "pushed": "2026-12-17T16:37:33Z",
+            "pushed": "2026-12-18T17:29:01Z",
             "branch": "main",
-            "head": "aa9042691c1a51c9c0360a708e9f94196cbd4e8b",
+            "head": "0dfcbf5a606e9049a2e6d145b603d01d2597154e",
             "has_submodules": true,
             "auto_recipe": "none",
             "recipe": "none",
@@ -11374,7 +11527,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 0,
+      "stars": 1,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -11417,7 +11570,7 @@
             "redistributable": true,
             "fork_of": "juanjiant-bit/JIANT",
             "archived": false,
-            "stars": 0,
+            "stars": 1,
             "pushed": "2026-12-04T00:44:39Z",
             "branch": "launchkey-host-out",
             "head": "b33b21745ed6c897f4cfed23f4d1d04051e2223b",
@@ -11599,87 +11752,6 @@
       }
     },
     {
-      "id": "github-chlfeijao__cfswitchblade",
-      "kind": null,
-      "name": "cfswitchblade",
-      "author": "chlfeijao",
-      "repo": "chlfeijao/cfswitchblade",
-      "ident": null,
-      "what": "Switch Blade: free custom firmware for the M-VAVE FM-1 with 8 synth machines (OB-Z, WAVE, NANO, JUNO, MICRO, JP-Z, PRO-5, CZ-1). Run any four at once, one per MIDI channel, with 50 presets each, a rack-style UI, 16 scenes and performance FX. Built on Felucca. GPL-3.0.",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/chlfeijao/cfswitchblade",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/chlfeijao/cfswitchblade",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "chlfeijao__CFswitchblade",
-            "repo": "chlfeijao/CFswitchblade",
-            "url": "https://github.com/chlfeijao/CFswitchblade",
-            "description": "Switch Blade: free custom firmware for the M-VAVE FM-1 with 8 synth machines (OB-Z, WAVE, NANO, JUNO, MICRO, JP-Z, PRO-5, CZ-1). Run any four at once, one per MIDI channel, with 50 presets each, a rack-style UI, 16 scenes and performance FX. Built on Felucca. GPL-3.0.",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "OllieNicklinUK/switchblade",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-12-11T01:19:59Z",
-            "branch": "main",
-            "head": "7d39856de51f8ef91deedc39f97d9408e083c48a",
-            "has_submodules": false,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/chlfeijao/CFswitchblade",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-chmess__fm1-keyboard-academy",
       "kind": null,
       "name": "fm1-keyboard-academy",
@@ -11698,7 +11770,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 11,
+      "stars": 12,
       "talk": null,
       "lic": "NOASSERTION",
       "starsDay": null,
@@ -11741,7 +11813,7 @@
             "redistributable": false,
             "fork_of": null,
             "archived": false,
-            "stars": 11,
+            "stars": 12,
             "pushed": "2026-10-24T23:30:13Z",
             "branch": "main",
             "head": "315af1a06e5ad6ad1c35634dfc312ab685f20ee6",
@@ -12115,89 +12187,6 @@
             "needs_ci_build": true,
             "buildable": true,
             "path": "firmwares/cmlarsen/fm1-zed",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "github-co-oscillator__loomvibe",
-      "kind": null,
-      "name": "loomvibe",
-      "author": "co-oscillator",
-      "repo": "co-oscillator/loomvibe",
-      "ident": null,
-      "what": "LoomVibe: Loom 5-track groovebox firmware for the VIBE FM SDK (fork of Loom-FM-1)",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/co-oscillator/loomvibe",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/co-oscillator/loomvibe",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "Co-oscillator__LoomVibe",
-            "repo": "Co-oscillator/LoomVibe",
-            "url": "https://github.com/Co-oscillator/LoomVibe",
-            "description": "LoomVibe: Loom 5-track groovebox firmware for the VIBE FM SDK (fork of Loom-FM-1)",
-            "sources": [
-              "search"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": null,
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-12-18T01:10:34Z",
-            "branch": "main",
-            "head": "7973df240c8ffbb5e01dba9c55513a18ff3545bf",
-            "has_submodules": false,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [
-              "loom-groovebox.fwsc"
-            ],
-            "has_build": true,
-            "needs_ci_build": false,
-            "buildable": true,
-            "path": "firmwares/Co-oscillator/LoomVibe",
             "status": "ok"
           }
         ]
@@ -13326,7 +13315,7 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T23:36:22Z",
+            "pushed": "2026-12-18T23:23:05Z",
             "branch": "main",
             "head": "02b6f3b80fe7ce1da64eb667bd539b11daeb70b6",
             "has_submodules": false,
@@ -14038,9 +14027,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T11:20:16Z",
+            "pushed": "2026-12-19T04:36:51Z",
             "branch": "main",
-            "head": "aba9dd1752dcc4bf958161173dbd7fc06a2fbb7f",
+            "head": "4f6cdb569207120c63279be3bc08df07cf8209e8",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -15864,9 +15853,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-15T22:23:59Z",
+            "pushed": "2026-12-19T02:20:17Z",
             "branch": "main",
-            "head": "8719d9e3989f4468287e9699353ec759ad33c4aa",
+            "head": "d4e765d5a360795d8bf0626ec428ef00e4305332",
             "has_submodules": true,
             "auto_recipe": "none",
             "recipe": "none",
@@ -16143,7 +16132,7 @@
       "fmhub": null,
       "stars": 1,
       "talk": null,
-      "lic": null,
+      "lic": "GPL-3.0",
       "starsDay": null,
       "site": "https://github.com/denismtfl/floop",
       "version": null,
@@ -16180,14 +16169,14 @@
               "search"
             ],
             "hub": null,
-            "license": null,
-            "redistributable": false,
+            "license": "GPL-3.0",
+            "redistributable": true,
             "fork_of": null,
             "archived": false,
             "stars": 1,
-            "pushed": "2026-12-18T08:55:58Z",
+            "pushed": "2026-12-18T21:06:00Z",
             "branch": "main",
-            "head": "37633f5fa118754205f414440a4c7a3aeb83bf84",
+            "head": "4884f29905cc038a7f14ddb82a60466f7bfcb9f7",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -16753,9 +16742,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 4,
-            "pushed": "2026-12-13T21:02:56Z",
+            "pushed": "2026-12-19T07:02:36Z",
             "branch": "main",
-            "head": "33cf22366b64c856fd980e3b3e711d246e40e312",
+            "head": "281f4112461cdb44984dca3b8ca61a0161d45856",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -16859,9 +16848,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 3,
-            "pushed": "2026-12-17T22:08:24Z",
+            "pushed": "2026-12-18T16:42:45Z",
             "branch": "main",
-            "head": "8c39476f423963fbd1a26332fb3a505afa4393cf",
+            "head": "c190f7f88630aec9ea315ffeb6cf0813c808b3fd",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -17714,9 +17703,9 @@
             "fork_of": "WiggisModular/Modular-1",
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T03:54:18Z",
+            "pushed": "2026-12-19T04:09:43Z",
             "branch": "main",
-            "head": "36d1efc4987a0fcdbc4806deec744004542067ca",
+            "head": "5010f6808faa35812406db94fdbbd7437993945f",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -18163,9 +18152,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T09:29:18Z",
+            "pushed": "2026-12-19T09:17:15Z",
             "branch": "main",
-            "head": "1fba9bf25a613f3284dcadda92644b0e1b3d19f7",
+            "head": "5202b53d9579b3d75cd871e44454cba035ff9cd3",
             "has_submodules": true,
             "auto_recipe": "none",
             "recipe": "none",
@@ -19497,7 +19486,7 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T09:29:35Z",
+            "pushed": "2026-12-19T02:00:35Z",
             "branch": "main",
             "head": "1dbdcee586a0bc8dca3c96a38be33b302710eb9b",
             "has_submodules": false,
@@ -20145,89 +20134,6 @@
       }
     },
     {
-      "id": "github-etyrnal__echofield-fm1-granular",
-      "kind": null,
-      "name": "echofield-fm1-granular",
-      "author": "etyrnal",
-      "repo": "etyrnal/echofield-fm1-granular",
-      "ident": null,
-      "what": "A free, open-source granular sampler firmware for the M-VAVE FM-1: a few seconds of any sound become clouds, sparkles, tape loops and swells. With a browser emulator, flasher and companion app.",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "MIT",
-      "starsDay": null,
-      "site": "https://github.com/etyrnal/echofield-fm1-granular",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/etyrnal/echofield-fm1-granular",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "etyrnal__echofield-fm1-granular",
-            "repo": "etyrnal/echofield-fm1-granular",
-            "url": "https://github.com/etyrnal/echofield-fm1-granular",
-            "description": "A free, open-source granular sampler firmware for the M-VAVE FM-1: a few seconds of any sound become clouds, sparkles, tape loops and swells. With a browser emulator, flasher and companion app.",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "MIT",
-            "redistributable": true,
-            "fork_of": "Philip-Bos/echofield-fm1",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-11-09T19:51:19Z",
-            "branch": "main",
-            "head": "da2e40710bb1301008f767eadcde83a79fe227ec",
-            "has_submodules": true,
-            "auto_recipe": "none",
-            "recipe": "none",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [
-              "companion/firmware/echofield-0.2.10.fwsc"
-            ],
-            "has_build": true,
-            "needs_ci_build": false,
-            "buildable": false,
-            "path": "firmwares/etyrnal/echofield-fm1-granular",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-etyrnal__fm1-loom-8",
       "kind": null,
       "name": "fm1-loom-8",
@@ -20382,9 +20288,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-16T16:56:55Z",
+            "pushed": "2026-12-18T18:01:20Z",
             "branch": "main",
-            "head": "ad5d9e4701e3a1c469c2603eda57f144545477b2",
+            "head": "f5062d926592aa3458e99cd6088e60423dc7e587",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
@@ -20757,7 +20663,7 @@
             "fork_of": "juanjiant-bit/JIANT",
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T09:14:08Z",
+            "pushed": "2026-12-18T23:34:43Z",
             "branch": "main",
             "head": "3b5c4602cf0974cad97cbb34cbdeb42d8a04ecc5",
             "has_submodules": false,
@@ -20774,112 +20680,6 @@
             "needs_ci_build": false,
             "buildable": true,
             "path": "firmwares/FabrizioRadica/JIANT-Fab",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "github-fantasmogenesis__fntsmg-1",
-      "kind": null,
-      "name": "fntsmg-1",
-      "author": "fantasmogenesis",
-      "repo": "fantasmogenesis/fntsmg-1",
-      "ident": null,
-      "what": "Firmware de groovebox para el M-VAVE FM-1, sobre Felucca. 8 pistas, 18 motores propios, audio USB de 8 pistas.",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 4,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/fantasmogenesis/fntsmg-1",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/fantasmogenesis/fntsmg-1",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "fantasmogenesis__fntsmg-1",
-            "repo": "fantasmogenesis/fntsmg-1",
-            "url": "https://github.com/fantasmogenesis/fntsmg-1",
-            "description": "Firmware de groovebox para el M-VAVE FM-1, sobre Felucca. 8 pistas, 18 motores propios, audio USB de 8 pistas.",
-            "sources": [
-              "search"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": null,
-            "archived": false,
-            "stars": 4,
-            "pushed": "2026-12-16T07:50:37Z",
-            "branch": "main",
-            "head": "1efd74d766fa9240a4ab4088b6209f6634650976",
-            "has_submodules": true,
-            "auto_recipe": "felucca-sub",
-            "recipe": "cmd:cd vendor/Felucca && sh ./build.sh",
-            "prepare": null,
-            "upstream_releases": [
-              {
-                "tag": "v0.11",
-                "name": "fntsmg-1.fwsc",
-                "url": "https://github.com/fantasmogenesis/fntsmg-1/releases/download/v0.11/fntsmg-1.fwsc",
-                "size": 610090,
-                "prerelease": false,
-                "published": "2026-12-16T07:50:38Z"
-              },
-              {
-                "tag": "diag-2-0.10.3",
-                "name": "fntsmg-1-diag-2-B-8pistas-sin-nombres.fwsc",
-                "url": "https://github.com/fantasmogenesis/fntsmg-1/releases/download/diag-2-0.10.3/fntsmg-1-diag-2-B-8pistas-sin-nombres.fwsc",
-                "size": 610090,
-                "prerelease": true,
-                "published": "2026-12-13T04:55:06Z"
-              },
-              {
-                "tag": "diag-2-0.10.3",
-                "name": "fntsmg-1-diag-2-A-estereo.fwsc",
-                "url": "https://github.com/fantasmogenesis/fntsmg-1/releases/download/diag-2-0.10.3/fntsmg-1-diag-2-A-estereo.fwsc",
-                "size": 610090,
-                "prerelease": true,
-                "published": "2026-12-13T04:55:06Z"
-              }
-            ],
-            "tree_fwsc": [],
-            "has_build": true,
-            "needs_ci_build": false,
-            "buildable": true,
-            "path": "firmwares/fantasmogenesis/fntsmg-1",
             "status": "ok"
           }
         ]
@@ -20957,9 +20757,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T06:14:30Z",
+            "pushed": "2026-12-19T06:06:24Z",
             "branch": "main",
-            "head": "ee5199eda4d7e8d8af54c81a00d9412510ecc7e8",
+            "head": "e5e8c9f0e0176ffe8b114f91e2ca0822b08ca56e",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
@@ -21537,87 +21337,6 @@
       }
     },
     {
-      "id": "github-fgunited__felucca-pr",
-      "kind": null,
-      "name": "felucca-pr",
-      "author": "fgunited",
-      "repo": "fgunited/felucca-pr",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/fgunited/felucca-pr",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/fgunited/felucca-pr",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "fgunited__Felucca-PR",
-            "repo": "fgunited/Felucca-PR",
-            "url": "https://github.com/fgunited/Felucca-PR",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-15T19:07:13Z",
-            "branch": "main",
-            "head": "1727537624390cc3f9c7dff2456b43b3a8edb005",
-            "has_submodules": false,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/fgunited/Felucca-PR",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-fm1-dev__wiki",
       "kind": null,
       "name": "wiki",
@@ -21761,9 +21480,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 3,
-            "pushed": "2026-12-18T04:03:46Z",
+            "pushed": "2026-12-19T05:20:45Z",
             "branch": "main",
-            "head": "e400eab8f40873f14180d94115dd6a0b115ff8e9",
+            "head": "43181b6e4ccf5284ce0747d0e4ac39cda5e9776b",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -23252,7 +22971,7 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T11:54:31Z",
+            "pushed": "2026-12-18T11:36:30Z",
             "branch": "main",
             "head": "9efaa3fe87316871da6019f025b618dab9a7a942",
             "has_submodules": false,
@@ -23908,9 +23627,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-10T21:25:51Z",
+            "pushed": "2026-12-18T10:23:06Z",
             "branch": "main",
-            "head": "a28a4a0aa4f3bca805b033835d6919c12b6a4b9d",
+            "head": "937b395b3823183a91be6c3628a12ae71522009e",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -25210,87 +24929,6 @@
       }
     },
     {
-      "id": "github-haelmichdabro-alt__felucca-copy",
-      "kind": null,
-      "name": "felucca-copy",
-      "author": "haelmichdabro-alt",
-      "repo": "haelmichdabro-alt/felucca-copy",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/haelmichdabro-alt/felucca-copy",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/haelmichdabro-alt/felucca-copy",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "haelmichdabro-alt__Felucca-COPY",
-            "repo": "haelmichdabro-alt/Felucca-COPY",
-            "url": "https://github.com/haelmichdabro-alt/Felucca-COPY",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-06T07:13:56Z",
-            "branch": "main",
-            "head": "9cbab8c1e2d331b05726ab2c8e05c449911f24ab",
-            "has_submodules": false,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/haelmichdabro-alt/Felucca-COPY",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-hagan66__uranus88",
       "kind": null,
       "name": "uranus88",
@@ -25611,6 +25249,98 @@
             "needs_ci_build": true,
             "buildable": true,
             "path": "firmwares/hatboysam/willware",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-heatwavs__fm1-emulator",
+      "kind": null,
+      "name": "fm1-emulator",
+      "author": "heatwavs",
+      "repo": "heatwavs/fm1-emulator",
+      "ident": null,
+      "what": "Fork of fm1-emulator. Adds flash chip compatibility testing for the older and newer FM-1 chips, and a CPU optimized engine that reduces overload on some firmware. Use it to check a firmware before flashing. It does not prove a firmware works on every chip. A real hardware test is required to confirm.",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 2,
+      "talk": null,
+      "lic": "MIT",
+      "starsDay": null,
+      "site": "https://github.com/heatwavs/fm1-emulator",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/heatwavs/fm1-emulator",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "HEATWAVS__fm1-emulator",
+            "repo": "HEATWAVS/fm1-emulator",
+            "url": "https://github.com/HEATWAVS/fm1-emulator",
+            "description": "Fork of fm1-emulator. Adds flash chip compatibility testing for the older and newer FM-1 chips, and a CPU optimized engine that reduces overload on some firmware. Use it to check a firmware before flashing. It does not prove a firmware works on every chip. A real hardware test is required to confirm.",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "MIT",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 2,
+            "pushed": "2026-11-22T04:49:36Z",
+            "branch": "main",
+            "head": "e4a3dbe13892647227ad4481236859d50e483c28",
+            "has_submodules": false,
+            "auto_recipe": "none",
+            "recipe": "none",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [
+              "site/archive/AMB-1-Evolved/amb1-evolved-e1.fwsc",
+              "site/archive/AURORA/aurora-0.9.1.fwsc",
+              "site/archive/BOP-1/bop1-0.1.0.fwsc",
+              "site/archive/CINCO/cinco.fwsc",
+              "site/archive/CRT-4/crt4-0.1.2.fwsc",
+              "site/archive/Crepuscular_Homunculus/Crepuscular-Homunculus-0.26.19.fwsc",
+              "site/archive/DREADNOUGHT/DREADNOUGHT-0.44.fwsc",
+              "site/archive/Emerald-YM/emerald-ym-1.0.12.fwsc",
+              "site/archive/FM1-Mighty-Arp/mightyarp-1.1.fwsc",
+              "site/archive/Fantasma/Fantasma-1.1.fwsc"
+            ],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": false,
+            "path": "firmwares/HEATWAVS/fm1-emulator",
             "status": "ok"
           }
         ]
@@ -26136,6 +25866,112 @@
             "needs_ci_build": false,
             "buildable": false,
             "path": "firmwares/HowManyOliversAreThere/micropython-mvave-fm1",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-hugelton__fune",
+      "kind": null,
+      "name": "fune",
+      "author": "hugelton",
+      "repo": "hugelton/fune",
+      "ident": null,
+      "what": "A small music studio for multiple platforms — Official successor to Felucca (M-VAVE FM-1, SMK-37, macOS, Web, Cardputer Zero)",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 27,
+      "talk": null,
+      "lic": "MPL-2.0",
+      "starsDay": null,
+      "site": "https://github.com/hugelton/fune",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/hugelton/fune",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "hugelton__Fune",
+            "repo": "hugelton/Fune",
+            "url": "https://github.com/hugelton/Fune",
+            "description": "A small music studio for multiple platforms — Official successor to Felucca (M-VAVE FM-1, SMK-37, macOS, Web, Cardputer Zero)",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "MPL-2.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 27,
+            "pushed": "2026-12-19T08:45:42Z",
+            "branch": "main",
+            "head": "18248e6ba2f2c8ca3704b8eb283f55db59b4a267",
+            "has_submodules": true,
+            "auto_recipe": "none",
+            "recipe": "none",
+            "prepare": null,
+            "upstream_releases": [
+              {
+                "tag": "v0.0.3-alpha",
+                "name": "fune-smk37-pro.fwsc",
+                "url": "https://github.com/hugelton/Fune/releases/download/v0.0.3-alpha/fune-smk37-pro.fwsc",
+                "size": 653202,
+                "prerelease": true,
+                "published": "2026-11-29T00:47:29Z"
+              },
+              {
+                "tag": "v0.0.3-alpha",
+                "name": "fune-fm1.fwsc",
+                "url": "https://github.com/hugelton/Fune/releases/download/v0.0.3-alpha/fune-fm1.fwsc",
+                "size": 612223,
+                "prerelease": true,
+                "published": "2026-11-29T00:47:29Z"
+              },
+              {
+                "tag": "v0.0.3-alpha",
+                "name": "fune-smk37-elite.fwsc",
+                "url": "https://github.com/hugelton/Fune/releases/download/v0.0.3-alpha/fune-smk37-elite.fwsc",
+                "size": 653206,
+                "prerelease": true,
+                "published": "2026-11-29T00:47:29Z"
+              }
+            ],
+            "tree_fwsc": [],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": false,
+            "path": "firmwares/hugelton/Fune",
             "status": "ok"
           }
         ]
@@ -27027,6 +26863,87 @@
       }
     },
     {
+      "id": "github-imijes__soundclash",
+      "kind": null,
+      "name": "soundclash",
+      "author": "imijes",
+      "repo": "imijes/soundclash",
+      "ident": null,
+      "what": "Soundclash: FM-1 firmware on fm1-base and felucca-bsp",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": null,
+      "starsDay": null,
+      "site": "https://github.com/imijes/soundclash",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/imijes/soundclash",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "imijes__Soundclash",
+            "repo": "imijes/Soundclash",
+            "url": "https://github.com/imijes/Soundclash",
+            "description": "Soundclash: FM-1 firmware on fm1-base and felucca-bsp",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": null,
+            "redistributable": false,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-19T07:06:55Z",
+            "branch": "main",
+            "head": "ef9dd2d91a29decc64cf5558ba49207f2640b74d",
+            "has_submodules": true,
+            "auto_recipe": "build-sh",
+            "recipe": "build-sh",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": false,
+            "buildable": false,
+            "path": "firmwares/imijes/Soundclash",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
       "id": "github-impossibleknot__bongo-cat-studio",
       "kind": null,
       "name": "bongo-cat-studio",
@@ -27323,7 +27240,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 62,
+      "stars": 64,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -27366,7 +27283,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 62,
+            "stars": 64,
             "pushed": "2026-11-26T17:19:42Z",
             "branch": "main",
             "head": "c49c4b94cb1934c33ade4a68c4936be85817d72d",
@@ -27470,6 +27387,96 @@
             "needs_ci_build": true,
             "buildable": true,
             "path": "firmwares/izumoe/yanfei",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-j-o-r__julie-46",
+      "kind": null,
+      "name": "julie-46",
+      "author": "j-o-r",
+      "repo": "j-o-r/julie-46",
+      "ident": null,
+      "what": "m-vave fm1: custom juno based synth engine ",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "MPL-2.0",
+      "starsDay": null,
+      "site": "https://github.com/j-o-r/julie-46",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/j-o-r/julie-46",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "j-o-r__julie-46",
+            "repo": "j-o-r/julie-46",
+            "url": "https://github.com/j-o-r/julie-46",
+            "description": "m-vave fm1: custom juno based synth engine ",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "MPL-2.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-19T09:08:02Z",
+            "branch": "main",
+            "head": "96a8044962ba15ec429cb6089e3acb9240e413d6",
+            "has_submodules": false,
+            "auto_recipe": "build-sh",
+            "recipe": "build-sh",
+            "prepare": null,
+            "upstream_releases": [
+              {
+                "tag": "v0.1",
+                "name": "julie-46-0.1.fwsc",
+                "url": "https://github.com/j-o-r/julie-46/releases/download/v0.1/julie-46-0.1.fwsc",
+                "size": 616895,
+                "prerelease": false,
+                "published": "2026-12-19T09:04:15Z"
+              }
+            ],
+            "tree_fwsc": [],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": true,
+            "path": "firmwares/j-o-r/julie-46",
             "status": "ok"
           }
         ]
@@ -27856,37 +27863,37 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T04:55:29Z",
+            "pushed": "2026-12-18T20:24:40Z",
             "branch": "main",
-            "head": "96dd88991e601baa81d9f25f078d5554bea69d25",
+            "head": "b28f297ff5009f21279e8cb12ff1abcaaa4ed610",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
             "prepare": null,
             "upstream_releases": [
               {
-                "tag": "v0.0.2",
-                "name": "cepheid-0.0.2-smk37-elite.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.2/cepheid-0.0.2-smk37-elite.fwsc",
+                "tag": "v0.0.3",
+                "name": "cepheid-0.0.3-smk37.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.3/cepheid-0.0.3-smk37.fwsc",
                 "size": 651327,
                 "prerelease": false,
-                "published": "2026-12-17T04:56:10Z"
+                "published": "2026-12-18T20:25:27Z"
               },
               {
-                "tag": "v0.0.2",
-                "name": "cepheid-0.0.2-smk37.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.2/cepheid-0.0.2-smk37.fwsc",
+                "tag": "v0.0.3",
+                "name": "cepheid-0.0.3-smk37-elite.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.3/cepheid-0.0.3-smk37-elite.fwsc",
                 "size": 651327,
                 "prerelease": false,
-                "published": "2026-12-17T04:56:10Z"
+                "published": "2026-12-18T20:25:27Z"
               },
               {
-                "tag": "v0.0.2",
-                "name": "cepheid-0.0.2-smk37-mke.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.2/cepheid-0.0.2-smk37-mke.fwsc",
+                "tag": "v0.0.3",
+                "name": "cepheid-0.0.3-smk37-mke.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Cepheid/releases/download/v0.0.3/cepheid-0.0.3-smk37-mke.fwsc",
                 "size": 651323,
                 "prerelease": false,
-                "published": "2026-12-17T04:56:10Z"
+                "published": "2026-12-18T20:25:27Z"
               }
             ],
             "tree_fwsc": [],
@@ -28598,37 +28605,37 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-12T15:38:07Z",
+            "pushed": "2026-12-18T21:29:13Z",
             "branch": "main",
-            "head": "8fa41d2e483e0e2e1c56544c1d91d8028fa32d9e",
+            "head": "de51b5a86286ca0c653b65535c779ab69f48e82f",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
             "prepare": null,
             "upstream_releases": [
               {
-                "tag": "v0.0.2",
-                "name": "orrery-0.0.2.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.2/orrery-0.0.2.fwsc",
-                "size": 612225,
-                "prerelease": false,
-                "published": "2026-12-12T15:38:38Z"
-              },
-              {
-                "tag": "v0.0.2",
-                "name": "orrery-0.0.2-smk37.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.2/orrery-0.0.2-smk37.fwsc",
+                "tag": "v0.0.3",
+                "name": "orrery-0.0.3-smk37-elite.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.3/orrery-0.0.3-smk37-elite.fwsc",
                 "size": 651327,
                 "prerelease": false,
-                "published": "2026-12-12T15:38:38Z"
+                "published": "2026-12-18T21:29:45Z"
               },
               {
-                "tag": "v0.0.2",
-                "name": "orrery-0.0.2-smk37-mke.fwsc",
-                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.2/orrery-0.0.2-smk37-mke.fwsc",
+                "tag": "v0.0.3",
+                "name": "orrery-0.0.3-smk37-mke.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.3/orrery-0.0.3-smk37-mke.fwsc",
                 "size": 651323,
                 "prerelease": false,
-                "published": "2026-12-12T15:38:38Z"
+                "published": "2026-12-18T21:29:45Z"
+              },
+              {
+                "tag": "v0.0.3",
+                "name": "orrery-0.0.3-smk37.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Orrery/releases/download/v0.0.3/orrery-0.0.3-smk37.fwsc",
+                "size": 651327,
+                "prerelease": false,
+                "published": "2026-12-18T21:29:45Z"
               }
             ],
             "tree_fwsc": [],
@@ -29596,6 +29603,112 @@
       }
     },
     {
+      "id": "github-jaak-stjaaques__zoetrope",
+      "kind": null,
+      "name": "zoetrope",
+      "author": "jaak-stjaaques",
+      "repo": "jaak-stjaaques/zoetrope",
+      "ident": null,
+      "what": "Motor emulator synthesizer, FM1 firmware.",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/jaak-stjaaques/zoetrope",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/jaak-stjaaques/zoetrope",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "jaak-stjaaques__Zoetrope",
+            "repo": "jaak-stjaaques/Zoetrope",
+            "url": "https://github.com/jaak-stjaaques/Zoetrope",
+            "description": "Motor emulator synthesizer, FM1 firmware.",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-18T20:41:48Z",
+            "branch": "main",
+            "head": "3e0adcdc9027dfb5e6d9edd7e77410cb0d72f8b6",
+            "has_submodules": false,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [
+              {
+                "tag": "v0.0.3",
+                "name": "zoetrope-0.0.3-smk37.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Zoetrope/releases/download/v0.0.3/zoetrope-0.0.3-smk37.fwsc",
+                "size": 651327,
+                "prerelease": false,
+                "published": "2026-12-18T20:42:08Z"
+              },
+              {
+                "tag": "v0.0.3",
+                "name": "zoetrope-0.0.3-smk37-elite.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Zoetrope/releases/download/v0.0.3/zoetrope-0.0.3-smk37-elite.fwsc",
+                "size": 651327,
+                "prerelease": false,
+                "published": "2026-12-18T20:42:08Z"
+              },
+              {
+                "tag": "v0.0.3",
+                "name": "zoetrope-0.0.3-smk37-mke.fwsc",
+                "url": "https://github.com/jaak-stjaaques/Zoetrope/releases/download/v0.0.3/zoetrope-0.0.3-smk37-mke.fwsc",
+                "size": 651323,
+                "prerelease": false,
+                "published": "2026-12-18T20:42:08Z"
+              }
+            ],
+            "tree_fwsc": [],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": true,
+            "path": "firmwares/jaak-stjaaques/Zoetrope",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
       "id": "github-jaeggerr__moondaw-fm1",
       "kind": null,
       "name": "MOONDAW",
@@ -29873,7 +29986,7 @@
       "fmhub": null,
       "stars": 0,
       "talk": null,
-      "lic": "MIT",
+      "lic": "GPL-3.0",
       "starsDay": null,
       "site": "https://github.com/jamesbiederbeck/sloop-fm1-android",
       "version": null,
@@ -29910,24 +30023,22 @@
               "search"
             ],
             "hub": null,
-            "license": "MIT",
+            "license": "GPL-3.0",
             "redistributable": true,
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-18T08:07:39Z",
+            "pushed": "2026-12-19T01:25:11Z",
             "branch": "main",
-            "head": "d51cece8f60e6b32f481936b4b41ff46b73f6471",
+            "head": "5793fd32800d7233162e65712aad42edec3bc957",
             "has_submodules": false,
             "auto_recipe": "make",
             "recipe": "make",
             "prepare": null,
             "upstream_releases": [],
-            "tree_fwsc": [
-              "app/src/main/assets/firmware/sloop-2.8.5.fwsc"
-            ],
-            "has_build": true,
-            "needs_ci_build": false,
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
             "buildable": true,
             "path": "firmwares/jamesbiederbeck/sloop-fm1-android",
             "status": "ok"
@@ -30354,87 +30465,6 @@
             "needs_ci_build": false,
             "buildable": false,
             "path": "firmwares/jbarrychristian/fm1_open_AKDM",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "github-jbpaudio-rgb__felucca-test",
-      "kind": null,
-      "name": "felucca-test",
-      "author": "jbpaudio-rgb",
-      "repo": "jbpaudio-rgb/felucca-test",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/jbpaudio-rgb/felucca-test",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/jbpaudio-rgb/felucca-test",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "jbpaudio-rgb__Felucca-test",
-            "repo": "jbpaudio-rgb/Felucca-test",
-            "url": "https://github.com/jbpaudio-rgb/Felucca-test",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-29T23:22:12Z",
-            "branch": "main",
-            "head": "5d9694d0475a74c63c71b9aab4edff408f48cd5f",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/jbpaudio-rgb/Felucca-test",
             "status": "ok"
           }
         ]
@@ -32202,7 +32232,7 @@
     {
       "id": "github-johnskiller__fm1-wave",
       "kind": null,
-      "name": "fm1-wave",
+      "name": "FM1-Wave",
       "author": "johnskiller",
       "repo": "johnskiller/fm1-wave",
       "ident": null,
@@ -32243,10 +32273,19 @@
       "source": "https://github.com/johnskiller/fm1-wave",
       "catalog_meta": {
         "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json",
+          "https://raw.githubusercontent.com/aroum/fm1-custom-fw/main/README.md"
         ],
         "aliases": [],
-        "aroum": [],
+        "aroum": [
+          {
+            "repo": "johnskiller/fm1-wave",
+            "name": "FM1-Wave",
+            "author": "johnskiller",
+            "what": "Concept: Polyphonic wavetable synthesizer firmware for the M-VAVE FM-1 with built-in retro arcade mini-games (*PAC-MAN*, *Pong*, and *Breakout*).",
+            "section": "1.4. Independent & Original Engine Firmwares"
+          }
+        ],
         "collection": [
           {
             "id": "johnskiller__fm1-wave",
@@ -33403,9 +33442,9 @@
             "fork_of": "hugelton/Felucca",
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-15T08:30:14Z",
+            "pushed": "2026-12-18T15:14:56Z",
             "branch": "main",
-            "head": "e07861adc7f703f1ac92f0346d6c894a310b7b69",
+            "head": "ecbb1a2d00c52c34a7e75b6fbe1ffd18f9f59b3d",
             "has_submodules": true,
             "auto_recipe": "felucca",
             "recipe": "felucca",
@@ -34328,87 +34367,6 @@
       }
     },
     {
-      "id": "github-kazazaraza__felucca",
-      "kind": null,
-      "name": "felucca",
-      "author": "kazazaraza",
-      "repo": "kazazaraza/felucca",
-      "ident": null,
-      "what": "Roland SH101 - Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/kazazaraza/felucca",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/kazazaraza/felucca",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "kazazaraza__Felucca",
-            "repo": "kazazaraza/Felucca",
-            "url": "https://github.com/kazazaraza/Felucca",
-            "description": "Roland SH101 - Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-22T00:40:17Z",
-            "branch": "main",
-            "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/kazazaraza/Felucca",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-keitark__fm1-mdx",
       "kind": null,
       "name": "fm1-mdx",
@@ -34526,87 +34484,6 @@
         ],
         "collection": [],
         "repository_http_status": 200
-      }
-    },
-    {
-      "id": "github-kempnz__openmind",
-      "kind": null,
-      "name": "openmind",
-      "author": "kempnz",
-      "repo": "kempnz/openmind",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/kempnz/openmind",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/kempnz/openmind",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "kempnz__openmind",
-            "repo": "kempnz/openmind",
-            "url": "https://github.com/kempnz/openmind",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-16T13:00:55Z",
-            "branch": "main",
-            "head": "5738617968a22b5d4c0d3470cfcc95559052f446",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/kempnz/openmind",
-            "status": "ok"
-          }
-        ]
       }
     },
     {
@@ -35291,87 +35168,6 @@
       }
     },
     {
-      "id": "github-keyranova__nova-fm",
-      "kind": null,
-      "name": "nova-fm",
-      "author": "keyranova",
-      "repo": "keyranova/nova-fm",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/keyranova/nova-fm",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/keyranova/nova-fm",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "keyranova__nova-fm",
-            "repo": "keyranova/nova-fm",
-            "url": "https://github.com/keyranova/nova-fm",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-11-24T04:54:06Z",
-            "branch": "main",
-            "head": "ac8cc0ef5da45fcea23f064bf811298aa485b03e",
-            "has_submodules": true,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/keyranova/nova-fm",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-kidbee85-beep__amb-1-evolved",
       "kind": null,
       "name": "AMB-1 Evolved",
@@ -35746,6 +35542,96 @@
             "needs_ci_build": true,
             "buildable": true,
             "path": "firmwares/Kiwi3p/fm1-deal-or-no-deal",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github-kmplngj__felucca",
+      "kind": null,
+      "name": "felucca",
+      "author": "kmplngj",
+      "repo": "kmplngj/felucca",
+      "ident": null,
+      "what": "Custom firmware for M-VAVE FM-1",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 2,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/kmplngj/felucca",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/kmplngj/felucca",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "kmplngj__Felucca",
+            "repo": "kmplngj/Felucca",
+            "url": "https://github.com/kmplngj/Felucca",
+            "description": "Custom firmware for M-VAVE FM-1",
+            "sources": [
+              "search-fork"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": "hugelton/Felucca",
+            "archived": false,
+            "stars": 2,
+            "pushed": "2026-11-04T13:32:00Z",
+            "branch": "main",
+            "head": "ac86ad10ef382dc5f3e132998806a8b307d70da4",
+            "has_submodules": true,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [
+              {
+                "tag": "latest-dev",
+                "name": "felucca-0.0-dev73c1ed4f.fwsc",
+                "url": "https://github.com/kmplngj/Felucca/releases/download/latest-dev/felucca-0.0-dev73c1ed4f.fwsc",
+                "size": 612640,
+                "prerelease": true,
+                "published": "2026-11-01T11:20:55Z"
+              }
+            ],
+            "tree_fwsc": [],
+            "has_build": true,
+            "needs_ci_build": false,
+            "buildable": true,
+            "path": "firmwares/kmplngj/Felucca",
             "status": "ok"
           }
         ]
@@ -40489,7 +40375,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 6,
+      "stars": 7,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -40541,7 +40427,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 6,
+            "stars": 7,
             "pushed": "2026-10-14T06:04:02Z",
             "branch": "main",
             "head": "750eb125e2850acc62a8391cb742246a7c437745",
@@ -41928,26 +41814,34 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-09T23:11:31Z",
+            "pushed": "2026-12-18T11:22:53Z",
             "branch": "main",
-            "head": "b0fd56dba4cfdaa9e29ae4f1dc3bc5a7e906b06d",
+            "head": "71d025cad94f0f09932dc0f26604d270d260ca49",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
             "prepare": null,
             "upstream_releases": [
               {
-                "tag": "v1.9.6",
-                "name": "grana-1.9.6-bluetooth.fwsc",
-                "url": "https://github.com/mongio/grana-fm1/releases/download/v1.9.6/grana-1.9.6-bluetooth.fwsc",
+                "tag": "v2.01",
+                "name": "grana-2.0.1-bluetooth.fwsc",
+                "url": "https://github.com/mongio/grana-fm1/releases/download/v2.01/grana-2.0.1-bluetooth.fwsc",
                 "size": 610384,
                 "prerelease": false,
-                "published": "2026-12-09T23:01:41Z"
+                "published": "2026-12-18T11:22:54Z"
+              },
+              {
+                "tag": "v2.01",
+                "name": "grana-2.0.1.fwsc",
+                "url": "https://github.com/mongio/grana-fm1/releases/download/v2.01/grana-2.0.1.fwsc",
+                "size": 610384,
+                "prerelease": false,
+                "published": "2026-12-18T11:22:54Z"
               },
               {
                 "tag": "v1.9.6",
-                "name": "grana-1.9.6.fwsc",
-                "url": "https://github.com/mongio/grana-fm1/releases/download/v1.9.6/grana-1.9.6.fwsc",
+                "name": "grana-1.9.6-bluetooth.fwsc",
+                "url": "https://github.com/mongio/grana-fm1/releases/download/v1.9.6/grana-1.9.6-bluetooth.fwsc",
                 "size": 610384,
                 "prerelease": false,
                 "published": "2026-12-09T23:01:41Z"
@@ -43005,7 +42899,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 1,
+      "stars": 2,
       "talk": null,
       "lic": "GPL-2.0",
       "starsDay": null,
@@ -43048,7 +42942,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 1,
+            "stars": 2,
             "pushed": "2026-12-15T16:21:12Z",
             "branch": "main",
             "head": "f44b55d8e83600bb8900183842d4c4183976a459",
@@ -43220,9 +43114,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 24,
-            "pushed": "2026-12-17T19:38:50Z",
+            "pushed": "2026-12-18T14:00:46Z",
             "branch": "main",
-            "head": "d282307433032a691d1be0fd0bee1ad198968e05",
+            "head": "ad78244a2cb2378caf2af5f51b437212ab51b92b",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -45441,7 +45335,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 3,
+      "stars": 4,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -45484,7 +45378,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 3,
+            "stars": 4,
             "pushed": "2026-12-17T19:46:24Z",
             "branch": "main",
             "head": "f994fbc246bfaa93808e5c9de81488e488fc714f",
@@ -47464,9 +47358,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 2,
-            "pushed": "2026-12-18T07:25:24Z",
+            "pushed": "2026-12-19T07:53:06Z",
             "branch": "main",
-            "head": "74bcec79a1ebfab8c9f86c23cfb2ac00677260ad",
+            "head": "a2c7c9ae1ced1e9045bb8bd0f8bd93281827061d",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -50163,9 +50057,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T19:44:51Z",
+            "pushed": "2026-12-18T19:45:25Z",
             "branch": "main",
-            "head": "fff62f29afa55b7e1149d440e601015b01d2e0af",
+            "head": "840c5b62d30cfacc17b82d3afebac92d3205124f",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -54154,87 +54048,6 @@
       }
     },
     {
-      "id": "github-seclorum__felucca.seclorum",
-      "kind": null,
-      "name": "felucca.seclorum",
-      "author": "seclorum",
-      "repo": "seclorum/felucca.seclorum",
-      "ident": null,
-      "what": "Custom firmware for M-VAVE FM-1",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "GPL-3.0",
-      "starsDay": null,
-      "site": "https://github.com/seclorum/felucca.seclorum",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/seclorum/felucca.seclorum",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "seclorum__Felucca.seclorum",
-            "repo": "seclorum/Felucca.seclorum",
-            "url": "https://github.com/seclorum/Felucca.seclorum",
-            "description": "Custom firmware for M-VAVE FM-1",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "GPL-3.0",
-            "redistributable": true,
-            "fork_of": "hugelton/Felucca",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-10-05T16:36:35Z",
-            "branch": "main",
-            "head": "20c275e39f75fa820978032efaceddfc5283c8cb",
-            "has_submodules": false,
-            "auto_recipe": "felucca",
-            "recipe": "felucca",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": true,
-            "buildable": true,
-            "path": "firmwares/seclorum/Felucca.seclorum",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
       "id": "github-seclorum__fm1-dock.seclorum",
       "kind": null,
       "name": "fm1-dock.seclorum",
@@ -56294,14 +56107,22 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-15T22:58:47Z",
+            "pushed": "2026-12-19T04:00:45Z",
             "branch": "main",
-            "head": "0de7e04bafb0884e6f700fb34ac10a3a18aaa2bd",
+            "head": "fa75aa73286b7b0740d32925911a41b0c0310db5",
             "has_submodules": true,
             "auto_recipe": "build-sh",
             "recipe": "build-sh",
             "prepare": null,
             "upstream_releases": [
+              {
+                "tag": "v0.2.7-beta",
+                "name": "undertow-0.2.7-beta.fwsc",
+                "url": "https://github.com/soundbydrp-art/undertow/releases/download/v0.2.7-beta/undertow-0.2.7-beta.fwsc",
+                "size": 616816,
+                "prerelease": true,
+                "published": "2026-12-19T01:32:35Z"
+              },
               {
                 "tag": "v0.2.6-beta",
                 "name": "undertow-0.2.6-beta.fwsc",
@@ -56317,19 +56138,11 @@
                 "size": 616816,
                 "prerelease": true,
                 "published": "2026-12-15T10:01:03Z"
-              },
-              {
-                "tag": "v0.2.4-beta",
-                "name": "undertow-0.2.4-beta.fwsc",
-                "url": "https://github.com/soundbydrp-art/undertow/releases/download/v0.2.4-beta/undertow-0.2.4-beta.fwsc",
-                "size": 616816,
-                "prerelease": true,
-                "published": "2026-12-14T01:17:16Z"
               }
             ],
             "tree_fwsc": [
               "docs/firmware/m-bootloader-2.4.fwsc",
-              "docs/firmware/undertow-0.2.6-beta.fwsc"
+              "docs/firmware/undertow-0.2.7-beta.fwsc"
             ],
             "has_build": true,
             "needs_ci_build": false,
@@ -56918,9 +56731,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T18:27:36Z",
+            "pushed": "2026-12-18T18:09:13Z",
             "branch": "main",
-            "head": "491ab6ec31527b368de9e0071d9c5874c1cd3a89",
+            "head": "42c0fe0679e8c52d511e07f2abaa44907844107c",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -57309,7 +57122,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 16,
+      "stars": 17,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -57352,7 +57165,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 16,
+            "stars": 17,
             "pushed": "2026-12-16T22:09:29Z",
             "branch": "beta-usb-stick",
             "head": "27bcdef17658a3ef5937696aa4f95e86138a74bf",
@@ -57407,7 +57220,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 5,
+      "stars": 6,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -57450,7 +57263,7 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 5,
+            "stars": 6,
             "pushed": "2026-12-09T19:30:44Z",
             "branch": "main",
             "head": "e13c0122502923acffe84f2896acdff1fe1ce827",
@@ -57505,7 +57318,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 10,
+      "stars": 11,
       "talk": null,
       "lic": "GPL-3.0",
       "starsDay": null,
@@ -57548,8 +57361,8 @@
             "redistributable": true,
             "fork_of": null,
             "archived": false,
-            "stars": 10,
-            "pushed": "2026-12-07T21:33:49Z",
+            "stars": 11,
+            "pushed": "2026-12-19T01:08:43Z",
             "branch": "main",
             "head": "c50aa14d75d6993cf66a8921b91eae7a19ebfc38",
             "has_submodules": false,
@@ -57897,87 +57710,6 @@
             "needs_ci_build": false,
             "buildable": true,
             "path": "firmwares/swe24-phon/fm1-melodee",
-            "status": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": "github-swe24-phon__mvave-fm1-akai-apk",
-      "kind": null,
-      "name": "mvave-fm1-akai-apk",
-      "author": "swe24-phon",
-      "repo": "swe24-phon/mvave-fm1-akai-apk",
-      "ident": null,
-      "what": "Open firmware for the Akai MPK mini IV: 8-track looper, harmony, arp, step edit, nine mod-wheel effects and a TE-style screen.",
-      "editor": null,
-      "play": null,
-      "added": null,
-      "loader": null,
-      "cheat": null,
-      "install": null,
-      "card": null,
-      "color": null,
-      "vintage": null,
-      "ambient": null,
-      "fmhub": null,
-      "stars": 0,
-      "talk": null,
-      "lic": "MIT",
-      "starsDay": null,
-      "site": "https://github.com/swe24-phon/mvave-fm1-akai-apk",
-      "version": null,
-      "date": null,
-      "published": null,
-      "pkg": null,
-      "product": null,
-      "size": null,
-      "sha256": null,
-      "release": null,
-      "tag": null,
-      "srcref": null,
-      "mirror": null,
-      "beta": null,
-      "hid": null,
-      "chip": null,
-      "base": null,
-      "dinghy": null,
-      "dinghyv": null,
-      "source": "https://github.com/swe24-phon/mvave-fm1-akai-apk",
-      "catalog_meta": {
-        "sources": [
-          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
-        ],
-        "aliases": [],
-        "aroum": [],
-        "collection": [
-          {
-            "id": "swe24-phon__Mvave-fm1-akai-apk",
-            "repo": "swe24-phon/Mvave-fm1-akai-apk",
-            "url": "https://github.com/swe24-phon/Mvave-fm1-akai-apk",
-            "description": "Open firmware for the Akai MPK mini IV: 8-track looper, harmony, arp, step edit, nine mod-wheel effects and a TE-style screen.",
-            "sources": [
-              "search-fork"
-            ],
-            "hub": null,
-            "license": "MIT",
-            "redistributable": true,
-            "fork_of": "giusmarci/open-mpk4",
-            "archived": false,
-            "stars": 0,
-            "pushed": "2026-11-04T09:56:47Z",
-            "branch": "main",
-            "head": "14b01b408ba6fa1d45abb7dbbe321bd97b778b1d",
-            "has_submodules": false,
-            "auto_recipe": "none",
-            "recipe": "none",
-            "prepare": null,
-            "upstream_releases": [],
-            "tree_fwsc": [],
-            "has_build": false,
-            "needs_ci_build": false,
-            "buildable": false,
-            "path": "firmwares/swe24-phon/Mvave-fm1-akai-apk",
             "status": "ok"
           }
         ]
@@ -59899,6 +59631,87 @@
       }
     },
     {
+      "id": "github-thebrodi__fm1-vauva",
+      "kind": null,
+      "name": "fm1-vauva",
+      "author": "thebrodi",
+      "repo": "thebrodi/fm1-vauva",
+      "ident": null,
+      "what": "Vauva: a gentle baby and toddler firmware for the M-VAVE FM-1, for lullabies and first music play (a Felucca fork)",
+      "editor": null,
+      "play": null,
+      "added": null,
+      "loader": null,
+      "cheat": null,
+      "install": null,
+      "card": null,
+      "color": null,
+      "vintage": null,
+      "ambient": null,
+      "fmhub": null,
+      "stars": 0,
+      "talk": null,
+      "lic": "GPL-3.0",
+      "starsDay": null,
+      "site": "https://github.com/thebrodi/fm1-vauva",
+      "version": null,
+      "date": null,
+      "published": null,
+      "pkg": null,
+      "product": null,
+      "size": null,
+      "sha256": null,
+      "release": null,
+      "tag": null,
+      "srcref": null,
+      "mirror": null,
+      "beta": null,
+      "hid": null,
+      "chip": null,
+      "base": null,
+      "dinghy": null,
+      "dinghyv": null,
+      "source": "https://github.com/thebrodi/fm1-vauva",
+      "catalog_meta": {
+        "sources": [
+          "https://raw.githubusercontent.com/2bbb/fm1-firmware-collection/main/catalog/firmwares.json"
+        ],
+        "aliases": [],
+        "aroum": [],
+        "collection": [
+          {
+            "id": "thebrodi__fm1-vauva",
+            "repo": "thebrodi/fm1-vauva",
+            "url": "https://github.com/thebrodi/fm1-vauva",
+            "description": "Vauva: a gentle baby and toddler firmware for the M-VAVE FM-1, for lullabies and first music play (a Felucca fork)",
+            "sources": [
+              "search"
+            ],
+            "hub": null,
+            "license": "GPL-3.0",
+            "redistributable": true,
+            "fork_of": null,
+            "archived": false,
+            "stars": 0,
+            "pushed": "2026-12-18T13:14:19Z",
+            "branch": "vauva",
+            "head": "a107da7169c27a840edc3a366823da925fcb2698",
+            "has_submodules": true,
+            "auto_recipe": "felucca",
+            "recipe": "felucca",
+            "prepare": null,
+            "upstream_releases": [],
+            "tree_fwsc": [],
+            "has_build": false,
+            "needs_ci_build": true,
+            "buildable": true,
+            "path": "firmwares/thebrodi/fm1-vauva",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
       "id": "github-thecemeterygates__masif-fm1",
       "kind": null,
       "name": "MASIF",
@@ -60431,7 +60244,7 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-16T07:32:22Z",
+            "pushed": "2026-12-19T07:46:49Z",
             "branch": "main",
             "head": "b249a5a51aa925c8908ec4591590c650f061a9ab",
             "has_submodules": true,
@@ -61115,14 +60928,30 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-17T19:12:21Z",
+            "pushed": "2026-12-18T22:28:24Z",
             "branch": "main",
-            "head": "fa24558a8ccc389f185f6e25233d4cfd77382b95",
+            "head": "c5cdd9b06fcbfb1aa0c9559201b3054510c09ab5",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
             "prepare": null,
             "upstream_releases": [
+              {
+                "tag": "v1.2.1",
+                "name": "oxide.fwsc",
+                "url": "https://github.com/toonvank/fm1-oxide/releases/download/v1.2.1/oxide.fwsc",
+                "size": 611118,
+                "prerelease": false,
+                "published": "2026-12-18T22:30:48Z"
+              },
+              {
+                "tag": "v1.2",
+                "name": "oxide.fwsc",
+                "url": "https://github.com/toonvank/fm1-oxide/releases/download/v1.2/oxide.fwsc",
+                "size": 611118,
+                "prerelease": false,
+                "published": "2026-12-18T19:14:07Z"
+              },
               {
                 "tag": "v1.1",
                 "name": "oxide.fwsc",
@@ -61130,14 +60959,6 @@
                 "size": 611118,
                 "prerelease": false,
                 "published": "2026-12-17T18:47:16Z"
-              },
-              {
-                "tag": "v1.0",
-                "name": "oxide.fwsc",
-                "url": "https://github.com/toonvank/fm1-oxide/releases/download/v1.0/oxide.fwsc",
-                "size": 611118,
-                "prerelease": false,
-                "published": "2026-12-17T17:59:48Z"
               }
             ],
             "tree_fwsc": [],
@@ -62833,7 +62654,7 @@
             "fork_of": "isod89/sloop-fm1",
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-12T16:46:28Z",
+            "pushed": "2026-12-18T21:33:58Z",
             "branch": "main",
             "head": "da04ebf3fff024bed6c42d4cab48cffd0301aa1f",
             "has_submodules": false,
@@ -62841,6 +62662,14 @@
             "recipe": "felucca",
             "prepare": null,
             "upstream_releases": [
+              {
+                "tag": "ChipSloop1.7",
+                "name": "chipsloop-v1.7-6tracks.fwsc",
+                "url": "https://github.com/Viledisgorgement/chipsloop/releases/download/ChipSloop1.7/chipsloop-v1.7-6tracks.fwsc",
+                "size": 610076,
+                "prerelease": false,
+                "published": "2026-12-18T21:33:58Z"
+              },
               {
                 "tag": "chipsloop-2.8.5-1",
                 "name": "chipsloop-v1.1-6tracks.fwsc",
@@ -63096,9 +62925,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 0,
-            "pushed": "2026-12-10T21:48:05Z",
+            "pushed": "2026-12-19T07:18:35Z",
             "branch": "main",
-            "head": "c808d7a77d0e9b2f3747a7202728ba8a79affb36",
+            "head": "56da0c9c9be786782ccb67064599f461357fb240",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -63352,9 +63181,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 1,
-            "pushed": "2026-12-17T11:20:31Z",
+            "pushed": "2026-12-18T17:14:15Z",
             "branch": "main",
-            "head": "bfbc6fdabb44c858ef858710a89ff26f52d0e378",
+            "head": "5033b63466463286be3e0919edef933ad5be28eb",
             "has_submodules": false,
             "auto_recipe": "felucca",
             "recipe": "felucca",
@@ -63668,9 +63497,9 @@
             "fork_of": null,
             "archived": false,
             "stars": 8,
-            "pushed": "2026-12-16T22:46:57Z",
+            "pushed": "2026-12-19T02:28:42Z",
             "branch": "main",
-            "head": "9d5a3a2a04c29a52023c84beb4013284e83d8c4c",
+            "head": "c547d29ffb87ec3ff0b4d467535c139806c54995",
             "has_submodules": false,
             "auto_recipe": "none",
             "recipe": "none",
@@ -63803,7 +63632,7 @@
       "vintage": null,
       "ambient": null,
       "fmhub": null,
-      "stars": 25,
+      "stars": 26,
       "talk": null,
       "lic": "NOASSERTION",
       "starsDay": null,
@@ -63846,7 +63675,7 @@
             "redistributable": false,
             "fork_of": "jvitkauskas/m-flasher",
             "archived": false,
-            "stars": 25,
+            "stars": 26,
             "pushed": "2026-11-23T01:21:27Z",
             "branch": "plus",
             "head": "23597e8f198443b34b101b47d2ed87af42614ddb",
@@ -68595,25 +68424,26 @@
       "https://raw.githubusercontent.com/aroum/fm1-custom-fw/main/README.md"
     ],
     "enrichment": "https://thefirmwarehub.com/catalog.json",
-    "hub_updated": "2026-12-19 09:03 UTC",
+    "hub_updated": "2026-12-20 09:03 UTC",
     "license_scope": "The top-level license is The Firmware Hub's attribution and applies to its list. Additional metadata retains its upstream terms; firmware licenses are in lic.",
     "aroum_scope": "Custom firmware section, project links column only; includes platforms, games and binary patchers.",
     "deduplication": "Case-insensitive GitHub owner/repo; redirects for aroum repos absent from 2bbb. Forks remain separate; Hub variants are preserved under variants.",
     "counts": {
-      "collection_rows": 1335,
-      "aroum_rows": 286,
-      "aroum_repositories": 282,
-      "unique_repositories": 768,
-      "merged_rows": 239,
-      "redirect_aliases": 7,
+      "collection_rows": 1460,
+      "aroum_rows": 287,
+      "aroum_repositories": 283,
+      "unique_repositories": 765,
+      "merged_rows": 240,
+      "redirect_aliases": 6,
       "added_from_aroum": 47,
-      "before_cleanup": 1382,
-      "removed_by_cleanup": 614,
+      "before_cleanup": 1507,
+      "removed_by_cleanup": 742,
       "added_without_git": 24,
-      "total_firmwares": 792
+      "total_firmwares": 789
     },
     "aroum_without_git_repository": [],
     "unavailable_repositories": [
+      "28spawn/m-vave-pocket-amp-onyx",
       "andrewgg-one/s1vave",
       "daemon-summoner/fm1-soundplant",
       "jalopymusic/fm1-milkboyg-ambii",
@@ -68948,6 +68778,10 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "chughes87/khoomei-fm1",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
           "repo": "cindulasai/fm1-composer",
           "reason": "thefirmwarehub_repository"
         },
@@ -68962,6 +68796,10 @@
         {
           "repo": "co-oscillator/loom-fm-1",
           "reason": "thefirmwarehub_repository"
+        },
+        {
+          "repo": "co-oscillator/loomvibe",
+          "reason": "same_head_as_thefirmwarehub_repository"
         },
         {
           "repo": "cofab-apps/abyss-1",
@@ -68990,6 +68828,10 @@
         {
           "repo": "danielgilbert/juicy",
           "reason": "thefirmwarehub_repository"
+        },
+        {
+          "repo": "datze333git/felucca",
+          "reason": "same_head_as_thefirmwarehub_repository"
         },
         {
           "repo": "davidamomusic/fm-fam",
@@ -69256,6 +69098,10 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "fantasmogenesis/fntsmg-1",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
           "repo": "fartypants/fm1-nachtfahrt",
           "reason": "thefirmwarehub_repository"
         },
@@ -69293,6 +69139,10 @@
         },
         {
           "repo": "flexor-r/loaf-breaker",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
+          "repo": "flierelier/aether-fm1",
           "reason": "thefirmwarehub_repository"
         },
         {
@@ -69441,6 +69291,10 @@
         },
         {
           "repo": "hericdk/winampfm",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
+          "repo": "heronvitor/batuquebr",
           "reason": "thefirmwarehub_repository"
         },
         {
@@ -69928,6 +69782,10 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "mnjw86crd9-beep/coralflowerupgraded",
+          "reason": "same_head_as_thefirmwarehub_repository"
+        },
+        {
           "repo": "monoeater/fm-1_monodrone",
           "reason": "thefirmwarehub_repository"
         },
@@ -69981,6 +69839,10 @@
         },
         {
           "repo": "nmdsuuuj/brussels-fm1-xptrn",
+          "reason": "same_head_as_thefirmwarehub_repository"
+        },
+        {
+          "repo": "nonavideo/spool-fm1",
           "reason": "same_head_as_thefirmwarehub_repository"
         },
         {
@@ -70208,6 +70070,10 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "psharp5/granular-1",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
           "repo": "putchdev/opn-1",
           "reason": "thefirmwarehub_repository"
         },
@@ -70298,6 +70164,10 @@
         },
         {
           "repo": "romainguy/adrift",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
+          "repo": "rossfader93/rave93",
           "reason": "thefirmwarehub_repository"
         },
         {
@@ -70613,6 +70483,10 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "theymightbe/little-guys",
+          "reason": "thefirmwarehub_repository"
+        },
+        {
           "repo": "thomasj/fm1-sidj",
           "reason": "thefirmwarehub_repository"
         },
@@ -70773,34 +70647,280 @@
           "reason": "thefirmwarehub_repository"
         },
         {
+          "repo": "foomatic/felucca",
+          "reason": "same_head",
+          "kept": "2elemental/felucca",
+          "head": "ac8cc0ef5da45fcea23f064bf811298aa485b03e"
+        },
+        {
+          "repo": "keyranova/nova-fm",
+          "reason": "same_head",
+          "kept": "2elemental/felucca",
+          "head": "ac8cc0ef5da45fcea23f064bf811298aa485b03e"
+        },
+        {
+          "repo": "shoutmarco/attic-roto",
+          "reason": "same_head",
+          "kept": "2elemental/felucca",
+          "head": "ac8cc0ef5da45fcea23f064bf811298aa485b03e"
+        },
+        {
+          "repo": "a-popa-apps/felucca-cpu-202",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "basvanberckel/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "billautomata/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "e-schultz/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
           "repo": "gianattidaniel3-max/felucca_daniel",
           "reason": "same_head",
-          "kept": "a-popa-apps/felucca-cpu-202",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "gion/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
           "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
         },
         {
           "repo": "jkaphammer/fm1-percussionstudio",
           "reason": "same_head",
-          "kept": "a-popa-apps/felucca-cpu-202",
+          "kept": "sebichelaroulette-source/felucca",
           "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
         },
         {
           "repo": "jospehas/felucca-granular",
           "reason": "same_head",
-          "kept": "a-popa-apps/felucca-cpu-202",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "kazt81/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "kushalmohan89-alt/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "lzc256/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "mdelaguera/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "mrpaulkotz/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "ozwystk/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "phreak-o-mat/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "shizuon/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
           "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
         },
         {
           "repo": "starmojo/terracotta",
           "reason": "same_head",
-          "kept": "a-popa-apps/felucca-cpu-202",
+          "kept": "sebichelaroulette-source/felucca",
           "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "sysfcuk/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "wjkennedy/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "zentreq/felucca",
+          "reason": "same_head",
+          "kept": "sebichelaroulette-source/felucca",
+          "head": "a099e112dafc1654127ad5c9e560257dd0d31159"
+        },
+        {
+          "repo": "fgunited/felucca-pr",
+          "reason": "same_head",
+          "kept": "ajsoriar/felucca",
+          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
+        },
+        {
+          "repo": "jrigby50/felucca",
+          "reason": "same_head",
+          "kept": "ajsoriar/felucca",
+          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
+        },
+        {
+          "repo": "lzxnike-commits/felucca",
+          "reason": "same_head",
+          "kept": "ajsoriar/felucca",
+          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
+        },
+        {
+          "repo": "ryancraigmartin/ekesta-fm-1",
+          "reason": "same_head",
+          "kept": "ajsoriar/felucca",
+          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
+        },
+        {
+          "repo": "blueage/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
         },
         {
           "repo": "christiangmoore4/felucca",
           "reason": "same_head",
           "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
           "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "frassmith/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "fuleo/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "idaviden/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "jean80it2/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "pgavazzi/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "raychour/felucca",
+          "reason": "same_head",
+          "kept": "alexpavai/felucca-m-vave-fm1-firmware-",
+          "head": "1e838e17e170b20ff09b9660c9a7171aadfc5dca"
+        },
+        {
+          "repo": "c-fow/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "cap10nrg/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "feiyunwill/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "jvitkauskas/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "kempnz/openmind",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "ktr-shibata/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "laklaim/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "lazzlyx/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "leevisaarinen/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "sandorlevi/felucca",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+        },
+        {
+          "repo": "swe24-phon/mvave-sythn-hack00",
+          "reason": "same_head",
+          "kept": "ambientsoundartist/felucca",
+          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
         },
         {
           "repo": "bk40-home/felucca_jt",
@@ -70815,7 +70935,43 @@
           "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
         },
         {
+          "repo": "derenma/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
+          "repo": "dhilowitz/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
           "repo": "johncnapoles/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
+          "repo": "monsieur-zinj/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
+          "repo": "pedaleffected/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
+          "repo": "retrolabo/felucca",
+          "reason": "same_head",
+          "kept": "angelannihilated/felucca_test",
+          "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
+        },
+        {
+          "repo": "vascosoares/felucca",
           "reason": "same_head",
           "kept": "angelannihilated/felucca_test",
           "head": "a4f007c9211ea5b37298c01ff6d73430fe2cb96a"
@@ -70845,9 +71001,105 @@
           "head": "bea3146fb4b668dd7f1d5763797bf2ebc4d936ed"
         },
         {
+          "repo": "birkmann/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "fadyone/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "kazazaraza/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "shinobifpv/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "toitoinou/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "vais96/felucca",
+          "reason": "same_head",
+          "kept": "b0r4z/felucca",
+          "head": "63f88ec18b71c6ed4371d03d6f04dd93f4193ad3"
+        },
+        {
+          "repo": "omarigg04/felucca",
+          "reason": "same_head",
+          "kept": "beingsane/felucca",
+          "head": "20c275e39f75fa820978032efaceddfc5283c8cb"
+        },
+        {
+          "repo": "seclorum/felucca.seclorum",
+          "reason": "same_head",
+          "kept": "beingsane/felucca",
+          "head": "20c275e39f75fa820978032efaceddfc5283c8cb"
+        },
+        {
+          "repo": "bigmarkelldavis-art/feluccampc",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "dasura487-code/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "jantuitman/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "leitzke-andre/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "les-audio/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
           "repo": "planist79/felucca_planist79",
           "reason": "same_head",
-          "kept": "bigmarkelldavis-art/feluccampc",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "prismfour/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "seandrethegiant/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
+          "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
+        },
+        {
+          "repo": "themroc/felucca",
+          "reason": "same_head",
+          "kept": "etyrnal/felucca",
           "head": "ca1db43a78455ae747766a2738f8580380d40bc1"
         },
         {
@@ -70875,7 +71127,37 @@
           "head": "105c70e043f82fbb8d5fdbc326f5981c86bbc721"
         },
         {
+          "repo": "dcdominguez/felucca",
+          "reason": "same_head",
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
+          "repo": "erikdevos/felucca",
+          "reason": "same_head",
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
+          "repo": "genkigenki/felucca",
+          "reason": "same_head",
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
+          "repo": "gospodindilly-ops/felucca",
+          "reason": "same_head",
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
           "repo": "nickwright/felucca-esq1",
+          "reason": "same_head",
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
+          "repo": "ordenador/felucca",
           "reason": "same_head",
           "kept": "daviroque/feluccavolca",
           "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
@@ -70887,10 +71169,34 @@
           "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
         },
         {
-          "repo": "wesleyx88/mvave-fm1-diy",
+          "repo": "ugai/felucca",
           "reason": "same_head",
-          "kept": "fabiomassimopasquazzi/dinghy",
-          "head": "d44df7db09b98ccad2f1233b8f83f5f09c04829e"
+          "kept": "daviroque/feluccavolca",
+          "head": "ef1f561b6b105f20350f6b1eac0dc0789a357f00"
+        },
+        {
+          "repo": "haelmichdabro-alt/felucca-copy",
+          "reason": "same_head",
+          "kept": "dolceglobalize/felucca",
+          "head": "9cbab8c1e2d331b05726ab2c8e05c449911f24ab"
+        },
+        {
+          "repo": "renztp/felucca",
+          "reason": "same_head",
+          "kept": "dolceglobalize/felucca",
+          "head": "9cbab8c1e2d331b05726ab2c8e05c449911f24ab"
+        },
+        {
+          "repo": "zednaked/felucca",
+          "reason": "same_head",
+          "kept": "dolceglobalize/felucca",
+          "head": "9cbab8c1e2d331b05726ab2c8e05c449911f24ab"
+        },
+        {
+          "repo": "jbpaudio-rgb/felucca-test",
+          "reason": "same_head",
+          "kept": "fantasmogenesis/felucca",
+          "head": "5d9694d0475a74c63c71b9aab4edff408f48cd5f"
         },
         {
           "repo": "severak/fm1_open",
@@ -70911,22 +71217,16 @@
           "head": "4c7496daac04a95ff10d1afdcc8f9ead2dbabc41"
         },
         {
-          "repo": "johnnyboss/mapmymidi",
+          "repo": "jakobjanot/felucca",
           "reason": "same_head",
           "kept": "fbrenomoura/felucca_custom",
           "head": "6b1115bb879c80d6ebcea659689e43617e733938"
         },
         {
-          "repo": "lzxnike-commits/felucca",
+          "repo": "johnnyboss/mapmymidi",
           "reason": "same_head",
-          "kept": "fgunited/felucca-pr",
-          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
-        },
-        {
-          "repo": "ryancraigmartin/ekesta-fm-1",
-          "reason": "same_head",
-          "kept": "fgunited/felucca-pr",
-          "head": "1727537624390cc3f9c7dff2456b43b3a8edb005"
+          "kept": "fbrenomoura/felucca_custom",
+          "head": "6b1115bb879c80d6ebcea659689e43617e733938"
         },
         {
           "repo": "jason-bohan/foxxy-fm",
@@ -70941,16 +71241,16 @@
           "head": "f21d6d69e88e2e70908beaa97179fa8818ccae4e"
         },
         {
-          "repo": "swe24-phon/mvave-sythn-hack00",
+          "repo": "renebohne/felucca",
           "reason": "same_head",
-          "kept": "kempnz/openmind",
-          "head": "5738617968a22b5d4c0d3470cfcc95559052f446"
+          "kept": "tristanosuriani/bluehare",
+          "head": "f21d6d69e88e2e70908beaa97179fa8818ccae4e"
         },
         {
-          "repo": "shoutmarco/attic-roto",
+          "repo": "leeman1982/felucca",
           "reason": "same_head",
-          "kept": "keyranova/nova-fm",
-          "head": "ac8cc0ef5da45fcea23f064bf811298aa485b03e"
+          "kept": "kelvintttt/felucca",
+          "head": "129a4cf4e98e6ef06a4a89e97b65092247d69412"
         },
         {
           "repo": "wesleyx88/mvave-fm1-game1",
@@ -70959,13 +71259,25 @@
           "head": "a8ffcf7989671a6a9d07944c523e1a4c8fc2c457"
         },
         {
-          "repo": "stillmrev/lyrebird",
+          "repo": "omygolly/felucca",
           "reason": "same_head",
-          "kept": "rickx/melodj",
-          "head": "165d177a425944f3d30b0b669255a6ed0050c3a5"
+          "kept": "legsmechanical/felucca",
+          "head": "ac6bfcbd76ee3de79eb461719e8d123b5512aa3c"
+        },
+        {
+          "repo": "leonidas0710/felucca",
+          "reason": "same_head",
+          "kept": "runestone74/simorgh",
+          "head": "a53ecf428c29c780108fd70a31b71a32a6b5c313"
         },
         {
           "repo": "rodneff/wndrfm1",
+          "reason": "same_head",
+          "kept": "runestone74/simorgh",
+          "head": "a53ecf428c29c780108fd70a31b71a32a6b5c313"
+        },
+        {
+          "repo": "synthi/felucca",
           "reason": "same_head",
           "kept": "runestone74/simorgh",
           "head": "a53ecf428c29c780108fd70a31b71a32a6b5c313"
@@ -70975,6 +71287,30 @@
           "reason": "same_head",
           "kept": "runestone74/simorgh",
           "head": "a53ecf428c29c780108fd70a31b71a32a6b5c313"
+        },
+        {
+          "repo": "zisonzishen0415-stack/felucca",
+          "reason": "same_head",
+          "kept": "runestone74/simorgh",
+          "head": "a53ecf428c29c780108fd70a31b71a32a6b5c313"
+        },
+        {
+          "repo": "selenologist/felucca",
+          "reason": "same_head",
+          "kept": "maykerache/felucca",
+          "head": "a4d7ca2e5d52a4c35e2468401f00d883cadbda03"
+        },
+        {
+          "repo": "ugotworms/felucca",
+          "reason": "same_head",
+          "kept": "millette/felucca",
+          "head": "7414269c4392cde8f4a4351c5f566314903b9116"
+        },
+        {
+          "repo": "stillmrev/lyrebird",
+          "reason": "same_head",
+          "kept": "rickx/melodj",
+          "head": "165d177a425944f3d30b0b669255a6ed0050c3a5"
         },
         {
           "repo": "totodelsol-blip/sloop-fm1",
@@ -71011,6 +71347,252 @@
           "reason": "same_head",
           "kept": "tog000/fm1-loom",
           "head": "22d96133d512137f8fafed274de0ca10ce31a76a"
+        },
+        {
+          "repo": "2elemental/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "sebichelaroulette-source/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "ajsoriar/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "ambientsoundartist/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "andreahaku/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "auberg1ne/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "b0r4z/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "beingsane/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "etyrnal/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "brunom4477-web/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "carlosshawplatino/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "deadactive/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "dolceglobalize/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "domesticmouse/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "doohinkus/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "energundenis/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "fantasmogenesis/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "glitch1981-cmyk/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "hecmf/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "jmarianski/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "johnskiller/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "kelvintttt/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "korobokk-cof/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "legsmechanical/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "lluk4z/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "marcel-b/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "maykerache/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "mediaworkbench/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "mene311/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "millette/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "mrsheez/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "rocketlaunch-io/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "sab0tenb0y/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "spinkham/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "sudo-bngz/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "trubittech/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "ttylab80387/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "vrcvs/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "watername36/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "weavejam/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
+        },
+        {
+          "repo": "xerydian/felucca",
+          "reason": "same_name",
+          "kept": "kmplngj/felucca",
+          "name": "felucca"
         },
         {
           "repo": "abcdaniel/wild",
@@ -71173,12 +71755,6 @@
           "reason": "same_name",
           "kept": "genkigenki/sloop-fm1",
           "name": "sloop-fm1"
-        },
-        {
-          "repo": "heatwavs/fm1-emulator",
-          "reason": "same_name",
-          "kept": "briksquared/fm1-emulator",
-          "name": "fm1-emulator"
         },
         {
           "repo": "bryanf2311/orbit",
