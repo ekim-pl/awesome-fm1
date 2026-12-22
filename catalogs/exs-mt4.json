@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:06:21Z",
+  "updated": "2026-12-22T15:21:09Z",
   "firmwares": [
     {
       "id": "exs-mt4",
@@ -12,10 +12,10 @@
       "repo": null,
       "tag": null,
       "asset": null,
-      "pkg": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/EXS_MT4_P7728_V1_GOLD.fwsc",
-      "product": "FM-1_928",
+      "pkg": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/EXS_MT4_P7731_V1_GOLD.fwsc",
+      "product": "FM-1_931",
       "size": 610201,
-      "sha256": "71b05693c5b6f71e46a3087843277b1ef3cf111c62df44dbde03145206fe85b7",
+      "sha256": "e7153b3100623dcaa6efae28d65951fa0b2f67bdbc2ccc342cb375312766d28d",
       "chip": "unknown",
       "beta": false
     }

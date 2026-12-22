@@ -151,6 +151,13 @@ class ExsMt4ImporterTests(unittest.TestCase):
         digest = hashlib.sha256(package).hexdigest()
         config[project_id]['productTransitions']['v1.0-p7731']['sha256'] = digest
 
+        baseline = importer.repository.build_index()
+        project = next(project for project in baseline['projects'] if project['id'] == project_id)
+        # Exercise transitions from build 7728 even as the catalog recommends newer builds.
+        original_release = next(release for release in project['releases'] if release['id'] == 'v1.0-p7728')
+        project['releases'] = [original_release]
+        importer.select_release(project, original_release)
+
         for build, product, payload, reason in [
             (7729, 'FM-1_928', package, None),
             (7731, 'FM-1_931', package, None),
@@ -160,8 +167,7 @@ class ExsMt4ImporterTests(unittest.TestCase):
             (7728, 'FM-1_928', package, 'Reviewed release asset changed'),
         ]:
             with self.subTest(build=build, reason=reason):
-                index = importer.repository.build_index()
-                original = deepcopy(index)
+                index = deepcopy(baseline)
                 html = (b'<title>EXS/MT4 V1.0 GOLD / Exsiderurgica</title>'
                         b'<script type="module" src="./flash.mjs?v=new"></script>')
                 script = (f"const SHA='{digest}';\n"
@@ -188,7 +194,7 @@ class ExsMt4ImporterTests(unittest.TestCase):
                     self.assertEqual(results[0]['status'], 'rejected', results[0])
                     self.assertIn(reason, results[0]['reason'])
                     self.assertEqual(changed, [])
-                    self.assertEqual(index, original)
+                    self.assertEqual(index, baseline)
 
 
 class WorkflowTests(unittest.TestCase):
