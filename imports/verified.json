@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:22:00Z",
+  "updated": "2026-12-22T15:27:53Z",
   "firmwares": [
     {
       "name": "386DX",
@@ -1785,23 +1785,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/EmEmArBee/BLOPY"
-    },
-    {
-      "name": "Blue Vocoder",
-      "author": "rev3rend",
-      "version": "1.6",
-      "kind": "synth",
-      "date": "2026-12-22",
-      "size": 610086,
-      "product": "FM-1_900",
-      "sha256": "7f2eee3b84ca0c7cf7e035d88d0825ca2f7705cc9d0a181ac8460d276b1c5ab0",
-      "id": "mutant-blue-vocoder",
-      "pkg": "https://github.com/rev3rend/bluevocoder/releases/download/v1.6/bluevocoder-1.6.fwsc",
-      "repo": "rev3rend/bluevocoder",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/rev3rend/bluevocoder"
     },
     {
       "name": "Blues Box",
@@ -3785,23 +3768,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/halfman73/dayv-x"
-    },
-    {
-      "name": "dco-2",
-      "author": "fredconte-code",
-      "version": "1.1.0",
-      "kind": "other",
-      "date": "2026-12-21",
-      "size": 616895,
-      "product": "FM-1_2502010100",
-      "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee",
-      "id": "mutant-dco-2",
-      "pkg": "https://github.com/fredconte-code/dco-2/releases/download/v1.1.0/dco2-1.1.0.fwsc",
-      "repo": "fredconte-code/dco-2",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/fredconte-code/dco-2"
     },
     {
       "name": "DEAF",
@@ -13140,23 +13106,6 @@
       "site": "https://github.com/stephencummins/fm1-lofm"
     },
     {
-      "name": "Looching 2026",
-      "author": "rev3rend",
-      "version": "1.1",
-      "kind": "other",
-      "date": "2026-12-17",
-      "size": 610086,
-      "product": "FM-1_900",
-      "sha256": "5d6b9efc4da77f226c61599ab75d5b315f14e9efde92caa8d0537c49aabba629",
-      "id": "mutant-looching-2026",
-      "pkg": "https://github.com/rev3rend/looching2026/releases/download/v1.1/looching2026-1.1.fwsc",
-      "repo": "rev3rend/looching2026",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/rev3rend/looching2026"
-    },
-    {
       "name": "LOOM-8",
       "author": "Charles Vestal",
       "version": "0.41",
@@ -17326,23 +17275,6 @@
       "site": "https://github.com/MadMooneyham/Penumbra"
     },
     {
-      "name": "Percolator",
-      "author": "rev3rend",
-      "version": "1.1",
-      "kind": "groove",
-      "date": "2026-12-17",
-      "size": 610086,
-      "product": "FM-1_900",
-      "sha256": "4a9c205cb3e9bd571d6ee4bf1e825df95bd6aa150bda422bf86069af434ba507",
-      "id": "mutant-percolator",
-      "pkg": "https://github.com/rev3rend/percolator/releases/download/v1.1/percolator-1.1.fwsc",
-      "repo": "rev3rend/percolator",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/rev3rend/percolator"
-    },
-    {
       "name": "PERF-1",
       "author": "deamonSLINKY",
       "version": "1.1.0",
@@ -21290,23 +21222,6 @@
       "site": "https://github.com/Rastapopolix/soft-wax"
     },
     {
-      "name": "Solinaesque",
-      "author": "rev3rend",
-      "version": "1.3",
-      "kind": "synth",
-      "date": "2026-12-17",
-      "size": 610086,
-      "product": "FM-1_900",
-      "sha256": "98401a312aa16e0e9589a720575a11cd8af4bae1eb143cdc2c9df4c13a2e575e",
-      "id": "mutant-solinaesque",
-      "pkg": "https://github.com/rev3rend/solinaesque/releases/download/v1.3/solinaesque-1.3.fwsc",
-      "repo": "rev3rend/solinaesque",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/rev3rend/solinaesque"
-    },
-    {
       "name": "SolinaSMK",
       "author": "Swamp82",
       "version": "1.0.1",
@@ -22034,23 +21949,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/BestChickCorea/subtract-101"
-    },
-    {
-      "name": "sum-1 (sum1)",
-      "author": "grownseed",
-      "version": "0.11.2",
-      "kind": "other",
-      "date": "2026-12-21",
-      "size": 616708,
-      "product": "FM-1_8915",
-      "sha256": "ae3807173ab4ae07a4080515579f9bfcfc2443534b37e16d9f4a195ba4ddcb20",
-      "id": "mutant-sum-1-sum1",
-      "pkg": "https://github.com/grownseed/sum-1/releases/download/v0.11.2/sum1-v0.11.2.fwsc",
-      "repo": "grownseed/sum-1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/grownseed/sum-1"
     },
     {
       "name": "sum-1 (sum1-smk37-elite)",
@@ -23809,23 +23707,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/kiframe/wave-fm1"
-    },
-    {
-      "name": "wavegrains",
-      "author": "rev3rend",
-      "version": "1.2",
-      "kind": "other",
-      "date": "2026-12-17",
-      "size": 610086,
-      "product": "FM-1_900",
-      "sha256": "0f7a0ea92f56d6e116fbccff86b950ea7cc0d5f8c8bfc953a4af7ee110eaf3f7",
-      "id": "mutant-wavegrains",
-      "pkg": "https://github.com/rev3rend/wavegrains/releases/download/v1.2/wavegrains-1.2.fwsc",
-      "repo": "rev3rend/wavegrains",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/rev3rend/wavegrains"
     },
     {
       "name": "WaveLoop FM-1",
