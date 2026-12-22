@@ -10,9 +10,9 @@
     "site": "https://baudgirl.com/work/SMK-37+VA",
     "install": "https://baudgirl.com/work/SMK-37+VA/install"
   },
-  "updated": "2026-12-07T01:15:14Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "SMK-37+VA_102",
+    "release": "SMK-37+VA_103",
     "artifact": "default"
   },
   "releases": [
@@ -40,6 +40,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-07T01:15:14Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SMK-37+VA_103",
+      "version": "103",
+      "channel": "stable",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://baudgirl.com/fm1/firmware/SMK-37+VA-103.fwsc",
+          "size": 863812,
+          "sha256": "5ba011ca4eb6b99f458be1dde160c2f438e7c4a2c295bd412fac96996c3ea4a0",
+          "product": "SMK-37+VA_103",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://baudgirl.com/work/SMK-37+VA/install"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }

@@ -10,9 +10,9 @@
     "site": "https://github.com/rev3rend/bluevocoder",
     "install": "https://rev3rend.github.io/bluevocoder/webapp/installer/"
   },
-  "updated": "2026-12-19T18:51:22Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "v1.5",
+    "release": "v1.6",
     "artifact": "default"
   },
   "releases": [
@@ -110,6 +110,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:51:22Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.6",
+      "version": "1.6",
+      "channel": "stable",
+      "publishedAt": "2026-12-22T05:23:05Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/bluevocoder/releases/download/v1.6/bluevocoder-1.6.fwsc",
+          "size": 610086,
+          "sha256": "7f2eee3b84ca0c7cf7e035d88d0825ca2f7705cc9d0a181ac8460d276b1c5ab0",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/bluevocoder",
+            "tag": "v1.6",
+            "assetId": "919732495"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/bluevocoder/releases/tag/v1.6"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }

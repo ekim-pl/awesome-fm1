@@ -10,9 +10,9 @@
     "site": "https://baudgirl.com/work/FM-1+VA",
     "install": "https://baudgirl.com/work/FM-1+VA/install"
   },
-  "updated": "2026-12-07T01:15:15Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "FM-1_102",
+    "release": "FM-1_103",
     "artifact": "default"
   },
   "releases": [
@@ -40,6 +40,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-07T01:15:15Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "FM-1_103",
+      "version": "103",
+      "channel": "stable",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://baudgirl.com/fm1/firmware/FM-1+VA-103.fwsc",
+          "size": 859700,
+          "sha256": "a673248272cd0df1bc0aa4ab9664c86881c389baf24b4da89995fe787adebfc8",
+          "product": "FM-1_103",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://baudgirl.com/work/FM-1+VA/install"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }

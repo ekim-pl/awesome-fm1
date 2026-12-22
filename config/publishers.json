@@ -24,7 +24,13 @@
     "type": "github-release",
     "repository": "fredconte-code/dco-2",
     "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+",
-    "assetTemplate": "dco2-{version}.fwsc"
+    "assetTemplate": "dco2-{version}.fwsc",
+    "productTransitions": {
+      "v1.1.0": {
+        "product": "FM-1_2502010100",
+        "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee"
+      }
+    }
   },
   "exs-mt4": {
     "type": "exs-mt4",

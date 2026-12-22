@@ -11,9 +11,9 @@
     "editor": "https://fredconte-code.github.io/dco-2/"
   },
   "license": "GPL-3.0-only",
-  "updated": "2026-12-19T18:10:32Z",
+  "updated": "2026-12-22T15:22:53Z",
   "recommended": {
-    "release": "v1.0.0",
+    "release": "v1.1.0",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:10:32Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.1.0",
+      "version": "1.1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-21T12:37:28Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/fredconte-code/dco-2/releases/download/v1.1.0/dco2-1.1.0.fwsc",
+          "size": 616895,
+          "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee",
+          "product": "FM-1_2502010100",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "fredconte-code/dco-2",
+            "tag": "v1.1.0",
+            "assetId": "915795549"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/fredconte-code/dco-2/releases/tag/v1.1.0"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:22:53Z",
             "method": "fwsc-structure-crc"
           }
         }

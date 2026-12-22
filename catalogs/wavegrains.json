@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:09:16Z",
+  "updated": "2026-12-22T15:21:09Z",
   "firmwares": [
     {
       "id": "wavegrains",
@@ -7,19 +7,19 @@
       "author": "R. Luke DuBois",
       "kind": "synth",
       "what": "A waveguide flute synthesizer with granular sampling and stereo effects.",
-      "version": "1.0",
+      "version": "1.2",
       "site": "https://github.com/rev3rend/wavegrains",
       "install": "https://rev3rend.github.io/wavegrains/webapp/installer/",
       "repo": "rev3rend/wavegrains",
-      "tag": "v1.0",
-      "asset": "842343124",
+      "tag": "v1.2",
+      "asset": "896441349",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "ca77c70b40f8ccc55664284b4f0bb3e70853d3c30f52294c008df45ce3ff87ed",
+      "sha256": "0f7a0ea92f56d6e116fbccff86b950ea7cc0d5f8c8bfc953a4af7ee110eaf3f7",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-06T19:57:01Z"
+      "published": "2026-12-17T15:24:19Z"
     }
   ]
 }
