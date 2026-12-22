@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:27:53Z",
+  "updated": "2026-12-22T18:00:46Z",
   "firmwares": [
     {
       "name": "386DX",
@@ -365,7 +365,7 @@
       "name": "Alea",
       "author": "jaak-stjaaques",
       "version": "0.0.3",
-      "kind": "other",
+      "kind": "synth",
       "date": "2026-12-22",
       "size": 651327,
       "product": "SMK-37 Pro_990",
@@ -382,7 +382,7 @@
       "name": "Alea (0.0.3-smk37-elite)",
       "author": "jaak-stjaaques",
       "version": "0.0.3",
-      "kind": "other",
+      "kind": "synth",
       "date": "2026-12-22",
       "size": 651327,
       "product": "SMK-37 Elite_990",
@@ -399,7 +399,7 @@
       "name": "Alea",
       "author": "jaak-stjaaques",
       "version": "0.0.3",
-      "kind": "other",
+      "kind": "synth",
       "date": "2026-12-22",
       "size": 612221,
       "product": "FM-1_418277",
@@ -5180,17 +5180,17 @@
     {
       "name": "Felucca",
       "author": "Leo Kuroshita (Hügelton Instruments)",
-      "version": "1.8.5",
+      "version": "1.8.6",
       "kind": [
         "groove",
         "synth"
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-22",
       "size": 612216,
       "product": "FM-1_918",
-      "sha256": "c4d82ec1a7f9fc2bfac3becaae0c871144d9143a7b79659bfce7fd8e7e95688f",
+      "sha256": "65e71cbb4c46e25f49673ab093e4f774cecce0b7f864b77b6a7f3f3f9765afd7",
       "id": "mutant-felucca",
-      "pkg": "https://github.com/hugelton/Felucca/releases/download/v1.8.5/felucca-1.8.5.fwsc",
+      "pkg": "https://github.com/hugelton/Felucca/releases/download/v1.8.6/felucca-1.8.6.fwsc",
       "repo": "hugelton/Felucca",
       "beta": false,
       "chip": "unknown",
@@ -6171,14 +6171,14 @@
     {
       "name": "FM1-Blueberry",
       "author": "Jonathon-S",
-      "version": "0.1.1",
+      "version": "0.1.6",
       "kind": "other",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "size": 795722,
       "product": "FM-1_25830001",
-      "sha256": "58bc715e408dab7b6e6536ab203e5af426c2cf939499503d6f054f066fc2bb55",
+      "sha256": "91f5c779a84ad3350e37bef41c063a4d336e6a0469163c5f6c42fe8a5236bf8c",
       "id": "mutant-fm1-blueberry",
-      "pkg": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.1/FM1-Blueberry.fwsc",
+      "pkg": "https://github.com/Jonathon-S/FM1-Blueberry/releases/download/v0.1.6/FM1-Blueberry.fwsc",
       "repo": "Jonathon-S/FM1-Blueberry",
       "beta": false,
       "chip": "unknown",
@@ -24720,27 +24720,6 @@
       "chip": "unknown",
       "origin": "tfh",
       "site": "https://github.com/altessproduction/DuB-StatioN-FM1"
-    },
-    {
-      "name": "Felucca",
-      "author": "Leo Kuroshita (Hügelton Instruments)",
-      "version": "1.8.6",
-      "kind": [
-        "groove",
-        "dev"
-      ],
-      "date": "2026-12-22",
-      "published": "2026-12-22T07:58:51Z",
-      "size": 612216,
-      "product": "FM-1_918",
-      "sha256": "65e71cbb4c46e25f49673ab093e4f774cecce0b7f864b77b6a7f3f3f9765afd7",
-      "id": "tfh-felucca",
-      "pkg": "https://thefirmwarehub.com/fw/felucca-1.8.6.fwsc",
-      "repo": "hugelton/Felucca",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "tfh",
-      "site": "https://github.com/hugelton/Felucca"
     },
     {
       "name": "Felucca 8 Patterns",
