@@ -8,7 +8,7 @@ from unittest.mock import patch, Mock
 
 from scripts.github_popularity import FetchError, Measurement
 from scripts.popularity import SOURCES
-from scripts.refresh_popularity import build_index, refresh, check
+from scripts.refresh_popularity import build_index, check, install, publish, refresh
 
 NOW = datetime(2026, 12, 13, 4, tzinfo=UTC)
 STAMP = "2026-12-13T04:00:00Z"
@@ -100,7 +100,6 @@ class RefreshTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), data)
 
     def test_artifact(self):
-        from scripts.refresh_popularity import install
         self.run_refresh()
         bundle = self.root / ".cache/popularity/bundle"
         original = self.index.read_bytes()
@@ -112,6 +111,32 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             install(self.root, bundle)
         self.assertFalse(self.index.exists())
+
+    def test_artifact_publishes_to_changed_main_without_replacing_newer_snapshot(self):
+        self.run_refresh()
+        bundle = self.root / ".cache/popularity/bundle"
+        original = self.index.read_bytes()
+        self.index.unlink()
+        destination = self.root / "current-main"
+        destination.mkdir()
+        catalog = destination / SOURCES[0]
+        catalog.parent.mkdir(parents=True, exist_ok=True)
+        changed_catalog = '{"firmwares":[{"repo":"other/new"}]}'
+        catalog.write_text(changed_catalog)
+
+        install(self.root, bundle, destination)
+        current = destination / "popularity.json"
+        self.assertEqual(current.read_bytes(), original)
+        self.assertEqual(catalog.read_text(), changed_catalog)
+        self.assertFalse(self.index.exists())
+
+        newer = check(current)
+        newer["updated"] = "2026-12-13T04:01:00Z"
+        publish(destination, newer, {})
+        install(self.root, bundle, destination)
+        self.assertEqual(check(current), newer)
+        self.assertEqual(
+            (destination / "history/popularity/2026-12-13.json").read_text().strip(), "{}")
 
     def test_schema_failure_preserves_history(self):
         self.run_refresh()
