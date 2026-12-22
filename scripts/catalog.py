@@ -80,7 +80,7 @@ def with_imports(root, combined, projects):
     validate(imported)
     blocked = exclusions(projects)
     reviewed = combined['firmwares']
-    blocked.update(r['sha256'] for r in reviewed)
+    blocked.update(r['sha256'] for r in reviewed if 'sha256' in r)
     rows = {r['id']: r for r in reviewed}
 
     # A product number alone never identifies the publisher or device variant.
