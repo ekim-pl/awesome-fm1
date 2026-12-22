@@ -35,6 +35,12 @@
       }
     }
   },
+  "matrix-6000": {
+    "type": "github-release",
+    "repository": "fredconte-code/matrix-6000",
+    "tagPattern": "v[0-9]+\\.[0-9]+\\.[0-9]+",
+    "assetTemplate": "matrix6000-{version}.fwsc"
+  },
   "og-synth": {
     "type": "github-release",
     "repository": "mikejohnsonbeats/OG-Synth-source",
