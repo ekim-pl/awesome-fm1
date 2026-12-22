@@ -45,10 +45,11 @@ python() {
                         {"updated": f"2026-12-13T{updated}Z"}))
                 output = root / "output"
                 env = dict(os.environ, GITHUB_EVENT_NAME=event, DRY_RUN=str(dry).lower(),
+                           GITHUB_RUN_ATTEMPT="2",
                            GITHUB_OUTPUT=str(output), GITHUB_STEP_SUMMARY=str(root / "summary"))
                 result = subprocess.run(["bash", "-ec", shell + script], cwd=tmp, env=env,
                                         capture_output=True, text=True, check=True)
                 self.assertEqual("run -m scripts.refresh_popularity" in result.stdout, expected != "skip")
                 self.assertEqual("--dry-run" in result.stdout, expected == "trial")
-                self.assertEqual(output.exists() and "publish=true" in output.read_text(),
+                self.assertEqual(output.exists() and output.read_text() == "artifact=popularity-2\n",
                                  expected == "publish")

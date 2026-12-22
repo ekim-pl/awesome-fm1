@@ -113,8 +113,8 @@ def publish(root, doc, history):
             path.unlink()
 
 
-def install(root, bundle):
-    """Reconstruct the validated candidate from data only, using the checked-out base."""
+def install(root, bundle, destination=None):
+    """Validate against the collection tree and optionally publish to a newer tree."""
     doc = check(bundle / "popularity.json")
     history = json.loads((bundle / "history.json").read_text())
     errors = json.loads((bundle / "errors.json").read_text())
@@ -139,7 +139,11 @@ def install(root, bundle):
     expected = daily_history(names, results)
     if serialize(doc) != serialize(rebuilt) or serialize(history) != serialize(expected):
         raise ValueError("Inconsistent publication artifact")
-    publish(root, rebuilt, expected)
+    if destination is not None:
+        current = destination / "popularity.json"
+        if current.exists() and check(current)["updated"] >= rebuilt["updated"]:
+            return
+    publish(root if destination is None else destination, rebuilt, expected)
 
 
 def daily_history(names, results):
@@ -207,10 +211,14 @@ def main():
     mode.add_argument("--dry-run", action="store_true")
     mode.add_argument("--check", action="store_true")
     mode.add_argument("--install", type=Path, metavar="BUNDLE")
+    parser.add_argument("--publish-to", type=Path, metavar="CHECKOUT",
+                        help="Publish a validated bundle to a separate checkout")
     args = parser.parse_args()
+    if args.publish_to is not None and args.install is None:
+        parser.error("--publish-to requires --install")
     root = Path(".")
     if args.install:
-        install(root, args.install)
+        install(root, args.install, args.publish_to)
     elif args.check:
         check(root / "popularity.json")
     else:

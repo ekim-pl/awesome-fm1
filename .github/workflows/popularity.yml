@@ -32,14 +32,4 @@ jobs:
       contents: write
     uses: ./.github/workflows/popularity-attempt.yml
     with:
-      attempt: first
       dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
-  retry:
-    needs: refresh
-    if: github.ref == 'refs/heads/main' && needs.refresh.outputs.moved == 'true'
-    permissions:
-      contents: write
-    uses: ./.github/workflows/popularity-attempt.yml
-    with:
-      attempt: retry
-      dry_run: false
