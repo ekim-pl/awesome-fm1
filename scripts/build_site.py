@@ -77,11 +77,12 @@ def build():
     for preferred in ('', 'en', 'pl', 'zh-CN'):
         prefix = '../' if preferred else ''
         firmware_list = ''.join(
-            f'<li><span translate="no" class="notranslate">{link(row["site"], row["name"]) if row.get("site") else escape(row["name"])}'
+            f'<li><span translate="no" class="notranslate">{link(address, row["name"]) if address else escape(row["name"])}'
             f' · {escape(row["version"])}</span>'
             f'{" (" + escape(t["beta"]) + ")" if row.get("beta") else ""}'
             f' · {link(prefix + "catalogs/" + filename, t["standaloneFeed"])}</li>'
             for filename, rows in feeds for row in rows
+            for address in [row.get("install") if "sha256" not in row else row.get("site")]
         )
         language_control = translation(
             f"{prefix}translate.js?v={script_version}", preferred=preferred, protected_pattern=PROTECTED_NAMES,
