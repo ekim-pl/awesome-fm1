@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:15:09Z",
+  "updated": "2026-12-22T15:21:09Z",
   "firmwares": [
     {
       "id": "sum-1",
@@ -7,18 +7,18 @@
       "author": "grownseed",
       "kind": "other",
       "what": "Four-channel USB audio mixer with per-channel and master effects, plus a four-port USB-MIDI controller mode. The project is in beta.",
-      "version": "0.10.0",
+      "version": "0.11.2",
       "site": "https://sum-1.io/",
       "repo": "grownseed/sum-1",
-      "tag": "v0.10.0",
-      "asset": "886256157",
+      "tag": "v0.11.2",
+      "asset": "913148217",
       "pkg": null,
       "product": "FM-1_8915",
       "size": 616708,
-      "sha256": "72ec15b4b3c731b7316f67e08375c4eab6f992899a8f361fa553a5a38ad30ac8",
+      "sha256": "ae3807173ab4ae07a4080515579f9bfcfc2443534b37e16d9f4a195ba4ddcb20",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-15T17:17:47Z"
+      "published": "2026-12-21T00:08:29Z"
     }
   ]
 }

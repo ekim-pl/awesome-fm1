@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:09:13Z",
+  "updated": "2026-12-22T15:21:09Z",
   "firmwares": [
     {
       "id": "looching2026",
@@ -7,19 +7,19 @@
       "author": "R. Luke DuBois and Brad Garton",
       "kind": "synth",
       "what": "A four-voice wavetable drone generator based on the 1991 NeXT instrument.",
-      "version": "1.0",
+      "version": "1.1",
       "site": "https://github.com/rev3rend/looching2026",
       "install": "https://rev3rend.github.io/looching2026/webapp/installer/",
       "repo": "rev3rend/looching2026",
-      "tag": "v1.0",
-      "asset": "794482631",
+      "tag": "v1.1",
+      "asset": "894008183",
       "pkg": null,
       "product": "FM-1_900",
       "size": 610086,
-      "sha256": "59a59033a651c9a19375c2055eea16eba2abde740a8a47387d4f8875fa231d14",
+      "sha256": "5d6b9efc4da77f226c61599ab75d5b315f14e9efde92caa8d0537c49aabba629",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-11-26T05:37:45Z"
+      "published": "2026-12-17T04:37:15Z"
     }
   ]
 }

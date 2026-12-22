@@ -10,9 +10,9 @@
     "site": "https://github.com/rev3rend/wavegrains",
     "install": "https://rev3rend.github.io/wavegrains/webapp/installer/"
   },
-  "updated": "2026-12-09T19:09:16Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "v1.0",
+    "release": "v1.2",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,70 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-09T19:09:16Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.1",
+      "version": "1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-17T05:25:49Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/wavegrains/releases/download/v1.1/wavegrains-1.1.fwsc",
+          "size": 610086,
+          "sha256": "d7acecff050cf4bcd4c525cdea27af11bc908f72b66f7d7385057e0f5006b6e9",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/wavegrains",
+            "tag": "v1.1",
+            "assetId": "894166020"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/wavegrains/releases/tag/v1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.2",
+      "version": "1.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-17T15:24:19Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/wavegrains/releases/download/v1.2/wavegrains-1.2.fwsc",
+          "size": 610086,
+          "sha256": "0f7a0ea92f56d6e116fbccff86b950ea7cc0d5f8c8bfc953a4af7ee110eaf3f7",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/wavegrains",
+            "tag": "v1.2",
+            "assetId": "896441349"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/wavegrains/releases/tag/v1.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }

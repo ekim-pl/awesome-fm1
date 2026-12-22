@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:10:32Z",
+  "updated": "2026-12-22T15:22:53Z",
   "firmwares": [
     {
       "id": "dco-2",
@@ -7,19 +7,19 @@
       "author": "Conte Audio Lab",
       "kind": "synth",
       "what": "Six-voice synthesizer inspired by the Roland Alpha Juno-2, with 512 tones, an arpeggiator, a Euclidean sequencer, and Ableton Link.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "site": "https://github.com/fredconte-code/dco-2",
       "editor": "https://fredconte-code.github.io/dco-2/",
       "repo": "fredconte-code/dco-2",
-      "tag": "v1.0.0",
-      "asset": "905792520",
+      "tag": "v1.1.0",
+      "asset": "915795549",
       "pkg": null,
-      "product": "FM-1_2502010000",
+      "product": "FM-1_2502010100",
       "size": 616895,
-      "sha256": "3dd25ac1a7f64b076d34932fb2c35e07e6412fe38bb1cac545bb4d52ceee3ec0",
+      "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-19T12:00:36Z"
+      "published": "2026-12-21T12:37:28Z"
     }
   ]
 }
