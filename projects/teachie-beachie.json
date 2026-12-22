@@ -1,0 +1,23 @@
+{
+  "id": "teachie-beachie",
+  "name": "Teachie Beachie",
+  "author": "davydegravy",
+  "summary": "Thirty interactive lessons that teach music-making on the FM-1 itself, built on SLOOP 3.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/davydegravy/teachie-beachie-fm1",
+    "install": "https://davydegravy.github.io/teachie-beachie-fm1/"
+  },
+  "license": "GPL-3.0",
+  "updated": "2026-12-22T15:36:46Z",
+  "recommended": null,
+  "releases": [],
+  "extensions": {
+    "browserInstaller": {
+      "version": "0.2",
+      "beta": true
+    }
+  }
+}

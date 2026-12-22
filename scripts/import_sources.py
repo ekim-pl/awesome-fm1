@@ -189,10 +189,10 @@ def main():
         data = {'updated': utc_now(), 'firmwares': rows}
         catalog.validate(data)
         atomic_write(path, repository.encode(data).decode())
-    before = {r['id']: r['sha256'] for r in repository.read(ROOT / 'catalog.json')['firmwares']}
+    before = {r['id']: r.get('sha256') for r in repository.read(ROOT / 'catalog.json')['firmwares']}
     repository.export_legacy(index)
     published = repository.read(ROOT / 'catalog.json')['firmwares']
-    after = {r['id']: r['sha256'] for r in published}
+    after = {r['id']: r.get('sha256') for r in published}
     counts.update(added=len(after.keys() - before.keys()), removed=len(before.keys() - after.keys()),
                   updated=sum(before[k] != after[k] for k in before.keys() & after.keys()), total=len(after))
     counts.update(Counter(row.get('origin', 'reviewed') for row in published))

@@ -13,6 +13,8 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
+from jsonschema import ValidationError
+
 import import_publishers
 import repository
 import sign_repository
@@ -27,6 +29,20 @@ class RepositoryTests(unittest.TestCase):
 
     def project(self, name):
         return next(row for row in self.index['projects'] if row['id'] == name)
+
+    def test_browser_installer_exports_without_package_metadata(self):
+        project = self.project('teachie-beachie')
+        component = repository.legacy_component(project)
+        repository.catalog.validate(component)
+        row, = component['firmwares']
+        self.assertEqual(row['install'], project['links']['install'])
+        self.assertEqual(row['version'], project['extensions']['browserInstaller']['version'])
+        self.assertTrue(row['beta'])
+        self.assertIsNone(row['pkg'])
+        self.assertNotIn('sha256', row)
+        self.assertNotIn('product', row)
+        with self.assertRaises(ValidationError):
+            repository.catalog.validate({**component, 'firmwares': [{**row, 'pkg': row['install']}]})
 
     def test_danzai_refresh_selects_latest_official_installer(self):
         project_id = 'danzai-sampla'
