@@ -77,6 +77,15 @@
         "extensions": {
           "type": "object",
           "properties": {
+            "browserInstaller": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["version", "beta"],
+              "properties": {
+                "version": {"$ref": "#/$defs/text"},
+                "beta": {"type": "boolean"}
+              }
+            },
             "embeddedFirmware": {
               "type": "object",
               "additionalProperties": false,

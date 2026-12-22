@@ -100,6 +100,10 @@ def validate(index):
                 if upstream['type'] == 'github-release':
                     check_github_url(artifact['url'], upstream['repository'], upstream['tag'])
         choice = recommended(project)
+        extensions = project.get('extensions', {})
+        if 'browserInstaller' in extensions and (
+                'install' not in project['links'] or choice or 'embeddedFirmware' in extensions):
+            raise ValueError(f"{project['id']}: browser installer requires an install link and no recommended package")
         if choice and (not choice[1]['available'] or choice[1]['sha256'] in withdrawn):
             raise ValueError(f"{project['id']}: recommended artifact is unavailable or withdrawn")
     if len(encode(index)) > MAX_INDEX_BYTES:
@@ -127,8 +131,15 @@ def build_index(root=ROOT):
 def legacy_component(project):
     choice = recommended(project)
     if not choice:
-        embedded = project.get('extensions', {}).get('embeddedFirmware')
+        extensions = project.get('extensions', {})
+        embedded = extensions.get('embeddedFirmware')
+        installer = extensions.get('browserInstaller')
         entries = []
+        if installer:
+            entries.append({**installer, 'id': project['id'], 'name': project['name'], 'author': project['author'],
+                            'kind': project['categories'][0], 'what': project['summary'],
+                            'site': project['links'].get('site', project['links']['install']),
+                            'install': project['links']['install'], 'pkg': None, 'chip': 'unknown'})
         if embedded and not any(w['sha256'] == embedded['sha256'] for w in project.get('withdrawals', [])):
             entries.append({**embedded, 'id': project['id'], 'name': project['name'], 'author': project['author'],
                             'kind': project['categories'][0], 'what': project['summary'],
