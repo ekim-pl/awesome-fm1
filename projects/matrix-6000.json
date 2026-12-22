@@ -1,0 +1,54 @@
+{
+  "id": "matrix-6000",
+  "name": "Matrix 6000",
+  "author": "Conte Audio Lab",
+  "summary": "Six-voice synthesizer inspired by the Oberheim Matrix-1000, Matrix-6 and Matrix-6R, with 100 patches, a ten-slot modulation matrix, an arpeggiator, a Euclidean sequencer, chord mode, and Ableton Link.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/fredconte-code/matrix-6000",
+    "editor": "https://fredconte-code.github.io/matrix-6000/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-22T15:17:26Z",
+  "recommended": {
+    "release": "v1.0.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0.0",
+      "version": "1.0.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-22T13:10:45Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/fredconte-code/matrix-6000/releases/download/v1.0.0/matrix6000-1.0.0.fwsc",
+          "size": 616895,
+          "sha256": "bedc1b1ec09b49d8a3838399ed518dc2312d1d75ebcfcabe3863a02bbc2ac543",
+          "product": "FM-1_6809010000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "fredconte-code/matrix-6000",
+            "tag": "v1.0.0",
+            "assetId": "921698527"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/fredconte-code/matrix-6000/releases/tag/v1.0.0",
+            "https://github.com/fredconte-code/matrix-6000/releases/download/v1.0.0/SHA256SUMS"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:17:26Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
