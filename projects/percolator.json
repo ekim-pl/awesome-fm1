@@ -10,9 +10,9 @@
     "site": "https://github.com/rev3rend/percolator",
     "install": "https://rev3rend.github.io/percolator/webapp/installer/"
   },
-  "updated": "2026-12-09T19:09:13Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "v1.0",
+    "release": "v1.1",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-09T19:09:13Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.1",
+      "version": "1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-17T04:59:22Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/percolator/releases/download/v1.1/percolator-1.1.fwsc",
+          "size": 610086,
+          "sha256": "4a9c205cb3e9bd571d6ee4bf1e825df95bd6aa150bda422bf86069af434ba507",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/percolator",
+            "tag": "v1.1",
+            "assetId": "894079163"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/percolator/releases/tag/v1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }

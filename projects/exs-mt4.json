@@ -9,9 +9,9 @@
   "links": {
     "site": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/"
   },
-  "updated": "2026-12-07T00:06:21Z",
+  "updated": "2026-12-22T15:21:09Z",
   "recommended": {
-    "release": "v1.0-p7728",
+    "release": "v1.0-p7731",
     "artifact": "default"
   },
   "releases": [
@@ -40,6 +40,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-07T00:06:21Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.0-p7731",
+      "version": "1.0",
+      "channel": "stable",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://exsiderurgica.github.io/turing-groovebox-site/mt4/EXS_MT4_P7731_V1_GOLD.fwsc",
+          "size": 610201,
+          "sha256": "e7153b3100623dcaa6efae28d65951fa0b2f67bdbc2ccc342cb375312766d28d",
+          "product": "FM-1_931",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "https://exsiderurgica.github.io/turing-groovebox-site/mt4/",
+            "https://exsiderurgica.github.io/turing-groovebox-site/mt4/flash.mjs?v=p7731-v1-model931"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-22T15:21:09Z",
             "method": "fwsc-structure-crc"
           }
         }
