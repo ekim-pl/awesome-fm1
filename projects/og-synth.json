@@ -9,9 +9,9 @@
   "links": {
     "site": "https://ogsynth.cc/"
   },
-  "updated": "2026-12-19T18:51:22Z",
+  "updated": "2026-12-23T12:56:50Z",
   "recommended": {
-    "release": "v3.2.0",
+    "release": "v3.3.0",
     "artifact": "default"
   },
   "releases": [
@@ -76,6 +76,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:51:22Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v3.3.0",
+      "version": "3.3.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-23T05:14:21Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/mikejohnsonbeats/OG-Synth-source/releases/download/v3.3.0/ogs-3.3.0.fwsc",
+          "size": 742164,
+          "sha256": "de6934ddb6bdeedd5761d448178f1a1f7d01a5a5494816dedc00447d3bbeb932",
+          "product": "FM-1_1313030300",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "mikejohnsonbeats/OG-Synth-source",
+            "tag": "v3.3.0",
+            "assetId": "925935160"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/mikejohnsonbeats/OG-Synth-source/releases/tag/v3.3.0"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-23T12:56:50Z",
             "method": "fwsc-structure-crc"
           }
         }

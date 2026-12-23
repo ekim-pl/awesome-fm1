@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:22:26Z",
+  "updated": "2026-12-23T12:56:50Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -24804,18 +24804,18 @@
       "author": "Mike Johnson Beats",
       "kind": "synth",
       "what": "A multi-engine synthesizer firmware for the M-VAVE FM-1 with effects, an arpeggiator and a sequencer.",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "site": "https://ogsynth.cc/",
       "repo": "mikejohnsonbeats/OG-Synth-source",
-      "tag": "v3.2.0",
-      "asset": "896713010",
+      "tag": "v3.3.0",
+      "asset": "925935160",
       "pkg": null,
-      "product": "FM-1_1313030200",
-      "size": 735764,
-      "sha256": "c7bc23383a20dc14b0f8ecc5267f92e41c31ed3d23987e47645b77fd22b19d77",
+      "product": "FM-1_1313030300",
+      "size": 742164,
+      "sha256": "de6934ddb6bdeedd5761d448178f1a1f7d01a5a5494816dedc00447d3bbeb932",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-17T16:29:45Z"
+      "published": "2026-12-23T05:14:21Z"
     },
     {
       "id": "percolator",
@@ -24964,7 +24964,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "2.66",
+      "version": "2.70",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -24973,8 +24973,8 @@
       "asset": null,
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
-      "size": 695448,
-      "sha256": "f548f9383c8d884b53a6227b19dff5dd910bf9a655ef401c47784983eb37e6a1",
+      "size": 695704,
+      "sha256": "456d478d9194ea04d5f07b7480b6906fdc23d4f8825f6f65159f0365fe582d33",
       "chip": "unknown",
       "beta": true
     },

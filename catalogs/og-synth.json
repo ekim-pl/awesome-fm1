@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:51:22Z",
+  "updated": "2026-12-23T12:56:50Z",
   "firmwares": [
     {
       "id": "og-synth",
@@ -7,18 +7,18 @@
       "author": "Mike Johnson Beats",
       "kind": "synth",
       "what": "A multi-engine synthesizer firmware for the M-VAVE FM-1 with effects, an arpeggiator and a sequencer.",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "site": "https://ogsynth.cc/",
       "repo": "mikejohnsonbeats/OG-Synth-source",
-      "tag": "v3.2.0",
-      "asset": "896713010",
+      "tag": "v3.3.0",
+      "asset": "925935160",
       "pkg": null,
-      "product": "FM-1_1313030200",
-      "size": 735764,
-      "sha256": "c7bc23383a20dc14b0f8ecc5267f92e41c31ed3d23987e47645b77fd22b19d77",
+      "product": "FM-1_1313030300",
+      "size": 742164,
+      "sha256": "de6934ddb6bdeedd5761d448178f1a1f7d01a5a5494816dedc00447d3bbeb932",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-17T16:29:45Z"
+      "published": "2026-12-23T05:14:21Z"
     }
   ]
 }
