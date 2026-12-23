@@ -172,7 +172,7 @@ def export_legacy(index, check=False, root=ROOT):
     combined = catalog.combine(list(components.values())) if components else {
         'updated': index['updated'], 'firmwares': [],
     }
-    combined = catalog.with_imports(root, combined, index['projects'])
+    combined = catalog.flasher_catalog(root, combined, index['projects'])
     expected = {root / 'catalogs' / f'{key}.json': value for key, value in components.items()}
     expected[root / 'catalog.json'] = combined
     obsolete = set((root / 'catalogs').glob('*.json')) - expected.keys()

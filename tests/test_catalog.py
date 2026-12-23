@@ -50,12 +50,12 @@ class CatalogTests(unittest.TestCase):
         self.sample["firmwares"] = []
         self.assertEqual([], catalog.combine([self.sample])["firmwares"])
 
-    def test_main_catalog_ignores_separate_source_directories(self):
+    def test_main_catalog_ignores_unverified_source_snapshots(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "catalogs").mkdir()
             (root / "catalogs" / "shrub.json").write_text(json.dumps(self.sample))
-            for name in ("official/mvave-open.json", "tfh/catalog.json", "third-party/catalog.json"):
+            for name in ("mutant/catalog.json", "tfh/catalog.json", "third-party/catalog.json"):
                 path = root / name
                 path.parent.mkdir()
                 path.write_text("not a valid catalog")
@@ -65,6 +65,20 @@ class CatalogTests(unittest.TestCase):
                              catalog.combine([self.sample]))
             with patch.object(catalog, "ROOT", root), patch("sys.argv", ["catalog.py", "--check"]):
                 catalog.main()
+
+    def test_default_feed_keeps_packages_from_all_sources_and_omits_web_only_installers(self):
+        main = json.loads((ROOT / "catalog.json").read_text())
+        rows = {row["id"]: row for row in main["firmwares"]}
+        self.assertNotIn("teachie-beachie", rows)
+        self.assertTrue(all(row["sha256"] and row["product"] for row in rows.values()))
+        self.assertEqual("Matrix 6000", rows["matrix-6000"]["name"])
+        self.assertIn("FM338", {row["name"] for row in rows.values()})
+        self.assertTrue({"mutant", "tfh", "third-party"} <= {row.get("origin") for row in rows.values()})
+
+        official = json.loads((ROOT / "official/mvave-open.json").read_text())
+        for entry in official["firmwares"]:
+            matching = [row for row in rows.values() if row["sha256"] == entry["sha256"]]
+            self.assertEqual([entry["product"]], [row["product"] for row in matching])
 
     def test_newest_component_time_is_used_without_fabricating_freshness(self):
         self.sample["updated"] = "2026-11-14T00:00:00Z"
