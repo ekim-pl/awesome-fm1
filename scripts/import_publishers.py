@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import re
+import time
 from urllib.error import URLError
 from urllib.parse import quote, urldefrag, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -22,7 +23,7 @@ ROOT = repository.ROOT
 ASSET_HOSTS = {'github.com', 'release-assets.githubusercontent.com', 'objects.githubusercontent.com'}
 
 
-def fetch_publisher_page(url, hosts, limit, accept):
+def fetch_publisher_page(url, hosts, limit, accept, *, revalidate=False):
     def check(address):
         if repository.https(address).hostname not in hosts:
             raise ValueError(f'Unexpected publisher host: {address!r}')
@@ -34,6 +35,8 @@ def fetch_publisher_page(url, hosts, limit, accept):
 
     check(url)
     request = Request(url, headers={'Accept': accept, 'User-Agent': 'AwesomeFM1 catalog updater'})
+    if revalidate:
+        request.add_header('Cache-Control', 'no-cache')
     token = os.environ.get('GH_TOKEN')
     if token and repository.https(url).hostname == 'api.github.com' and accept == 'application/vnd.github+json':
         request.add_unredirected_header('Authorization', f'Bearer {token}')
@@ -205,11 +208,15 @@ def import_github(project, config, observed_at, proposed):
         select_release(project, latest)
 
 
+class MissingInstallerMetadata(ValueError):
+    pass
+
+
 def inspect_installer(html, project_id):
     # Read only the firmware field. Installers may also contain stock and sound banks.
     meta_start = re.search(r'\bconst\s+meta\s*=\s*', html)
     if not meta_start:
-        raise ValueError('Missing installer metadata')
+        raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
     meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
     if project_id == 'danzai-intrepid':
         prefix = 'data:application/octet-stream;base64,'
@@ -280,8 +287,16 @@ def import_danzai_installer(project, observed_at, proposed):
     if len(matches) != 1:
         raise ValueError('Multiple links for the latest DanZai installer')
     url, = matches
-    html = fetch_publisher_page(url, hosts, 20 * 1024 * 1024, 'text/html')
-    metadata, _ = inspect_installer(html.decode('utf-8'), project['id'])
+    # Metadata can be near the end of a multi-megabyte installer.
+    for attempt in range(3):
+        html = fetch_publisher_page(url, hosts, 20 * 1024 * 1024, 'text/html', revalidate=attempt > 0)
+        try:
+            metadata, _ = inspect_installer(html.decode('utf-8'), project['id'])
+            break
+        except MissingInstallerMetadata:
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
     version = tuple(map(int, metadata['version'].split('.')))
     if latest and latest != version:
         raise ValueError('Installer version differs from the version in the URL')
