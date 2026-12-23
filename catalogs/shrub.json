@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:21:09Z",
+  "updated": "2026-12-23T12:56:50Z",
   "firmwares": [
     {
       "id": "shrub",
@@ -7,7 +7,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "2.66",
+      "version": "2.70",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -16,8 +16,8 @@
       "asset": null,
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
-      "size": 695448,
-      "sha256": "f548f9383c8d884b53a6227b19dff5dd910bf9a655ef401c47784983eb37e6a1",
+      "size": 695704,
+      "sha256": "456d478d9194ea04d5f07b7480b6906fdc23d4f8825f6f65159f0365fe582d33",
       "chip": "unknown",
       "beta": true
     }
