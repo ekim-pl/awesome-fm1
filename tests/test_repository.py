@@ -60,7 +60,7 @@ class RepositoryTests(unittest.TestCase):
         metadata = {'version': '1.10', 'product': 'FM-1_987', 'sha256': hashlib.sha256(raw).hexdigest()}
         installer = ('const meta = ' + json.dumps(metadata) + '; const FW_B64 = "' +
                      base64.b64encode(raw).decode() + '";').encode()
-        with patch.object(import_publishers, 'fetch_publisher_page', side_effect=[html, installer]), \
+        with patch.object(import_publishers, 'fetch_publisher_page', side_effect=[html, b'<html>', installer]), patch('time.sleep'), \
                 patch.object(import_publishers.shrub, 'inspect', return_value='FM-1_987'):
             changed, results = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
         project, = changed
@@ -71,6 +71,22 @@ class RepositoryTests(unittest.TestCase):
         self.assertEqual(row['sha256'], metadata['sha256'])
         self.assertEqual(row['version'], '1.10')
         self.assertIsNone(row['pkg'])
+
+    def test_danzai_retries_missing_metadata_but_rejects_invalid_firmware(self):
+        project = self.project('danzai-steppa')
+        page = b'<a href="install/">Install</a>'
+        partial = b'<script id="fw-data">YQ==</script>'
+        invalid = partial + b'const meta = {"version":"1.0.1","product":"FM-1_1"}'
+        with patch.object(import_publishers, 'fetch_publisher_page',
+                          side_effect=[page, partial, invalid]) as fetch, patch('time.sleep'):
+            with self.assertRaisesRegex(ValueError, 'Installer product differs'):
+                with patch.object(import_publishers.shrub, 'inspect', return_value='FM-1_2'):
+                    import_publishers.import_danzai_installer(project, OBSERVED, [])
+            self.assertTrue(fetch.call_args.kwargs['revalidate'])
+        with patch.object(import_publishers, 'fetch_publisher_page',
+                          side_effect=[page, partial, partial, partial]), patch('time.sleep'):
+            with self.assertRaisesRegex(ValueError, 'Missing installer metadata'):
+                import_publishers.import_danzai_installer(project, OBSERVED, [])
 
     def test_danzai_extracts_custom_firmware_from_each_installer_format(self):
         raw = b'custom test firmware'
