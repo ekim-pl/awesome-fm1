@@ -1,6 +1,6 @@
 """Build/check local catalogs. No publisher requests and no firmware downloads."""
 import argparse
-from datetime import datetime
+from datetime import date, datetime
 import json
 import re
 from pathlib import Path
@@ -115,9 +115,36 @@ def with_imports(root, combined, projects):
     merged['sources'] = {'tfh': 'The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)',
                          'mutant': 'https://mutant.cloud/',
                          'third-party': 'https://github.com/ekim-pl/awesome-fm1/tree/main/third-party'}
-    if len(json.dumps(merged, ensure_ascii=False, indent=2).encode()) + 1 > 4 * 1024 * 1024:
-        raise ValueError('Main catalog exceeds the FM-1 Flasher limit of 4 MiB')
     return merged
+
+
+def flasher_catalog(root, combined, projects):
+    # Released Flashers reject the entire feed if a row lacks package identity.
+    # Browser-only installers belong in the site and their standalone catalogs.
+    packages = [row for row in combined['firmwares'] if 'sha256' in row and 'product' in row]
+    combined = with_imports(root, {**combined, 'firmwares': packages}, projects)
+
+    path = root / 'official/mvave-open.json'
+    if path.is_file():
+        official = json.loads(path.read_bytes())
+        validate(official)
+        known_hashes = exclusions(projects)
+        known_hashes.update(row['sha256'] for row in combined['firmwares'])
+        official_packages = []
+        for row in official['firmwares']:
+            digest = row['sha256']
+            if digest not in known_hashes:
+                official_packages.append(dict(row, id=f"mvave-open-{row['id']}", origin='mvave-open'))
+                known_hashes.add(digest)
+
+        # The vendor snapshot records a UTC calendar day, without a time.
+        stamp = date.fromisoformat(official['updated']).isoformat() + 'T00:00:00Z'
+        merged = combine([combined, {**official, 'updated': stamp, 'firmwares': official_packages}])
+        combined.update(merged)
+
+    if len(json.dumps(combined, ensure_ascii=False, indent=2).encode()) + 1 > 4 * 1024 * 1024:
+        raise ValueError('Main catalog exceeds the FM-1 Flasher limit of 4 MiB')
+    return combined
 
 
 def main():
@@ -127,7 +154,7 @@ def main():
     paths = sorted((ROOT / "catalogs").glob("*.json"))
     combined = combine([json.loads(path.read_text()) for path in paths])
     projects = [json.loads(p.read_bytes()) for p in (ROOT / 'projects').glob('*.json')]
-    combined = with_imports(ROOT, combined, projects)
+    combined = flasher_catalog(ROOT, combined, projects)
     target = ROOT / "catalog.json"
     if args.check:
         existing = json.loads(target.read_text())
