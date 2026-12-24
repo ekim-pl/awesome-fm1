@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:37:37Z",
+  "updated": "2026-12-24T15:24:16Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -254,6 +254,26 @@
       "sha256": "e7153b3100623dcaa6efae28d65951fa0b2f67bdbc2ccc342cb375312766d28d",
       "chip": "unknown",
       "beta": false
+    },
+    {
+      "id": "flurry",
+      "name": "Flurry",
+      "author": "substatica",
+      "kind": "other",
+      "what": "Generative music box for the FM-1. Falling snow triggers notes, with selectable winter scenes, weather sounds, and carol scales.",
+      "version": "1.0",
+      "site": "https://substatica.github.io/flurry-fm1/",
+      "install": "https://substatica.github.io/flurry-fm1/install/",
+      "repo": "substatica/flurry-fm1",
+      "tag": "v1.0",
+      "asset": "934815764",
+      "pkg": null,
+      "product": "FM-1_225010000",
+      "size": 616895,
+      "sha256": "4814d1ceb015993adbc554e4712b3f95eb7dcc3d01bca24bc4dc27e4d031579d",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-24T13:56:54Z"
     },
     {
       "id": "fm1-d50-xrcstrecords",
