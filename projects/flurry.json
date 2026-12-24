@@ -1,0 +1,54 @@
+{
+  "id": "flurry",
+  "name": "Flurry",
+  "author": "substatica",
+  "summary": "Generative music box for the FM-1. Falling snow triggers notes, with selectable winter scenes, weather sounds, and carol scales.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://substatica.github.io/flurry-fm1/",
+    "install": "https://substatica.github.io/flurry-fm1/install/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-24T15:24:16Z",
+  "recommended": {
+    "release": "v1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-24T13:56:54Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/substatica/flurry-fm1/releases/download/v1.0/flurry-1.0.fwsc",
+          "size": 616895,
+          "sha256": "4814d1ceb015993adbc554e4712b3f95eb7dcc3d01bca24bc4dc27e4d031579d",
+          "product": "FM-1_225010000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "substatica/flurry-fm1",
+            "tag": "v1.0",
+            "assetId": "934815764"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/substatica/flurry-fm1/releases/tag/v1.0",
+            "https://substatica.github.io/flurry-fm1/install/"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-24T15:24:16Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

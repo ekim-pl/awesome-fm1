@@ -41,6 +41,12 @@
       }
     }
   },
+  "flurry": {
+    "type": "github-release",
+    "repository": "substatica/flurry-fm1",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "flurry-{version}.fwsc"
+  },
   "matrix-6000": {
     "type": "github-release",
     "repository": "fredconte-code/matrix-6000",
