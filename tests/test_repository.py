@@ -83,10 +83,35 @@ class RepositoryTests(unittest.TestCase):
                 with patch.object(import_publishers.shrub, 'inspect', return_value='FM-1_2'):
                     import_publishers.import_danzai_installer(project, OBSERVED, [])
             self.assertTrue(fetch.call_args.kwargs['revalidate'])
+        new_installer = b'<a href="STEPPA-9.0-Installer.html">Install</a>'
         with patch.object(import_publishers, 'fetch_publisher_page',
-                          side_effect=[page, partial, partial, partial]), patch('time.sleep'):
+                          side_effect=[new_installer, partial, partial, partial]), patch('time.sleep'):
             with self.assertRaisesRegex(ValueError, 'Missing installer metadata'):
                 import_publishers.import_danzai_installer(project, OBSERVED, [])
+
+    def test_danzai_defers_incomplete_response_for_reviewed_installer(self):
+        project_id = 'danzai-steppa'
+        original = deepcopy(self.project(project_id))
+        config = {project_id: {'type': 'danzai-installer'}}
+        link = original['links']['install']
+        page = f'<a href="{link}">Install</a>'.encode()
+        for reviewed, status in [(True, 'deferred'), (False, 'rejected')]:
+            with self.subTest(reviewed=reviewed):
+                project = self.project(project_id)
+                if not reviewed:
+                    del project['extensions']['embeddedFirmware']
+                before = deepcopy(project)
+                with patch.object(import_publishers, 'fetch_publisher_page',
+                                  side_effect=[page] + [b'<html>Incomplete installer</html>'] * 3), \
+                        patch('time.sleep'):
+                    changed, (result,) = import_publishers.prepare(self.index, config, {project_id}, OBSERVED)
+                self.assertEqual(changed, [])
+                self.assertEqual(self.project(project_id), before)
+                self.assertEqual(result['status'], status)
+                self.assertIn('Missing installer metadata', result['reason'])
+                if reviewed:
+                    self.assertEqual(result['previousInstaller'], link)
+                    self.assertEqual(result['previousVersion'], original['extensions']['embeddedFirmware']['version'])
 
     def test_danzai_extracts_custom_firmware_from_each_installer_format(self):
         raw = b'custom test firmware'

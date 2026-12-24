@@ -212,6 +212,10 @@ class MissingInstallerMetadata(ValueError):
     pass
 
 
+class ReviewedInstallerUnavailable(ValueError):
+    """The previously verified installer could not be inspected this run."""
+
+
 def inspect_installer(html, project_id):
     # Read only the firmware field. Installers may also contain stock and sound banks.
     meta_start = re.search(r'\bconst\s+meta\s*=\s*', html)
@@ -293,8 +297,10 @@ def import_danzai_installer(project, observed_at, proposed):
         try:
             metadata, _ = inspect_installer(html.decode('utf-8'), project['id'])
             break
-        except MissingInstallerMetadata:
+        except MissingInstallerMetadata as error:
             if attempt == 2:
+                if previous is not None and url == reviewed_url:
+                    raise ReviewedInstallerUnavailable(str(error)) from error
                 raise
             time.sleep(2 ** attempt)
     version = tuple(map(int, metadata['version'].split('.')))
@@ -420,7 +426,10 @@ def prepare(index, config, selected, observed_at):
                   'observedVersions': proposed}
         results.append(result)
         settings = config[project_id]
-        if choice is None and settings['type'] != 'danzai-installer':
+        if settings['type'] == 'danzai-installer':
+            previous = original.get('extensions', {}).get('embeddedFirmware', {})
+            result.update(previousVersion=previous.get('version'), previousInstaller=original['links'].get('install'))
+        elif choice is None:
             result.update(status='skipped', reason='No curator recommendation')
             continue
         project = deepcopy(original)
@@ -442,15 +451,16 @@ def prepare(index, config, selected, observed_at):
             candidate['projects'][position] = project
             repository.validate(candidate)
             repository.catalog.validate(repository.legacy_component(project))
+        except ReviewedInstallerUnavailable as error:
+            result.update(status='deferred', reason=str(error))
+            continue
         except (OSError, URLError, ValueError, TypeError, KeyError, AttributeError, ValidationError) as error:
             reason = error.message if isinstance(error, ValidationError) else str(error)
             result.update(status='rejected', reason=reason)
             continue
         result['status'] = 'updated' if project != original else 'current'
         if settings['type'] == 'danzai-installer':
-            previous = original.get('extensions', {}).get('embeddedFirmware', {})
-            result.update(previousVersion=previous.get('version'), previousInstaller=original['links'].get('install'),
-                          installer=project['links']['install'])
+            result['installer'] = project['links']['install']
         else:
             release, artifact = repository.recommended(project)
             result.update(proposedVersion=release['version'], artifact=artifact)
