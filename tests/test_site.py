@@ -20,7 +20,7 @@ class SiteTests(unittest.TestCase):
                 with self.subTest(lang=lang):
                     self.assertIn('<html lang="en">', html)
                     self.assertIn("Recommended firmware releases", html)
-                    self.assertIn('href="https://ekim-pl.github.io/solfeggio-fm1/">SOL-1</a></span> · No recommended download', html)
+                    self.assertIn('href="https://ekim-pl.github.io/solfeggio-fm1/">SOL-1</a> · 0.3.4</span>', html)
                     self.assertIn(f'<link rel="canonical" href="{build_site.BASE}/">', html)
                     self.assertNotIn("hreflang", html)
                     self.assertNotIn('http-equiv="refresh"', html)
