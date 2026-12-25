@@ -11,9 +11,9 @@
     "editor": "https://shrub.audio/editor/",
     "install": "https://shrub.audio/editor/install"
   },
-  "updated": "2026-12-23T12:56:50Z",
+  "updated": "2026-12-25T23:45:33Z",
   "recommended": {
-    "release": "2.70",
+    "release": "2.73",
     "artifact": "default"
   },
   "releases": [
@@ -308,13 +308,44 @@
             "dirty": false
           },
           "mutable": true,
-          "available": true,
+          "available": false,
           "evidence": [
             "https://shrub.audio/editor/build.json",
             "https://shrub.audio/editor/install"
           ],
           "inspection": {
             "checkedAt": "2026-12-23T12:56:50Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.73",
+      "version": "2.73",
+      "channel": "beta",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
+          "size": 695704,
+          "sha256": "1213a4811141ebfe69a3912c81bb6cab713e34c27b8627d69c3ebfc36e2cefa2",
+          "product": "FM-1_901",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct",
+            "commit": "0ef2ce9",
+            "dirty": false
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "https://shrub.audio/editor/build.json",
+            "https://shrub.audio/editor/install"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-25T23:45:33Z",
             "method": "fwsc-structure-crc"
           }
         }
