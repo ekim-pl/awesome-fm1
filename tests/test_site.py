@@ -20,6 +20,7 @@ class SiteTests(unittest.TestCase):
                 with self.subTest(lang=lang):
                     self.assertIn('<html lang="en">', html)
                     self.assertIn("Recommended firmware releases", html)
+                    self.assertIn('href="https://ekim-pl.github.io/solfeggio-fm1/">SOL-1</a></span> · No recommended download', html)
                     self.assertIn(f'<link rel="canonical" href="{build_site.BASE}/">', html)
                     self.assertNotIn("hreflang", html)
                     self.assertNotIn('http-equiv="refresh"', html)
@@ -41,7 +42,7 @@ class SiteTests(unittest.TestCase):
     def test_popularity_copy(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for name in ("website", "assets", "catalogs", "official"):
+            for name in ("website", "assets", "catalogs", "official", "projects"):
                 (root / name).symlink_to(build_site.ROOT / name, target_is_directory=True)
             for src in SOURCES:
                 (root / src).parent.mkdir(exist_ok=True)
