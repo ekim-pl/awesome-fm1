@@ -1,0 +1,17 @@
+{
+  "id": "sol-1",
+  "name": "SOL-1",
+  "author": "Michał Borek (ekim-pl)",
+  "summary": "Standalone FM-1 instrument for layered tones, weather soundscapes, percussion, and evolving arrangements.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://ekim-pl.github.io/solfeggio-fm1/",
+    "manual": "https://github.com/ekim-pl/solfeggio-fm1/blob/main/docs/player.md"
+  },
+  "license": "MPL-2.0",
+  "updated": "2026-12-25T21:46:05Z",
+  "recommended": null,
+  "releases": []
+}

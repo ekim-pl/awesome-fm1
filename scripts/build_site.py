@@ -10,7 +10,7 @@ if __package__:
 else:
     from pages_template.scripts.pages_theme import THEME, document, translation
 
-PROTECTED_NAMES = r"\b(?:SMK-37(?: Pro| Elite)?|(?:M-VAVE )?FM-1(?: Flasher)?|DX7|V016|OPEN V01)\b"
+PROTECTED_NAMES = r"\b(?:SMK-37(?: Pro| Elite)?|(?:M-VAVE )?FM-1(?: Flasher)?|DX7|SOL-1|V016|OPEN V01)\b"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
 REPO = 'https://github.com/ekim-pl/awesome-fm1'
@@ -46,6 +46,17 @@ def build():
     t = json.loads((ROOT / 'website/content.json').read_text(encoding='utf-8'))
     feeds = [(path.name, json.loads(path.read_text(encoding='utf-8'))['firmwares'])
              for path in sorted((ROOT / 'catalogs').glob('*.json'))]
+    projects_without_download = []
+    for filename, rows in feeds:
+        if not rows:
+            project = json.loads((ROOT / 'projects' / filename).read_text(encoding='utf-8'))
+            if site := project['links'].get('site'):
+                projects_without_download.append((site, project['name']))
+    project_list = ''.join(
+        f'<li><span translate="no" class="notranslate">{link(site, name)}</span>'
+        f' · {escape(t["noRecommendedDownload"])}</li>'
+        for site, name in projects_without_download
+    )
     OUT.mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'website/style.css', OUT / 'style.css')
     for asset in ('translate.css', 'translate.js'):
@@ -83,7 +94,7 @@ def build():
             f' · {link(prefix + "catalogs/" + filename, t["standaloneFeed"])}</li>'
             for filename, rows in feeds for row in rows
             for address in [row.get("install") if "sha256" not in row else row.get("site")]
-        )
+        ) + project_list
         language_control = translation(
             f"{prefix}translate.js?v={script_version}", preferred=preferred, protected_pattern=PROTECTED_NAMES,
         )
