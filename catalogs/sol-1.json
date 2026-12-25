@@ -1,4 +1,24 @@
 {
-  "updated": "2026-12-25T21:46:05Z",
-  "firmwares": []
+  "updated": "2026-12-25T22:34:06Z",
+  "firmwares": [
+    {
+      "id": "sol-1",
+      "name": "SOL-1",
+      "author": "Michał Borek (ekim-pl)",
+      "kind": "synth",
+      "what": "Standalone FM-1 instrument for layered tones, weather soundscapes, percussion, and evolving arrangements.",
+      "version": "0.3.4",
+      "site": "https://ekim-pl.github.io/solfeggio-fm1/",
+      "repo": "ekim-pl/solfeggio-fm1",
+      "tag": "v0.3.4",
+      "asset": "943088837",
+      "pkg": null,
+      "product": "FM-1_529000304",
+      "size": 616895,
+      "sha256": "d3849c1943723250ba574ad841f5fa70ccd80a1e3db11d651f327e3b9f58aba1",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-25T22:29:32Z"
+    }
+  ]
 }
