@@ -11,9 +11,9 @@
     "manual": "https://github.com/ekim-pl/solfeggio-fm1/blob/main/docs/player.md"
   },
   "license": "MPL-2.0",
-  "updated": "2026-12-25T22:34:06Z",
+  "updated": "2026-12-25T23:51:17Z",
   "recommended": {
-    "release": "v0.3.4",
+    "release": "v0.3.6",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,39 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-25T22:34:06Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.3.6",
+      "version": "0.3.6",
+      "channel": "stable",
+      "publishedAt": "2026-12-25T23:44:46Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/ekim-pl/solfeggio-fm1/releases/download/v0.3.6/sol-1-0.3.6.fwsc",
+          "size": 616895,
+          "sha256": "9ccbe790516e18102f94eb655786c64869d3b4c22d61938f8e4f4d6acf6dcebc",
+          "product": "FM-1_529000306",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "ekim-pl/solfeggio-fm1",
+            "tag": "v0.3.6",
+            "assetId": "943379487"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/ekim-pl/solfeggio-fm1/releases/tag/v0.3.6",
+            "https://github.com/ekim-pl/solfeggio-fm1/actions/runs/51866006309"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-25T23:51:17Z",
             "method": "fwsc-structure-crc"
           }
         }
