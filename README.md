@@ -30,7 +30,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | --- | --- | --- | --- |
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Verification history](docs/sloop-verification.md) |
-| FM-1 | [SOL-1](https://ekim-pl.github.io/solfeggio-fm1/), standalone instrument for layered tones, weather soundscapes, and percussion | ekiM | [Stable release 0.3.4](https://github.com/ekim-pl/solfeggio-fm1/releases/tag/v0.3.4) · [Verification](docs/sol-1-verification.md) |
+| FM-1 | [SOL-1](https://ekim-pl.github.io/solfeggio-fm1/), standalone instrument for layered tones, weather soundscapes, and percussion | ekiM | [Stable release 0.3.6](https://github.com/ekim-pl/solfeggio-fm1/releases/tag/v0.3.6) · [Verification](docs/sol-1-verification.md#036) |
 | FM-1 | [Teachie Beachie](https://github.com/davydegravy/teachie-beachie-fm1), thirty interactive lessons on the FM-1, built on SLOOP 3 | davydegravy | [Browser installer](https://davydegravy.github.io/teachie-beachie-fm1/) |
 | FM-1 | [Fune](https://github.com/hugelton/Fune), multitrack music studio (beta on FM-1) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | FM-1 | [Flurry](https://substatica.github.io/flurry-fm1/), generative music box with snowfall-triggered notes | substatica | [Browser installer](https://substatica.github.io/flurry-fm1/install/) · [Verification](docs/flurry-verification.md) |
