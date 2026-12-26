@@ -33,3 +33,15 @@ Hardware installation and chip compatibility remain unverified for these hashes.
 On 17 December 2026, the package embedded in the [official browser installer](https://danzaimusic.com/firmware/fm-ai/install/) was decoded from the `fw-data` field. It passed the FWSC header, file table, firmware and loader CRC checks. The product ID is `FM-1_93010000` and the package is 614,938 bytes. Its SHA-256 matches the installer metadata at `15a4338d695a514e765bc0baaa5ea538b9f65cf97aa749fa217fbecde39d42de`.
 
 The catalog links to the browser installer. The installer also embeds official V15 for recovery. Hardware installation and chip compatibility remain unverified for FM-AI.
+
+## NES, SMS2 and MEGA16 1.0
+
+On 26 December 2026 UTC, the firmware from each linked installer was decoded from its `fw-data` field. All three passed the FWSC header, file table, firmware and loader CRC checks. Their product IDs and SHA-256 digests matched the installer metadata.
+
+| Installer | Product | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| [NES 1.0](https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html) | `FM-1_89010000` | 614,938 | `4912904ea88348860d5e023ed85a17593fe936aad0e39fad33dd14dc58457aaf` |
+| [SMS2 1.0](https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html) | `FM-1_88010000` | 614,938 | `4faf1a2459b6e674b2efd14184769e5827442dcf383ea90e0b25fe775b27f763` |
+| [MEGA16 1.0](https://danzaimusic.com/firmware/mega16/MEGA16-1.0-Installer.html) | `FM-1_87010000` | 614,938 | `7e4866170b5dfec136ba633edfb8bd2d1570a858341e16c1154f84cdfc1b1dc8` |
+
+The catalog links to the browser installers. Hardware installation and chip compatibility remain unverified for these hashes.

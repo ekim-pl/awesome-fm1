@@ -11,7 +11,16 @@
   "danzai-intrepid": {
     "type": "danzai-installer"
   },
+  "danzai-mega16": {
+    "type": "danzai-installer"
+  },
+  "danzai-nes": {
+    "type": "danzai-installer"
+  },
   "danzai-sampla": {
+    "type": "danzai-installer"
+  },
+  "danzai-sms2": {
     "type": "danzai-installer"
   },
   "danzai-steppa": {

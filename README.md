@@ -62,6 +62,9 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [BANG BANG](https://danzaimusic.com/firmware/bangbang/), generative groovebox | DanZai | [Verification](docs/danzai-verification.md) |
 | FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html) |
 | FM-1 | [SUPER16](https://danzaimusic.com/firmware/super16/), 16-bit console-inspired groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) |
+| FM-1 | [NES](https://danzaimusic.com/firmware/nes/), NES-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html) |
+| FM-1 | [SMS2](https://danzaimusic.com/firmware/sms2/), Master System II-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html) |
+| FM-1 | [MEGA16](https://danzaimusic.com/firmware/mega16/), Mega Drive and Genesis-style groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/mega16/MEGA16-1.0-Installer.html) |
 | FM-1 | [STEPPA](https://danzaimusic.com/firmware/steppa/), bass-music groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/steppa/install/) |
 | FM-1 | [INTREPID](https://danzaimusic.com/firmware/intrepid/), weather-driven generative instrument | DanZai | [Browser installer](https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html) |
 | FM-1 | [FM-AI](https://danzaimusic.com/firmware/fm-ai/), groovebox with an on-device neural network | DanZai | [Browser installer](https://danzaimusic.com/firmware/fm-ai/install/) · [Verification](docs/danzai-verification.md#fm-ai-10) |

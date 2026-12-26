@@ -1,0 +1,26 @@
+{
+  "id": "danzai-sms2",
+  "name": "SMS2",
+  "author": "DanZai",
+  "summary": "Eight-track Master System II-style chiptune groovebox with PSG tones and noise, a drum kit and a tune editor.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/sms2/",
+    "install": "https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html",
+    "editor": "https://danzaimusic.com/firmware/sms2/studio/",
+    "manual": "https://danzaimusic.com/firmware/sms2/readme/"
+  },
+  "updated": "2026-12-26T20:33:06Z",
+  "recommended": null,
+  "releases": [],
+  "extensions": {
+    "embeddedFirmware": {
+      "version": "1.0",
+      "product": "FM-1_88010000",
+      "size": 614938,
+      "sha256": "4faf1a2459b6e674b2efd14184769e5827442dcf383ea90e0b25fe775b27f763"
+    }
+  }
+}

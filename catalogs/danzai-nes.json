@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-26T20:33:06Z",
+  "firmwares": [
+    {
+      "version": "1.0",
+      "product": "FM-1_89010000",
+      "size": 614938,
+      "sha256": "4912904ea88348860d5e023ed85a17593fe936aad0e39fad33dd14dc58457aaf",
+      "id": "danzai-nes",
+      "name": "NES",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Eight-track NES-style chiptune groovebox with pulse, triangle, noise and DPCM voices, plus a tune player and register editor.",
+      "site": "https://danzaimusic.com/firmware/nes/",
+      "install": "https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

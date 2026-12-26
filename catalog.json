@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:26:56Z",
+  "updated": "2026-12-26T20:33:06Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -246,6 +246,38 @@
       "beta": false
     },
     {
+      "version": "1.0",
+      "product": "FM-1_87010000",
+      "size": 614938,
+      "sha256": "7e4866170b5dfec136ba633edfb8bd2d1570a858341e16c1154f84cdfc1b1dc8",
+      "id": "danzai-mega16",
+      "name": "MEGA16",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Eight-track Mega Drive and Genesis-style groovebox with FM operator editing, PSG voices and DAC drums.",
+      "site": "https://danzaimusic.com/firmware/mega16/",
+      "install": "https://danzaimusic.com/firmware/mega16/MEGA16-1.0-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "version": "1.0",
+      "product": "FM-1_89010000",
+      "size": 614938,
+      "sha256": "4912904ea88348860d5e023ed85a17593fe936aad0e39fad33dd14dc58457aaf",
+      "id": "danzai-nes",
+      "name": "NES",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Eight-track NES-style chiptune groovebox with pulse, triangle, noise and DPCM voices, plus a tune player and register editor.",
+      "site": "https://danzaimusic.com/firmware/nes/",
+      "install": "https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    },
+    {
       "version": "1.6",
       "product": "FM-1_987",
       "size": 612225,
@@ -257,6 +289,22 @@
       "what": "USB audio sampler with slicing, sequencing and song chaining.",
       "site": "https://danzaimusic.com/firmware/sampla/",
       "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    },
+    {
+      "version": "1.0",
+      "product": "FM-1_88010000",
+      "size": 614938,
+      "sha256": "4faf1a2459b6e674b2efd14184769e5827442dcf383ea90e0b25fe775b27f763",
+      "id": "danzai-sms2",
+      "name": "SMS2",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Eight-track Master System II-style chiptune groovebox with PSG tones and noise, a drum kit and a tune editor.",
+      "site": "https://danzaimusic.com/firmware/sms2/",
+      "install": "https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html",
       "pkg": null,
       "chip": "unknown",
       "beta": false
