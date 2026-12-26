@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-26T20:26:56Z",
+  "firmwares": [
+    {
+      "version": "46",
+      "beta": true,
+      "id": "fm-8k",
+      "name": "FM-8K",
+      "author": "Marc Nelson (TheUnlovedKid)",
+      "kind": "synth",
+      "what": "Two-part virtual analog synthesizer for the FM-1 with supersaw oscillators, 64 factory presets, and an arpeggiator and step sequencer per part.",
+      "site": "https://github.com/TheUnlovedKid/fm1-fm8k-firmware",
+      "install": "https://theunlovedkid.github.io/fm1-fm8k-firmware/",
+      "pkg": null,
+      "chip": "unknown"
+    }
+  ]
+}

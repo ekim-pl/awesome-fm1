@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:43:09Z",
+  "updated": "2026-12-26T20:26:56Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -567,6 +567,26 @@
       "chip": "unknown",
       "beta": true,
       "published": "2026-12-09T18:02:07Z"
+    },
+    {
+      "id": "jt-80x0",
+      "name": "JT-80x0",
+      "author": "Kris (bk40-home)",
+      "kind": "synth",
+      "what": "JP-8000/JP-8080-style virtual analog synthesizer for the FM-1 with Super Saw, split and dual modes, an arpeggiator and effects.",
+      "version": "4.5",
+      "site": "https://github.com/bk40-home/M-vance",
+      "editor": "https://bk40-home.github.io/M-vance/sim/bank/editor.html",
+      "repo": "bk40-home/M-vance",
+      "tag": "v4.5",
+      "asset": "924179817",
+      "pkg": null,
+      "product": "FM-1_968085",
+      "size": 612394,
+      "sha256": "3a73006169917d09eabe66dd1e6ffba6808da36ff0d41b2717fc243f6cf7a609",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-22T22:03:35Z"
     },
     {
       "id": "livenperf-yei-smk37-elite",
@@ -15602,23 +15622,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/HistoryOfSky/m-pyre"
-    },
-    {
-      "name": "M-vance (jt80x0)",
-      "author": "bk40-home",
-      "version": "4.5",
-      "kind": "other",
-      "date": "2026-12-22",
-      "size": 612394,
-      "product": "FM-1_968085",
-      "sha256": "3a73006169917d09eabe66dd1e6ffba6808da36ff0d41b2717fc243f6cf7a609",
-      "id": "mutant-m-vance-fm-1-968085",
-      "pkg": "https://github.com/bk40-home/M-vance/releases/download/v4.5/jt80x0-4.5.fwsc",
-      "repo": "bk40-home/M-vance",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/bk40-home/M-vance"
     },
     {
       "name": "M-vance (jt80x0)",
