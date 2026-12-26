@@ -404,6 +404,22 @@
       "lic": "GPL-3.0"
     },
     {
+      "pkg": "https://github.com/pfkellogg/fm1-birds/releases/download/v1.1.0/big-screen-birds-1.1.fwsc",
+      "product": "FM-1_43500",
+      "size": 616584,
+      "sha256": "4ee3395d5fb4ad1e177bd673f2934018640f439507295d8ae7f424f337eab72b",
+      "id": "fm1-birds",
+      "entry": "fm1-birds",
+      "name": "fm1-birds",
+      "author": "pfkellogg",
+      "repo": "pfkellogg/fm1-birds",
+      "version": "1.1.0",
+      "date": "2026-12-26",
+      "kind": "other",
+      "chip": "new",
+      "beta": false
+    },
+    {
       "pkg": "https://github.com/nathanturczan/fm1-ensemble/releases/download/v0.1.2/ensemble.fwsc",
       "product": "FM-1_5700",
       "size": 616895,
@@ -15215,22 +15231,6 @@
       "chip": "new",
       "beta": false,
       "lic": "MIT"
-    },
-    {
-      "pkg": "https://github.com/pfkellogg/fm1-birds/releases/download/v1.0.0/big-screen-birds.fwsc",
-      "product": "FM-1_43500",
-      "size": 616584,
-      "sha256": "69a06c3ffd26b6094005871b49c9cb4df55475ab23def607077f1497e2d8d714",
-      "id": "fm1-birds",
-      "entry": "fm1-birds",
-      "name": "fm1-birds",
-      "author": "pfkellogg",
-      "repo": "pfkellogg/fm1-birds",
-      "version": "1.0.0",
-      "date": "2026-12-06",
-      "kind": "other",
-      "chip": "new",
-      "beta": false
     },
     {
       "pkg": "https://github.com/EmEmArBee/fm1-DUBVNL/releases/download/v1.0.7/dub-vnl-1.0.7.fwsc",
