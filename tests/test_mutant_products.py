@@ -55,3 +55,22 @@ class MutantProductTests(unittest.TestCase):
         for row in data["firmwares"] + ([data["stock"]] if "stock" in data else []):
             self.assertIsNotNone(product.fullmatch(row["product"]), row["product"])
             self.assertTrue(960 <= row["size"] <= 4194304)
+
+    def test_index_publishes_only_mutant_cloud_thumbnail_links(self):
+        base = dict(name="FM-1", product="FM-1_011", sha256="b" * 64, size=1200,
+                    pkg="https://example.org/demo.fwsc")
+        rows = [
+            dict(base, id="image", image="https://mutant.cloud/shots/demo.png?v=f42162b6"),
+            dict(base, id="card", card="/shots/card.webp", image="/shots/demo.png"),
+            dict(base, id="fallback", card="https://other.example/cover.png", image="/shots/demo.png"),
+            dict(base, id="external", image="https://mutant.cloud.example/shots/demo.png"),
+            dict(base, id="traversal", image="https://mutant.cloud/shots/%2e%2e/demo.png"),
+            dict(base, id="malformed", image=["/shots/demo.png"]),
+        ]
+        index = package_index(dict(updated="2026-12-19", count=len(rows), firmwares=rows))
+        self.assertEqual([row.get("card") for row in index["firmwares"]], [
+            "https://mutant.cloud/shots/demo.png?v=f42162b6",
+            "https://mutant.cloud/shots/card.webp",
+            "https://mutant.cloud/shots/demo.png",
+            None, None, None,
+        ])

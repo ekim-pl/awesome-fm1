@@ -914,7 +914,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/stephencummins/fm1-aisling"
+      "site": "https://github.com/stephencummins/fm1-aisling",
+      "card": "https://mutant.cloud/shots/aisling.png?v=3a3cd6f2"
     },
     {
       "name": "AISLING FX-1",
@@ -1084,7 +1085,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/kidbee85-beep/AMB-1-Evolved"
+      "site": "https://github.com/kidbee85-beep/AMB-1-Evolved",
+      "card": "https://mutant.cloud/shots/amb-1-evolved.png?v=abb2b646"
     },
     {
       "name": "AMB-1 SMK-37 (amb-smk37)",
@@ -1203,7 +1205,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/mentalcells/ambwave"
+      "site": "https://github.com/mentalcells/ambwave",
+      "card": "https://mutant.cloud/shots/ambwave.png?v=e2e68969"
     },
     {
       "name": "AMEN-1",
@@ -1495,7 +1498,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/PolarPatch/Arctic-scream-FM-1"
+      "site": "https://github.com/PolarPatch/Arctic-scream-FM-1",
+      "card": "https://mutant.cloud/shots/arctic.png?v=c84d0503"
     },
     {
       "name": "Arctic-Scream-SMK-37 (arctic-scream-smk37)",
@@ -1874,7 +1878,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/SikkenWorks/B1-Drawbar-Organ"
+      "site": "https://github.com/SikkenWorks/B1-Drawbar-Organ",
+      "card": "https://mutant.cloud/shots/b1-drawbar-organ.png?v=4b4e534d"
     },
     {
       "name": "BA-55",
@@ -2044,7 +2049,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/imijes/bass-something-2"
+      "site": "https://github.com/imijes/bass-something-2",
+      "card": "https://mutant.cloud/shots/bass-something-2.png?v=f42162b6"
     },
     {
       "name": "Batuque BR",
@@ -2254,7 +2260,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/jiripisa/fm1-berlinan"
+      "site": "https://github.com/jiripisa/fm1-berlinan",
+      "card": "https://mutant.cloud/shots/berlinan.png?v=99769cf4"
     },
     {
       "name": "bgirl-fm1",
@@ -2546,7 +2553,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/ImpossibleKnot/bongo-cat-studio"
+      "site": "https://github.com/ImpossibleKnot/bongo-cat-studio",
+      "card": "https://mutant.cloud/shots/bongo-cat-studio.png?v=e4480599"
     },
     {
       "name": "bono",
@@ -2614,7 +2622,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/devrvega/BOP-1"
+      "site": "https://github.com/devrvega/BOP-1",
+      "card": "https://mutant.cloud/shots/bop-1.png?v=6c92d082"
     },
     {
       "name": "BOP-1 (andrewrasta) (bop1-smk37)",
@@ -2810,7 +2819,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/hiroikezawa/brutal-fm"
+      "site": "https://github.com/hiroikezawa/brutal-fm",
+      "card": "https://mutant.cloud/shots/brutal-fm.png?v=e78effeb"
     },
     {
       "name": "bs-line-box",
@@ -2895,7 +2905,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/kidbee85-beep/bunker-evolved"
+      "site": "https://github.com/kidbee85-beep/bunker-evolved",
+      "card": "https://mutant.cloud/shots/bunker.png?v=2d1267f4"
     },
     {
       "name": "BUOY",
@@ -2929,7 +2940,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/llozd/bytemania"
+      "site": "https://github.com/llozd/bytemania",
+      "card": "https://mutant.cloud/shots/bytemania.png?v=0e662bd4"
     },
     {
       "name": "camel-groove",
@@ -3001,7 +3013,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/bonszaimusic/caravel"
+      "site": "https://github.com/bonszaimusic/caravel",
+      "card": "https://mutant.cloud/shots/caravel.png?v=e20573f3"
     },
     {
       "name": "Cardbox",
@@ -3357,7 +3370,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/EremanSim/ChoralRootj-6"
+      "site": "https://github.com/EremanSim/ChoralRootj-6",
+      "card": "https://mutant.cloud/shots/choralroot-j-6.png?v=2c41be3f"
     },
     {
       "name": "ChoralRootFM1 (big screen)",
@@ -3784,7 +3798,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidozz0/clipper-smk"
+      "site": "https://github.com/davidozz0/clipper-smk",
+      "card": "https://mutant.cloud/shots/clipper-smk.png?v=7daaf177"
     },
     {
       "name": "CLMNT",
@@ -4277,7 +4292,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/twochannels/CS-1"
+      "site": "https://github.com/twochannels/CS-1",
+      "card": "https://mutant.cloud/shots/cs1.png?v=65f44829"
     },
     {
       "name": "CTL-1",
@@ -4416,7 +4432,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/kidbee85-beep/cut-a-dor-release"
+      "site": "https://github.com/kidbee85-beep/cut-a-dor-release",
+      "card": "https://mutant.cloud/shots/cutador.png?v=ea7ca561"
     },
     {
       "name": "CYMA-1",
@@ -4518,7 +4535,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/delirioux/daurade"
+      "site": "https://github.com/delirioux/daurade",
+      "card": "https://mutant.cloud/shots/daurade.png?v=58594a73"
     },
     {
       "name": "David's choirs",
@@ -4623,7 +4641,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/jsopdebeeck/fm1-delrio"
+      "site": "https://github.com/jsopdebeeck/fm1-delrio",
+      "card": "https://mutant.cloud/shots/delrio.png?v=0ec17fc2"
     },
     {
       "name": "Demake synth",
@@ -4640,7 +4659,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/InigoHernandez/demake-synth"
+      "site": "https://github.com/InigoHernandez/demake-synth",
+      "card": "https://mutant.cloud/shots/demake-synth.png?v=897d6be6"
     },
     {
       "name": "derelict",
@@ -4949,7 +4969,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/FBNFRTG/drift-fm1"
+      "site": "https://github.com/FBNFRTG/drift-fm1",
+      "card": "https://mutant.cloud/shots/drift.png?v=1954e090"
     },
     {
       "name": "DRIFT",
@@ -4965,7 +4986,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/I-am-MaxPower/drift-fm1"
+      "site": "https://github.com/I-am-MaxPower/drift-fm1",
+      "card": "https://mutant.cloud/shots/drift-i-am-maxpower.png?v=04845985"
     },
     {
       "name": "drift-state-public",
@@ -5373,7 +5395,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/BourbonWX/Dungeon-Tracker"
+      "site": "https://github.com/BourbonWX/Dungeon-Tracker",
+      "card": "https://mutant.cloud/shots/dungeontracker.png?v=1dfe8d2f"
     },
     {
       "name": "duodrone",
@@ -5685,7 +5708,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/CaspiusLabs/Emerald-YM"
+      "site": "https://github.com/CaspiusLabs/Emerald-YM",
+      "card": "https://mutant.cloud/shots/emerald-ym.png?v=cd8a36a7"
     },
     {
       "name": "EMPTY32",
@@ -6048,7 +6072,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/hugelton/Felucca"
+      "site": "https://github.com/hugelton/Felucca",
+      "card": "https://mutant.cloud/shots/felucca.png?v=f75a4293"
     },
     {
       "name": "Felucca 8 Patterns",
@@ -6285,7 +6310,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/doohinkus/Felucca"
+      "site": "https://github.com/doohinkus/Felucca",
+      "card": "https://mutant.cloud/shots/felucca-w33tsnx.png?v=0c4204c5"
     },
     {
       "name": "FeluccaMPE_RAIN",
@@ -6421,7 +6447,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/FIZZ"
+      "site": "https://github.com/Quixotic7/FIZZ",
+      "card": "https://mutant.cloud/shots/fizz.png?v=a204318d"
     },
     {
       "name": "FIZZ (usb)",
@@ -6438,7 +6465,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/FIZZ"
+      "site": "https://github.com/Quixotic7/FIZZ",
+      "card": "https://mutant.cloud/shots/fizz.png?v=a204318d"
     },
     {
       "name": "FLAT-20",
@@ -6563,7 +6591,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/delirioux/flyfish"
+      "site": "https://github.com/delirioux/flyfish",
+      "card": "https://mutant.cloud/shots/flyfish.png?v=bf13d01c"
     },
     {
       "name": "FM-1-Again-SMK-37 (again-smk37)",
@@ -6885,7 +6914,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Narti-Live/fm1-fm-plaits"
+      "site": "https://github.com/Narti-Live/fm1-fm-plaits",
+      "card": "https://mutant.cloud/shots/fm-plaits.png?v=decb4c7b"
     },
     {
       "name": "fm1",
@@ -7037,7 +7067,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/charlesvestal/fm1-base"
+      "site": "https://github.com/charlesvestal/fm1-base",
+      "card": "https://mutant.cloud/shots/fm1-base.png?v=038823b1"
     },
     {
       "name": "FM1 Betis Mode",
@@ -7053,7 +7084,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/cotrino/fm1-betis-mode"
+      "site": "https://github.com/cotrino/fm1-betis-mode",
+      "card": "https://mutant.cloud/shots/fm1-betis-mode.png?v=cd415966"
     },
     {
       "name": "fm1-big-screen-builds",
@@ -7801,7 +7833,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/fm1doom"
+      "site": "https://github.com/zvenson/fm1doom",
+      "card": "https://mutant.cloud/shots/fm1-doom.png?v=11571931"
     },
     {
       "name": "fm1-dream",
@@ -8430,7 +8463,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/chmess/fm1-keyboard-academy"
+      "site": "https://github.com/chmess/fm1-keyboard-academy",
+      "card": "https://mutant.cloud/shots/fm1-keyboard-academy.png?v=53aed16f"
     },
     {
       "name": "fm1-lattice",
@@ -8938,7 +8972,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Jonbenderr/fm1-p6"
+      "site": "https://github.com/Jonbenderr/fm1-p6",
+      "card": "https://mutant.cloud/shots/fm1-p6.png?v=30544317"
     },
     {
       "name": "fm1-pocket-sampler (bboy_fm774_sample_base)",
@@ -9108,7 +9143,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/charlesvestal/fm1-radio"
+      "site": "https://github.com/charlesvestal/fm1-radio",
+      "card": "https://mutant.cloud/shots/fm1-radio.png?v=6db5677a"
     },
     {
       "name": "FM1-RDX",
@@ -9859,7 +9895,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/PatttF/fm-106"
+      "site": "https://github.com/PatttF/fm-106",
+      "card": "https://mutant.cloud/shots/fm106.png?v=ec0a563d"
     },
     {
       "name": "FM1-800",
@@ -10238,7 +10275,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/fmel-1"
+      "site": "https://github.com/genkigenki/fmel-1",
+      "card": "https://mutant.cloud/shots/fmel-1-smk-37.png?v=3d1f518b"
     },
     {
       "name": "FMEL-1 (mel)",
@@ -11617,7 +11655,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/dzwerg/Golana-DZ"
+      "site": "https://github.com/dzwerg/Golana-DZ",
+      "card": "https://mutant.cloud/shots/golanadz.png?v=6a7fff4f"
     },
     {
       "name": "Golf",
@@ -11858,7 +11897,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/stoogs/guitchordi"
+      "site": "https://github.com/stoogs/guitchordi",
+      "card": "https://mutant.cloud/shots/guitchordi.png?v=abf7ebd8"
     },
     {
       "name": "GUP",
@@ -12099,7 +12139,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidpryan/haunted-fm1"
+      "site": "https://github.com/davidpryan/haunted-fm1",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "name": "Haunted FM1 (midnight)",
@@ -12116,7 +12157,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidpryan/haunted-fm1"
+      "site": "https://github.com/davidpryan/haunted-fm1",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "name": "Haunted FM1 (untrue)",
@@ -12133,7 +12175,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidpryan/haunted-fm1"
+      "site": "https://github.com/davidpryan/haunted-fm1",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "name": "Haunted FM1 (voicemail)",
@@ -12150,7 +12193,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidpryan/haunted-fm1"
+      "site": "https://github.com/davidpryan/haunted-fm1",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "name": "Haunted FM1 (worntape)",
@@ -12167,7 +12211,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/davidpryan/haunted-fm1"
+      "site": "https://github.com/davidpryan/haunted-fm1",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "name": "hawk-chua",
@@ -12737,7 +12782,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/JackieAlacrity2373/fm1-j6"
+      "site": "https://github.com/JackieAlacrity2373/fm1-j6",
+      "card": "https://mutant.cloud/shots/j6.png?v=8fb9736f"
     },
     {
       "name": "Jam Playground",
@@ -12754,7 +12800,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/BunnyOrchard/jam-playground"
+      "site": "https://github.com/BunnyOrchard/jam-playground",
+      "card": "https://mutant.cloud/shots/jam.png?v=0c6f2cfc"
     },
     {
       "name": "JamesOS (1.0.1-build)",
@@ -13304,7 +13351,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Guizmoh/Kawa-Tracker-Fm1"
+      "site": "https://github.com/Guizmoh/Kawa-Tracker-Fm1",
+      "card": "https://mutant.cloud/shots/kawa.png?v=e780fae8"
     },
     {
       "name": "Kayak",
@@ -13473,7 +13521,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/WillCMcC/kidboy-firmware"
+      "site": "https://github.com/WillCMcC/kidboy-firmware",
+      "card": "https://mutant.cloud/shots/kidboy.png?v=71adba4e"
     },
     {
       "name": "kiframe-fm1",
@@ -13541,7 +13590,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/BlackKittenDevices/Kitten-Synths"
+      "site": "https://github.com/BlackKittenDevices/Kitten-Synths",
+      "card": "https://mutant.cloud/shots/kitten.png?v=65fab592"
     },
     {
       "name": "Kitten Rack",
@@ -14075,7 +14125,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1"
+      "site": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1",
+      "card": "https://mutant.cloud/shots/kwasub.png?v=b7f13f24"
     },
     {
       "name": "Laboratory",
@@ -14829,7 +14880,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Reytian/fm1-luogu"
+      "site": "https://github.com/Reytian/fm1-luogu",
+      "card": "https://mutant.cloud/shots/luogu.png?v=eb997958"
     },
     {
       "name": "lxfm-1",
@@ -15016,7 +15068,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/delirioux/makohai"
+      "site": "https://github.com/delirioux/makohai",
+      "card": "https://mutant.cloud/shots/makohai.png?v=88e351d3"
     },
     {
       "name": "MAKU",
@@ -15171,7 +15224,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/thecemeterygates/masif-fm1"
+      "site": "https://github.com/thecemeterygates/masif-fm1",
+      "card": "https://mutant.cloud/shots/masif.png?v=562ce9ff"
     },
     {
       "name": "MassInMyFM1",
@@ -15684,7 +15738,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keremimo/melodee"
+      "site": "https://github.com/keremimo/melodee",
+      "card": "https://mutant.cloud/shots/melodee.png?v=e3ab8a5d"
     },
     {
       "name": "melodee_custom",
@@ -15717,7 +15772,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/melodee"
+      "site": "https://github.com/genkigenki/melodee",
+      "card": "https://mutant.cloud/shots/melodee-smk-37.png?v=e3ab8a5d"
     },
     {
       "name": "Melodee (WaveLoop build)",
@@ -15733,7 +15789,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/ELI7VH/melodee"
+      "site": "https://github.com/ELI7VH/melodee",
+      "card": "https://mutant.cloud/shots/melodee-waveloop-build.png?v=7d5dffc3"
     },
     {
       "name": "melodrum-fm1",
@@ -16005,7 +16062,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/eldontyrellcorp/Mini-Vision"
+      "site": "https://github.com/eldontyrellcorp/Mini-Vision",
+      "card": "https://mutant.cloud/shots/mini-vision.png?v=7444d3a6"
     },
     {
       "name": "Mini-Tone",
@@ -16147,7 +16205,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/hirakos999/MODELAR"
+      "site": "https://github.com/hirakos999/MODELAR",
+      "card": "https://mutant.cloud/shots/modelar.png?v=59b247f1"
     },
     {
       "name": "MODFM",
@@ -16181,7 +16240,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/WiggisModular/Modular-1"
+      "site": "https://github.com/WiggisModular/Modular-1",
+      "card": "https://mutant.cloud/shots/modular-1.png?v=694a1ca3"
     },
     {
       "name": "modular-compagnon",
@@ -16232,7 +16292,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/bunglesociety/modular-one"
+      "site": "https://github.com/bunglesociety/modular-one",
+      "card": "https://mutant.cloud/shots/modular-one.png?v=e7940bd8"
     },
     {
       "name": "Modular Compagnon FM-1",
@@ -16388,7 +16449,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/markterm/monohull"
+      "site": "https://github.com/markterm/monohull",
+      "card": "https://mutant.cloud/shots/monohull.png?v=167c2674"
     },
     {
       "name": "MONSUN",
@@ -16541,7 +16603,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/slothpallas/mope-1"
+      "site": "https://github.com/slothpallas/mope-1",
+      "card": "https://mutant.cloud/shots/mope1.png?v=98557601"
     },
     {
       "name": "more chords!",
@@ -17022,7 +17085,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/FartyPants/fm1-nachtfahrt"
+      "site": "https://github.com/FartyPants/fm1-nachtfahrt",
+      "card": "https://mutant.cloud/shots/nachtfahrt.png?v=082a5257"
     },
     {
       "name": "NAIWAN 91",
@@ -17382,7 +17446,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/hericdk/nomanskyFM"
+      "site": "https://github.com/hericdk/nomanskyFM",
+      "card": "https://mutant.cloud/shots/nmsfm.png?v=d202abc7"
     },
     {
       "name": "noclip",
@@ -17606,7 +17671,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/catacombius/NoteSorcery"
+      "site": "https://github.com/catacombius/NoteSorcery",
+      "card": "https://mutant.cloud/shots/notesorcery.png?v=3937aa89"
     },
     {
       "name": "nrdlr",
@@ -17657,7 +17723,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/mhellar/numetal-skratchmaster-pro-fm1"
+      "site": "https://github.com/mhellar/numetal-skratchmaster-pro-fm1",
+      "card": "https://mutant.cloud/shots/numetal-skratchmaster-pro.png?v=cd30fe95"
     },
     {
       "name": "NYMA",
@@ -17979,7 +18046,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/gybe808-dotcom/FeluccaWavetableOdeathMod"
+      "site": "https://github.com/gybe808-dotcom/FeluccaWavetableOdeathMod",
+      "card": "https://mutant.cloud/shots/odeath-wave-1.png?v=f082e73c"
     },
     {
       "name": "OFFWORLD",
@@ -18169,7 +18237,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/LXXero/oplbox"
+      "site": "https://github.com/LXXero/oplbox",
+      "card": "https://mutant.cloud/shots/oplbox.png?v=fb408489"
     },
     {
       "name": "opn-1 (andrewrasta) (opn)",
@@ -18380,7 +18449,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/SeattleUser0/OrangeCat"
+      "site": "https://github.com/SeattleUser0/OrangeCat",
+      "card": "https://mutant.cloud/shots/orange-cat.png?v=d2026150"
     },
     {
       "name": "ORBIT",
@@ -19100,7 +19170,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/deamonSLINKY/PERF-1"
+      "site": "https://github.com/deamonSLINKY/PERF-1",
+      "card": "https://mutant.cloud/shots/perf1.png?v=97ea3e13"
     },
     {
       "name": "perilcrosser-fm1",
@@ -19273,7 +19344,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/TheShrimpBlimp/pigeon"
+      "site": "https://github.com/TheShrimpBlimp/pigeon",
+      "card": "https://mutant.cloud/shots/pigeon.png?v=acc6c609"
     },
     {
       "name": "pigeon (andrewrasta) (smk37)",
@@ -19639,7 +19711,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/charlesvestal/fm1-polly"
+      "site": "https://github.com/charlesvestal/fm1-polly",
+      "card": "https://mutant.cloud/shots/polly.png?v=4ece128d"
     },
     {
       "name": "Polly SMK-37 (polly-smk37)",
@@ -19656,7 +19729,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/fm1-polly"
+      "site": "https://github.com/genkigenki/fm1-polly",
+      "card": "https://mutant.cloud/shots/polly-smk-37.png?v=4ece128d"
     },
     {
       "name": "Polly SMK-37 (polly-smk37-elite)",
@@ -19673,7 +19747,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/fm1-polly"
+      "site": "https://github.com/genkigenki/fm1-polly",
+      "card": "https://mutant.cloud/shots/polly-smk-37.png?v=4ece128d"
     },
     {
       "name": "polly-smk37",
@@ -19880,7 +19955,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/hitosu/ptfm"
+      "site": "https://github.com/hitosu/ptfm",
+      "card": "https://mutant.cloud/shots/ptfm.png?v=f696b164"
     },
     {
       "name": "PULHRA",
@@ -20242,7 +20318,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/joshbartlettband-web/felucca-rainbow"
+      "site": "https://github.com/joshbartlettband-web/felucca-rainbow",
+      "card": "https://mutant.cloud/shots/rainbow.png?v=c5d99971"
     },
     {
       "name": "Rainbow Mode (mode)",
@@ -20259,7 +20336,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/joshbartlettband-web/felucca-rainbow"
+      "site": "https://github.com/joshbartlettband-web/felucca-rainbow",
+      "card": "https://mutant.cloud/shots/rainbow.png?v=c5d99971"
     },
     {
       "name": "RAINBOW37",
@@ -20395,7 +20473,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/adamcharleswilsonmusic-code/RAMBEAVER"
+      "site": "https://github.com/adamcharleswilsonmusic-code/RAMBEAVER",
+      "card": "https://mutant.cloud/shots/rambeaver.png?v=6bb3723e"
     },
     {
       "name": "RAND",
@@ -20546,7 +20625,8 @@
       "repo": null,
       "beta": false,
       "chip": "unknown",
-      "origin": "mutant"
+      "origin": "mutant",
+      "card": "https://mutant.cloud/shots/redacted.png?v=fee6a0db"
     },
     {
       "name": "redoutable",
@@ -20631,7 +20711,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/RemoteFM1"
+      "site": "https://github.com/Quixotic7/RemoteFM1",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "name": "RemoteFM1 (remote-usb)",
@@ -20648,7 +20729,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/RemoteFM1"
+      "site": "https://github.com/Quixotic7/RemoteFM1",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "name": "RemoteFM1 (remote-wifi)",
@@ -20665,7 +20747,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/RemoteFM1"
+      "site": "https://github.com/Quixotic7/RemoteFM1",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "name": "ReplicantFM1",
@@ -21209,7 +21292,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/devrvega/ROM-1"
+      "site": "https://github.com/devrvega/ROM-1",
+      "card": "https://mutant.cloud/shots/rom-1.png?v=f77d0dbb"
     },
     {
       "name": "Rooster BB-1 (rooster-bb1)",
@@ -21490,7 +21574,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/AndrewGG88/S1Vave"
+      "site": "https://github.com/AndrewGG88/S1Vave",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "name": "S1Vave (2.0.1-smk37-elite)",
@@ -21507,7 +21592,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/AndrewGG88/S1Vave"
+      "site": "https://github.com/AndrewGG88/S1Vave",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "name": "S1Vave-Banks (s1vave)",
@@ -21575,7 +21661,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/AndrewGG88/S1Vave"
+      "site": "https://github.com/AndrewGG88/S1Vave",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "name": "Saadet",
@@ -21592,7 +21679,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keremimo/saadet"
+      "site": "https://github.com/keremimo/saadet",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "name": "Saadet (smk37-elite)",
@@ -21609,7 +21697,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keremimo/saadet"
+      "site": "https://github.com/keremimo/saadet",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "name": "Saadet (smk37-pro)",
@@ -21626,7 +21715,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keremimo/saadet"
+      "site": "https://github.com/keremimo/saadet",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "name": "saki",
@@ -21918,7 +22008,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/deabrewcontato-code/Selva1"
+      "site": "https://github.com/deabrewcontato-code/Selva1",
+      "card": "https://mutant.cloud/shots/selva1.png?v=de976a7d"
     },
     {
       "name": "senpai-player",
@@ -22071,7 +22162,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/shineon"
+      "site": "https://github.com/zvenson/shineon",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "name": "Shine On (3.5.2-smk37-elite)",
@@ -22088,7 +22180,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/shineon"
+      "site": "https://github.com/zvenson/shineon",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "name": "Shine On",
@@ -22105,7 +22198,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/shineon"
+      "site": "https://github.com/zvenson/shineon",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "name": "Shine On (smk37)",
@@ -22122,7 +22216,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/shineon"
+      "site": "https://github.com/zvenson/shineon",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "name": "Shine On (smk37-elite)",
@@ -22139,7 +22234,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/zvenson/shineon"
+      "site": "https://github.com/zvenson/shineon",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "name": "Shorelines",
@@ -22272,7 +22368,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/putchdev/sid-1"
+      "site": "https://github.com/putchdev/sid-1",
+      "card": "https://mutant.cloud/shots/sid1.png?v=9bd3e4d1"
     },
     {
       "name": "SiDJ",
@@ -22344,7 +22441,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/delirioux/sill"
+      "site": "https://github.com/delirioux/sill",
+      "card": "https://mutant.cloud/shots/sill.png?v=b4367cca"
     },
     {
       "name": "Sillage",
@@ -22820,7 +22918,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/shaw-core/Sloop_ALG02"
+      "site": "https://github.com/shaw-core/Sloop_ALG02",
+      "card": "https://mutant.cloud/shots/sloop-alg.png?v=14f13574"
     },
     {
       "name": "Sloop-Chinese-Liquid-Metal",
@@ -23013,7 +23112,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/pbarilla/smileyface"
+      "site": "https://github.com/pbarilla/smileyface",
+      "card": "https://mutant.cloud/shots/smileyface.png?v=83bc038c"
     },
     {
       "name": "SMK-37 Pro Acidsound Mod",
@@ -23030,7 +23130,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/acidsound/smk37pro-acidsound-mod"
+      "site": "https://github.com/acidsound/smk37pro-acidsound-mod",
+      "card": "https://mutant.cloud/shots/smk-37-pro-acidsound-mod.png?v=61444626"
     },
     {
       "name": "SMK-37 Pro Custom Mod",
@@ -23047,7 +23148,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/amalahama/smk37-firmware-custom-mod"
+      "site": "https://github.com/amalahama/smk37-firmware-custom-mod",
+      "card": "https://mutant.cloud/shots/smk-37-pro-custom-mod.png?v=bb793d7f"
     },
     {
       "name": "Smk-37-pro-eclectic-evolving-firmware",
@@ -23081,7 +23183,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/kritonpc/smk37-pro-fl-port"
+      "site": "https://github.com/kritonpc/smk37-pro-fl-port",
+      "card": "https://mutant.cloud/shots/smk-37-pro-fl-studio-port.png?v=68d3173a"
     },
     {
       "name": "SMK-CTRL-Deck (arbi-midi-smk37-elite)",
@@ -23730,7 +23833,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949"
+      "site": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949",
+      "card": "https://mutant.cloud/shots/spampy.png?v=be468011"
     },
     {
       "name": "SPAMPY-0.0-r949 (spampy-smk37)",
@@ -23866,7 +23970,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/pjac1810/spellbox"
+      "site": "https://github.com/pjac1810/spellbox",
+      "card": "https://mutant.cloud/shots/spellbox.png?v=fbdb3019"
     },
     {
       "name": "spiderflute (rainbow-mode)",
@@ -23950,7 +24055,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Spiralfractalplugins/spiralfm1"
+      "site": "https://github.com/Spiralfractalplugins/spiralfm1",
+      "card": "https://mutant.cloud/shots/spiralfm1.png?v=84761fe9"
     },
     {
       "name": "SPLITMILK",
@@ -24203,7 +24309,8 @@
       "repo": null,
       "beta": false,
       "chip": "unknown",
-      "origin": "mutant"
+      "origin": "mutant",
+      "card": "https://mutant.cloud/shots/stock.png?v=762b5478"
     },
     {
       "name": "M-VAVE stock (SMK-37 Pro)",
@@ -24218,7 +24325,8 @@
       "repo": null,
       "beta": false,
       "chip": "unknown",
-      "origin": "mutant"
+      "origin": "mutant",
+      "card": "https://mutant.cloud/shots/stock.png?v=762b5478"
     },
     {
       "name": "StoryBox",
@@ -24519,7 +24627,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/michaeljsmalley/synthesthetic"
+      "site": "https://github.com/michaeljsmalley/synthesthetic",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "name": "Synthesthetic (0.3-smk37-elite)",
@@ -24539,7 +24648,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/michaeljsmalley/synthesthetic"
+      "site": "https://github.com/michaeljsmalley/synthesthetic",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "name": "Synthesthetic",
@@ -24559,7 +24669,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/michaeljsmalley/synthesthetic"
+      "site": "https://github.com/michaeljsmalley/synthesthetic",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "name": "SynthMaven",
@@ -24678,7 +24789,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/marksweiss/tastywaves"
+      "site": "https://github.com/marksweiss/tastywaves",
+      "card": "https://mutant.cloud/shots/tastywaves.png?v=56b861ac"
     },
     {
       "name": "tater-coralflower-8.0.1-fm1",
@@ -24987,7 +25099,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/AlexanderSeel/TheReFmB1rth"
+      "site": "https://github.com/AlexanderSeel/TheReFmB1rth",
+      "card": "https://mutant.cloud/shots/therefmb1rth.png?v=c71e8c58"
     },
     {
       "name": "TheTeypSuite",
@@ -25157,7 +25270,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/RahelPuest/tonic-fm1"
+      "site": "https://github.com/RahelPuest/tonic-fm1",
+      "card": "https://mutant.cloud/shots/tonic.png?v=6d7d5a54"
     },
     {
       "name": "Tonitor",
@@ -25174,7 +25288,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/nzimas/tonitor"
+      "site": "https://github.com/nzimas/tonitor",
+      "card": "https://mutant.cloud/shots/tonitor.png?v=153a285d"
     },
     {
       "name": "tonitor-smk37",
@@ -25259,7 +25374,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/Quixotic7/TransitFM1"
+      "site": "https://github.com/Quixotic7/TransitFM1",
+      "card": "https://mutant.cloud/shots/transitfm1.png?v=4943a346"
     },
     {
       "name": "TRAPSTATION OS",
@@ -25361,7 +25477,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi"
+      "site": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi",
+      "card": "https://mutant.cloud/shots/trumpagotchi.png?v=2cee612f"
     },
     {
       "name": "tugboat-fm1",
@@ -25585,7 +25702,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware"
+      "site": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware",
+      "card": "https://mutant.cloud/shots/unholy.png?v=260059c2"
     },
     {
       "name": "UniPorno",
@@ -26350,7 +26468,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/ELI7VH/Felucca"
+      "site": "https://github.com/ELI7VH/Felucca",
+      "card": "https://mutant.cloud/shots/waveloop.png?v=7d35d9f8"
     },
     {
       "name": "Wavers",
@@ -26435,7 +26554,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/winampFM"
+      "site": "https://github.com/genkigenki/winampFM",
+      "card": "https://mutant.cloud/shots/winampfm-smk-37.png?v=58979e99"
     },
     {
       "name": "winampFM SMK-37 (winamp-smk37-elite)",
@@ -26452,7 +26572,8 @@
       "beta": false,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/genkigenki/winampFM"
+      "site": "https://github.com/genkigenki/winampFM",
+      "card": "https://mutant.cloud/shots/winampfm-smk-37.png?v=58979e99"
     },
     {
       "name": "Windjammer",
@@ -26622,7 +26743,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keyboy250/fm1-x0x-acultur8"
+      "site": "https://github.com/keyboy250/fm1-x0x-acultur8",
+      "card": "https://mutant.cloud/shots/x0x-extended-edition.png?v=1889c0d6"
     },
     {
       "name": "X0X Extended Edition (x0x)",
@@ -26639,7 +26761,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/keyboy250/fm1-x0x-acultur8"
+      "site": "https://github.com/keyboy250/fm1-x0x-acultur8",
+      "card": "https://mutant.cloud/shots/x0x-extended-edition.png?v=1889c0d6"
     },
     {
       "name": "X0X SMK-37 (x0x-smk37)",
@@ -26868,7 +26991,8 @@
       "beta": true,
       "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/izumoe/yanfei"
+      "site": "https://github.com/izumoe/yanfei",
+      "card": "https://mutant.cloud/shots/yanfei.png?v=8e39a793"
     },
     {
       "name": "yanki-smk37-pro",

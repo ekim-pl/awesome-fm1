@@ -14,6 +14,7 @@ from jsonschema import ValidationError
 import catalog
 from aggregate_third_party import atomic_write
 from import_publishers import ASSET_HOSTS, fetch_publisher_page, utc_now
+from refresh_mutant_cloud import artwork_url
 import repository
 import shrub
 
@@ -91,6 +92,8 @@ def normalize(source, item):
         raise ValueError('Missing identity')
     if repo:
         row['site'] = 'https://github.com/' + repo
+    if source == 'mutant' and (card := artwork_url(item)):
+        row['card'] = card
     return row
 
 

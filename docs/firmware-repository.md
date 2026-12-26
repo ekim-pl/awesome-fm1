@@ -14,6 +14,8 @@ The [license notice](../LICENSE.md) separates original code under MIT from origi
 
 The [refresh workflow](../.github/workflows/third-party.yml) runs every eight hours. Each run fetches Mutant Cloud with `--fresh` and uses a 24-hour cache for The Firmware Hub, M-VAVE OPEN and discovery sources. The [legacy preset example](../config/app-source-presets.json) is independent of the Android app’s built-in sources.
 
+The Mutant Cloud index and its automatic imports in the main catalog expose thumbnail links as `card`. These URLs point to `https://mutant.cloud/shots/` and clients load the images directly from Mutant Cloud.
+
 ### Acknowledgments
 
 Thank you to the catalog maintainers and every firmware author who publishes releases and keeps project information up to date. Thank you to Julius Vitkauskas (jvitkauskas) and contributors for M-Flasher, the desktop flashing and backup tool, and m-bootloader, the community bootloader with recovery support. We are grateful to the FM-1 and SMK-37 community for testing firmware, reporting compatibility, documenting fixes and helping other musicians. [M-Flasher](https://github.com/jvitkauskas/m-flasher) · [m-bootloader](https://github.com/jvitkauskas/m-bootloader)

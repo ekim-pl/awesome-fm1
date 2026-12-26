@@ -38,6 +38,16 @@ class ImportTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     sources.verify(self.original)
 
+    def test_thumbnail_updates_reuse_package_verification(self):
+        card = 'https://mutant.cloud/shots/one.png?v=123'
+        inputs = {'mutant': [dict(self.row, card=card)]}
+        with patch.object(sources, 'verify') as verify:
+            rows, _ = sources.refresh(inputs, [self.original], set())
+            self.assertEqual(rows, [dict(self.original, card=card)])
+            rows, _ = sources.refresh({'mutant': [self.row]}, rows, set())
+            self.assertEqual(rows, [self.original])
+            verify.assert_not_called()
+
     def test_download_scope(self):
         for url in ['https://localhost/a.fwsc', 'http://thefirmwarehub.com/fw/a.fwsc',
                     'https://github.com/bob/one/releases/download/v2/a.fwsc',

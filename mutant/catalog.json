@@ -144,7 +144,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://delirioux.github.io/flyfish/"
+      "site": "https://delirioux.github.io/flyfish/",
+      "card": "https://mutant.cloud/shots/flyfish.png?v=bf13d01c"
     },
     {
       "pkg": "https://github.com/smememe/fm1-macropad-patch/releases/download/v2.1.0/FM-1-macropad-v2.1.0.fwsc",
@@ -604,7 +605,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://delirioux.github.io/makohai/"
+      "site": "https://delirioux.github.io/makohai/",
+      "card": "https://mutant.cloud/shots/makohai.png?v=88e351d3"
     },
     {
       "pkg": "https://github.com/delirioux/manta/releases/download/v1.3.1/manta-1.3.1-ed38ed0.fwsc",
@@ -937,7 +939,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://joshbartlettband-web.github.io/felucca-rainbow/"
+      "site": "https://joshbartlettband-web.github.io/felucca-rainbow/",
+      "card": "https://mutant.cloud/shots/rainbow.png?v=c5d99971"
     },
     {
       "pkg": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-23.1/rainbow-mode-23.1-de.fwsc",
@@ -955,7 +958,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://joshbartlettband-web.github.io/felucca-rainbow/"
+      "site": "https://joshbartlettband-web.github.io/felucca-rainbow/",
+      "card": "https://mutant.cloud/shots/rainbow.png?v=c5d99971"
     },
     {
       "pkg": "https://github.com/Rastapopolix/rinse/releases/download/dev/rinse.fwsc",
@@ -1386,7 +1390,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://stephencummins.github.io/fm1-aisling/"
+      "site": "https://stephencummins.github.io/fm1-aisling/",
+      "card": "https://mutant.cloud/shots/aisling.png?v=3a3cd6f2"
     },
     {
       "pkg": "https://github.com/jaak-stjaaques/Alea/releases/download/v0.0.4/alea-0.0.4-smk37-elite.fwsc",
@@ -2835,7 +2840,8 @@
       "chip": "new",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://delirioux.github.io/daurade/"
+      "site": "https://delirioux.github.io/daurade/",
+      "card": "https://mutant.cloud/shots/daurade.png?v=58594a73"
     },
     {
       "pkg": "https://github.com/echoe/argo_fm1/releases/download/v1.9.1/argo-1.9.1.fwsc",
@@ -2853,7 +2859,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://github.com/echoe/Felucca_8_patterns"
+      "site": "https://github.com/echoe/Felucca_8_patterns",
+      "card": "https://mutant.cloud/shots/felucca8.png?v=f082e73c"
     },
     {
       "pkg": "https://github.com/echoe/argo_fm1/releases/download/v1.9.1/argo-1.9.1.fwsc",
@@ -3513,7 +3520,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://delirioux.github.io/sill/"
+      "site": "https://delirioux.github.io/sill/",
+      "card": "https://mutant.cloud/shots/sill.png?v=b4367cca"
     },
     {
       "pkg": "https://github.com/JFUnna-Ruan/sloop3-smk37/releases/download/v3.4.4-smk37-2/Sloop3-Smk37.fwsc",
@@ -3891,7 +3899,8 @@
       ],
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/felucca.png?v=f75a4293"
     },
     {
       "pkg": "https://github.com/shan-sherif/fm-1-fmb-vocal/releases/download/v0.1.0/fmb-vocal-0.1.0.fwsc",
@@ -5877,7 +5886,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://keyboy250.github.io/fm1-x0x-acultur8/"
+      "site": "https://keyboy250.github.io/fm1-x0x-acultur8/",
+      "card": "https://mutant.cloud/shots/x0x-extended-edition.png?v=1889c0d6"
     },
     {
       "pkg": "https://github.com/keyboy250/fm1-x0x-acultur8/releases/download/v0.1.60-stoppedtrace/x0x-0.1.60-stoppedtrace.fwsc",
@@ -5895,7 +5905,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://keyboy250.github.io/fm1-x0x-acultur8/"
+      "site": "https://keyboy250.github.io/fm1-x0x-acultur8/",
+      "card": "https://mutant.cloud/shots/x0x-extended-edition.png?v=1889c0d6"
     },
     {
       "pkg": "https://github.com/ejtb76/aerial/releases/download/v0.3.1/aerial-0.3.1.fwsc",
@@ -6015,7 +6026,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://bonszaimusic.github.io/caravel/webapp/installer/"
+      "site": "https://bonszaimusic.github.io/caravel/webapp/installer/",
+      "card": "https://mutant.cloud/shots/caravel.png?v=e20573f3"
     },
     {
       "pkg": "https://github.com/slicetwo/Coracle/releases/download/v1.4.7/coracle-1.4.7.fwsc",
@@ -6718,7 +6730,8 @@
       "chip": "new",
       "beta": false,
       "lic": "MPL-2.0",
-      "site": "https://imijes.github.io/bass-something-2/"
+      "site": "https://imijes.github.io/bass-something-2/",
+      "card": "https://mutant.cloud/shots/bass-something-2.png?v=f42162b6"
     },
     {
       "pkg": "https://github.com/drophlex/DFD-ACID-ENGINE/releases/download/v1.8.2-da2-r15/DFD-ACID-ENGINE-FM1-1.8.2-da2.fwsc",
@@ -6958,7 +6971,8 @@
       "chip": "new",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://hitosu.github.io/ptfm/"
+      "site": "https://hitosu.github.io/ptfm/",
+      "card": "https://mutant.cloud/shots/ptfm.png?v=f696b164"
     },
     {
       "pkg": "https://github.com/drophlex/PULSAR/releases/download/fm1-v1.8.2-pz2-r4/PULSAR-FM1.fwsc",
@@ -8139,7 +8153,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/"
+      "site": "https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/",
+      "card": "https://mutant.cloud/shots/kwasub.png?v=b7f13f24"
     },
     {
       "pkg": "https://github.com/simple-lkuni/OSR-1/releases/download/v1.2.0/blop-1.2.0.fwsc",
@@ -8326,7 +8341,8 @@
       "kind": "chords",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/choralroot.png?v=0d9fc375"
     },
     {
       "pkg": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.47/choralroot-0.47.fwsc",
@@ -8343,7 +8359,8 @@
       "kind": "chords",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/choralroot.png?v=0d9fc375"
     },
     {
       "pkg": "https://github.com/perawoga2-coder/drumx/releases/download/v0.13-beta/drumx-0.13-beta.fwsc",
@@ -8858,7 +8875,8 @@
       "kind": "groove",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/demake-synth.png?v=897d6be6"
     },
     {
       "pkg": "https://github.com/aastaneh/deviant/releases/download/v0.6/deviant-0.6.fwsc",
@@ -9080,7 +9098,8 @@
       "kind": "synth",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/modular-one.png?v=e7940bd8"
     },
     {
       "pkg": "https://github.com/Tower0fSilence/NIMB-101/releases/download/v0.1.3/nimb-101-0.1.3.fwsc",
@@ -9285,7 +9304,8 @@
       ],
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/spampy.png?v=be468011"
     },
     {
       "pkg": "https://github.com/Spampy-Droid/SPAMPY-37/releases/download/r11.1/SPAMPY-37-ELITE-r11.1.fwsc",
@@ -12067,7 +12087,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://www.fbnfrtg.de/tools/fm1/drift/"
+      "site": "https://www.fbnfrtg.de/tools/fm1/drift/",
+      "card": "https://mutant.cloud/shots/drift.png?v=1954e090"
     },
     {
       "pkg": "https://github.com/MatejGyarfas/drone-fm1/releases/download/v1.1/drone.fwsc",
@@ -13874,7 +13895,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/kitten.png?v=65fab592"
     },
     {
       "pkg": "https://github.com/zrm111ll/midnight-club/releases/download/v1.1/midnight-club-1.1.fwsc",
@@ -14128,7 +14150,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://polarpatch.github.io/Arctic-scream-FM-1/"
+      "site": "https://polarpatch.github.io/Arctic-scream-FM-1/",
+      "card": "https://mutant.cloud/shots/arctic.png?v=c84d0503"
     },
     {
       "pkg": "https://github.com/crystalin/fm1choirs/releases/download/v0.1.0/choir1-0.1.0.fwsc",
@@ -14696,7 +14719,8 @@
       "kind": "other",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "pkg": "https://github.com/Quixotic7/RemoteFM1/releases/download/v0.4.1/remote-usb-0.4.1.fwsc",
@@ -14713,7 +14737,8 @@
       "kind": "other",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "pkg": "https://github.com/Quixotic7/RemoteFM1/releases/download/v0.4.1/remote-wifi-0.4.1.fwsc",
@@ -14730,7 +14755,8 @@
       "kind": "other",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/remotefm1.png?v=3dba05ff"
     },
     {
       "pkg": "https://github.com/hacha/rhinotiger/releases/download/v1.3/rhinotiger-1.3.fwsc",
@@ -16362,7 +16388,8 @@
       "chip": "new",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://keremimo.github.io/melodee/"
+      "site": "https://keremimo.github.io/melodee/",
+      "card": "https://mutant.cloud/shots/orange-cat.png?v=d2026150"
     },
     {
       "pkg": "https://github.com/XWAVEart/orrery-fm1/releases/download/v17/orrery-v17.fwsc",
@@ -16937,7 +16964,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://charlesvestal.github.io/fm1-polly/"
+      "site": "https://charlesvestal.github.io/fm1-polly/",
+      "card": "https://mutant.cloud/shots/polly.png?v=4ece128d"
     },
     {
       "pkg": "https://github.com/charlesvestal/fm1-ripple/releases/download/v0.6.2/ripple-0.6.2.fwsc",
@@ -17173,7 +17201,8 @@
       "chip": "new",
       "beta": false,
       "lic": "MPL-2.0",
-      "site": "https://keremimo.github.io/saadet/"
+      "site": "https://keremimo.github.io/saadet/",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "pkg": "https://github.com/keremimo/saadet/releases/download/v1.1.0/saadet-smk37-elite-1.1.0.fwsc",
@@ -17190,7 +17219,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "MPL-2.0",
-      "site": "https://keremimo.github.io/saadet/"
+      "site": "https://keremimo.github.io/saadet/",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "pkg": "https://github.com/keremimo/saadet/releases/download/v1.1.0/saadet-smk37-pro-1.1.0.fwsc",
@@ -17207,7 +17237,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "MPL-2.0",
-      "site": "https://keremimo.github.io/saadet/"
+      "site": "https://keremimo.github.io/saadet/",
+      "card": "https://mutant.cloud/shots/saadet.png?v=371c0959"
     },
     {
       "pkg": "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc",
@@ -17635,7 +17666,8 @@
       "date": "2026-11-27",
       "kind": "synth",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "pkg": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-3.5.2-smk37.fwsc",
@@ -17651,7 +17683,8 @@
       "date": "2026-11-27",
       "kind": "synth",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "pkg": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-3.5.2.fwsc",
@@ -17668,7 +17701,8 @@
       "kind": "synth",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "pkg": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-smk37-elite.fwsc",
@@ -17684,7 +17718,8 @@
       "date": "2026-11-27",
       "kind": "synth",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "pkg": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-smk37.fwsc",
@@ -17700,7 +17735,8 @@
       "date": "2026-11-27",
       "kind": "synth",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/shineon.png?v=b995ffb5"
     },
     {
       "pkg": "https://github.com/zvenson/dxsloop/releases/download/v4.0.2/felucca-4.0.2.fwsc",
@@ -17774,7 +17810,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://sikkenworks.github.io/B1-Drawbar-Organ/"
+      "site": "https://sikkenworks.github.io/B1-Drawbar-Organ/",
+      "card": "https://mutant.cloud/shots/b1-drawbar-organ.png?v=4b4e534d"
     },
     {
       "pkg": "https://github.com/SikkenWorks/BEETLE/releases/download/V1.90.0/BEETLE-V1.9.fwsc",
@@ -18399,7 +18436,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://deamonslinky.github.io/PERF-1/"
+      "site": "https://deamonslinky.github.io/PERF-1/",
+      "card": "https://mutant.cloud/shots/perf1.png?v=97ea3e13"
     },
     {
       "pkg": "https://github.com/fwembu/rootsystem/releases/download/test-build/rootsystem.fwsc",
@@ -18578,7 +18616,8 @@
       ],
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/melodee.png?v=e3ab8a5d"
     },
     {
       "pkg": "https://github.com/bunglesociety/modular-compagnon/releases/download/compagnon-v1.0/modular-compagnon-1.0.fwsc",
@@ -18764,7 +18803,8 @@
       "kind": "synth",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/bytemania.png?v=0e662bd4"
     },
     {
       "pkg": "https://github.com/RainViert/clipper-fm1-RAIN/releases/download/v1.3-rain5/felucca-1.3-rain5.fwsc",
@@ -19176,7 +19216,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/bop-1.png?v=6c92d082"
     },
     {
       "pkg": "https://github.com/devrvega/CRT-4/releases/download/v1.0.0/crt4-1.0.0.fwsc",
@@ -19348,7 +19389,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/rom-1.png?v=f77d0dbb"
     },
     {
       "pkg": "https://github.com/devrvega/SEQ-4/releases/download/v1.0.0/seq4-1.0.0.fwsc",
@@ -19574,7 +19616,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0-only",
-      "site": "https://slothpallas.github.io/mope-1/"
+      "site": "https://slothpallas.github.io/mope-1/",
+      "card": "https://mutant.cloud/shots/mope1.png?v=98557601"
     },
     {
       "pkg": "https://github.com/Mr-Roboto/nauclerus/releases/download/v1.1.0/nauclerus-1.1.0.fwsc",
@@ -19679,7 +19722,8 @@
       ],
       "chip": "old",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/delrio.png?v=0ec17fc2"
     },
     {
       "pkg": "https://github.com/shan-sherif/fm-1-midi-mania/releases/download/v0.9.4/midi-mania-0.9.4.fwsc",
@@ -21005,7 +21049,8 @@
       "kind": "groove",
       "chip": "new",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/fizz.png?v=a204318d"
     },
     {
       "pkg": "https://github.com/Quixotic7/FIZZ/releases/download/v0.13.0/fizz-usb-0.13.0.fwsc",
@@ -21022,7 +21067,8 @@
       "kind": "groove",
       "chip": "new",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/fizz.png?v=a204318d"
     },
     {
       "pkg": "https://github.com/jsmith13/fm_lab/releases/download/v1.4.0/fmlab-1.4.0.fwsc",
@@ -21279,7 +21325,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://fartypants.github.io/fm1-nachtfahrt/"
+      "site": "https://fartypants.github.io/fm1-nachtfahrt/",
+      "card": "https://mutant.cloud/shots/nachtfahrt.png?v=082a5257"
     },
     {
       "pkg": "https://github.com/fenderberg/fm1-nc-companion/releases/download/v0.7/ncc-0.7.fwsc",
@@ -21523,7 +21570,8 @@
       "kind": "synth",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/fm106.png?v=ec0a563d"
     },
     {
       "pkg": "https://github.com/wouwou-dis/fm1-loom/releases/download/paper-1.0/loom-1.0-paper.fwsc",
@@ -21646,7 +21694,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://ihavenocluewhatimdoing.com/smileyface/guide/"
+      "site": "https://ihavenocluewhatimdoing.com/smileyface/guide/",
+      "card": "https://mutant.cloud/shots/smileyface.png?v=83bc038c"
     },
     {
       "pkg": "https://github.com/alwaro777/stack-fm1/releases/download/v0.1-beta/stack-0.1-beta.fwsc",
@@ -21888,7 +21937,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://andrewgg.one/s1vave/"
+      "site": "https://andrewgg.one/s1vave/",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "pkg": "https://github.com/AndrewGG88/S1Vave/releases/download/v2.0.1/s1vave-2.0.1-smk37.fwsc",
@@ -21905,7 +21955,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://andrewgg.one/s1vave/"
+      "site": "https://andrewgg.one/s1vave/",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "pkg": "https://github.com/AndrewGG88/S1Vave/releases/download/v2.0.1/s1vave-2.0.1.fwsc",
@@ -21923,7 +21974,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://andrewgg.one/s1vave/"
+      "site": "https://andrewgg.one/s1vave/",
+      "card": "https://mutant.cloud/shots/s1vave.png?v=1864009c"
     },
     {
       "pkg": "https://github.com/putchdev/sid-1/releases/download/v1.0.1/sid1-1.0.1.fwsc",
@@ -21940,7 +21992,8 @@
       "kind": "synth",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/sid1.png?v=9bd3e4d1"
     },
     {
       "pkg": "https://github.com/hvemnd/signal-garden/releases/download/dev/signal-garden-dev.fwsc",
@@ -22009,7 +22062,8 @@
       "chip": "old",
       "beta": false,
       "lic": "MPL-2.0",
-      "site": "https://rahelpuest.github.io/tonic-fm1/"
+      "site": "https://rahelpuest.github.io/tonic-fm1/",
+      "card": "https://mutant.cloud/shots/tonic.png?v=6d7d5a54"
     },
     {
       "pkg": "https://github.com/galfaroth/veffbox/releases/download/v0.11.0/veffbox-0.11.0.fwsc",
@@ -22352,7 +22406,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/rambeaver.png?v=6bb3723e"
     },
     {
       "pkg": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/releases/download/v1.0.1/trumpagotchi.fwsc",
@@ -22369,7 +22424,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/trumpagotchi.png?v=2cee612f"
     },
     {
       "pkg": "https://github.com/dzwerg/analogBEAST/releases/download/v1.1/analogBEAST-v1.1.fwsc",
@@ -22938,7 +22994,8 @@
       "chip": "new",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://guizmoh.github.io/Kawa-Tracker-Fm1/"
+      "site": "https://guizmoh.github.io/Kawa-Tracker-Fm1/",
+      "card": "https://mutant.cloud/shots/kawa.png?v=e780fae8"
     },
     {
       "pkg": "https://github.com/superposition/91/releases/download/v0.1.0/naiwan91-0.1.0.fwsc",
@@ -23432,7 +23489,8 @@
       "kind": "other",
       "chip": "old",
       "beta": true,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/fm1-radio.png?v=6db5677a"
     },
     {
       "pkg": "https://github.com/fwembu/groundkeeper/releases/download/test-build/groundkeeper.fwsc",
@@ -23914,7 +23972,8 @@
       "kind": "groove",
       "chip": "new",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/luogu.png?v=eb997958"
     },
     {
       "pkg": "https://github.com/Reytian/fm1-min1/releases/download/v0.2.2/min-0.2.2.fwsc",
@@ -23949,7 +24008,8 @@
       "kind": "other",
       "chip": "new",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/transitfm1.png?v=4943a346"
     },
     {
       "pkg": "https://github.com/seajaysec/386-DX-FM1-KaraokeBot/releases/download/v2.0/386dx-2.0.fwsc",
@@ -24091,7 +24151,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/dungeontracker.png?v=1dfe8d2f"
     },
     {
       "pkg": "https://github.com/CaspiusLabs/Emerald-YM/releases/download/v1.0.12/emerald-ym-1.0.12.fwsc",
@@ -24108,7 +24169,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/emerald-ym.png?v=cd8a36a7"
     },
     {
       "pkg": "https://github.com/ttreu/fm1-glider/releases/download/v0.5.0-beta/FM1-GLIDER.fwsc",
@@ -24595,7 +24657,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://hericdk.github.io/nomanskyFM/"
+      "site": "https://hericdk.github.io/nomanskyFM/",
+      "card": "https://mutant.cloud/shots/nmsfm.png?v=d202abc7"
     },
     {
       "pkg": "https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/releases/download/v0.5.2-beta/RED-MASS-VAMPIRE-OS-v0.5.2-beta-FM1.fwsc",
@@ -24662,7 +24725,8 @@
       "kind": "other",
       "chip": "new",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/fm1-base.png?v=038823b1"
     },
     {
       "pkg": "https://github.com/Maggismo/fm1-gator/releases/download/v1.2/gator-1.2.fwsc",
@@ -24835,7 +24899,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://mhellar.github.io/numetal-skratchmaster-pro-fm1/"
+      "site": "https://mhellar.github.io/numetal-skratchmaster-pro-fm1/",
+      "card": "https://mutant.cloud/shots/numetal-skratchmaster-pro.png?v=cd30fe95"
     },
     {
       "pkg": "https://kartun83.github.io/oscuro-firmware/downloads/releases/0.84/viroid-ti-rack/oscuro-0.84.9-test-viroid_ti.fwsc",
@@ -25005,7 +25070,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://nzimas.github.io/tonitor/"
+      "site": "https://nzimas.github.io/tonitor/",
+      "card": "https://mutant.cloud/shots/tonitor.png?v=153a285d"
     },
     {
       "pkg": "https://github.com/genkigenki/fm1-amb/releases/download/smk37-v1.1/amb-smk37.fwsc",
@@ -25309,7 +25375,8 @@
       "date": "2026-10-13",
       "kind": "chords",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/polly-smk-37.png?v=4ece128d"
     },
     {
       "pkg": "https://github.com/genkigenki/fm1-polly/releases/download/smk37-v0.4.1/polly-smk37.fwsc",
@@ -25325,7 +25392,8 @@
       "date": "2026-10-13",
       "kind": "chords",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/polly-smk-37.png?v=4ece128d"
     },
     {
       "pkg": "https://github.com/obbymaul-mp3/SKYLYNNE/releases/download/v0.10.0/skylynne-0.10.0.fwsc",
@@ -25394,7 +25462,8 @@
       ],
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://michaeljsmalley.github.io/synthesthetic/"
+      "site": "https://michaeljsmalley.github.io/synthesthetic/",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "pkg": "https://github.com/michaeljsmalley/synthesthetic/releases/download/v0.3-beta/synthesthetic-0.3-smk37-elite.fwsc",
@@ -25414,7 +25483,8 @@
       ],
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://michaeljsmalley.github.io/synthesthetic/"
+      "site": "https://michaeljsmalley.github.io/synthesthetic/",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "pkg": "https://github.com/michaeljsmalley/synthesthetic/releases/download/v0.3-beta/synthesthetic-0.3.fwsc",
@@ -25435,7 +25505,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://michaeljsmalley.github.io/synthesthetic/"
+      "site": "https://michaeljsmalley.github.io/synthesthetic/",
+      "card": "https://mutant.cloud/shots/synthesthetic.png?v=487afdee"
     },
     {
       "pkg": "https://github.com/genkigenki/fm1-x0x/releases/download/smk37-v0.2/x0x-smk37-0.2-elite.fwsc",
@@ -25484,7 +25555,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/j6.png?v=8fb9736f"
     },
     {
       "pkg": "https://github.com/BunnyOrchard/jam-playground/releases/download/v1.2.0/amb-1.2.0.fwsc",
@@ -25501,7 +25573,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/jam.png?v=0c6f2cfc"
     },
     {
       "pkg": "https://raw.githubusercontent.com/JoshCowley/MODFM/0ef8310bcb9239b97102eb8044b2ba987b6ae3a1/prebuilt/fm1-rack-1.7.0-rack2.fwsc",
@@ -25535,7 +25608,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/oplbox.png?v=fb408489"
     },
     {
       "pkg": "https://github.com/thomasgregorymarsden-code/Felucca-opx/releases/download/v0.2.0/opx-solo-0.2.0.fwsc",
@@ -25596,7 +25670,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://theshrimpblimp.com/pigeon/"
+      "site": "https://theshrimpblimp.com/pigeon/",
+      "card": "https://mutant.cloud/shots/pigeon.png?v=acc6c609"
     },
     {
       "pkg": "https://github.com/wave00066/smk37-HYP1/releases/download/smk37-v1.6.0/hyp1-smk37-elite-1.6.0.fwsc",
@@ -25732,7 +25807,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://pjac1810.github.io/spellbox/"
+      "site": "https://pjac1810.github.io/spellbox/",
+      "card": "https://mutant.cloud/shots/spellbox.png?v=fbdb3019"
     },
     {
       "pkg": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware/releases/download/v0.2.3/unholyunion-permutation-0.2.3.fwsc",
@@ -25750,7 +25826,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://actuallysparky.github.io/FM-1-Unholy-Union-generative-drone-firmware/"
+      "site": "https://actuallysparky.github.io/FM-1-Unholy-Union-generative-drone-firmware/",
+      "card": "https://mutant.cloud/shots/unholy.png?v=260059c2"
     },
     {
       "pkg": "https://github.com/jiripisa/fm1-berlinan/releases/download/v0.5.1/berlinan-0.5.1.fwsc",
@@ -25768,7 +25845,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-2.0-or-later",
-      "site": "https://jiripisa.github.io/fm1-berlinan/"
+      "site": "https://jiripisa.github.io/fm1-berlinan/",
+      "card": "https://mutant.cloud/shots/berlinan.png?v=99769cf4"
     },
     {
       "pkg": "https://github.com/galfaroth/mnm1/releases/download/v1.0.1/mnm1-1.0.1.fwsc",
@@ -25894,7 +25972,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://stoogs.github.io/guitchordi/manual/"
+      "site": "https://stoogs.github.io/guitchordi/manual/",
+      "card": "https://mutant.cloud/shots/guitchordi.png?v=abf7ebd8"
     },
     {
       "pkg": "https://melodee.fm1.waveloop.app/firmware/melodee-1.4.1.fwsc",
@@ -25911,7 +25990,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://keremimo.github.io/melodee/"
+      "site": "https://keremimo.github.io/melodee/",
+      "card": "https://mutant.cloud/shots/melodee-waveloop-build.png?v=7d5dffc3"
     },
     {
       "pkg": "https://github.com/eldontyrellcorp/Mini-Tone/releases/download/minitone-1.0.5/minitone-1.0.5.fwsc",
@@ -25948,7 +26028,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/mini-vision.png?v=7444d3a6"
     },
     {
       "pkg": "https://github.com/markterm/monohull/releases/download/v0.2.0/monohull.fwsc",
@@ -25965,7 +26046,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/monohull.png?v=167c2674"
     },
     {
       "pkg": "https://github.com/fvalente/GammaWave-FM1/releases/download/v1.2.1-GW/felucca-1.2.1-GW.fwsc",
@@ -26004,7 +26086,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://marksweiss.github.io/tastywaves/"
+      "site": "https://marksweiss.github.io/tastywaves/",
+      "card": "https://mutant.cloud/shots/tastywaves.png?v=56b861ac"
     },
     {
       "pkg": "https://github.com/ELI7VH/Felucca/releases/download/1.0.5.2-midi23/felucca-1.0.5.2-midi23.fwsc",
@@ -26022,7 +26105,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://eli7vh.github.io/Felucca/mod/"
+      "site": "https://eli7vh.github.io/Felucca/mod/",
+      "card": "https://mutant.cloud/shots/waveloop.png?v=7d35d9f8"
     },
     {
       "pkg": "https://raw.githubusercontent.com/unclewayback/coracle/76a50d4368bba8d29d74c9cd0be455e9e4589545/releases/coracle-cos3v3-first-device.fwsc",
@@ -26055,7 +26139,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/felucca-w33tsnx.png?v=0c4204c5"
     },
     {
       "pkg": "https://github.com/basicshift/fm1-tamisyth/releases/download/pet-v0.8/dinghy-0.8.fwsc",
@@ -26110,7 +26195,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://thecemeterygates.github.io/masif-fm1/"
+      "site": "https://thecemeterygates.github.io/masif-fm1/",
+      "card": "https://mutant.cloud/shots/masif.png?v=562ce9ff"
     },
     {
       "pkg": "https://raw.githubusercontent.com/WiggisModular/tessera-moar/27d8fa46e28cf196063eb1c2d3bcce44dbcde89e/docs/firmware/tessera-2.1.fwsc",
@@ -26196,7 +26282,8 @@
       "kind": "other",
       "chip": "old",
       "beta": true,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/bongo-cat-studio.png?v=e4480599"
     },
     {
       "pkg": "https://github.com/chmess/fm1-keyboard-academy/releases/download/v0.1.2/FM1_KEYBOARD_ACADEMY_V04.fwsc",
@@ -26212,7 +26299,8 @@
       "date": "2026-10-24",
       "kind": "other",
       "chip": "any",
-      "beta": true
+      "beta": true,
+      "card": "https://mutant.cloud/shots/fm1-keyboard-academy.png?v=53aed16f"
     },
     {
       "pkg": "https://github.com/curist/fm1-clk320-probe/releases/download/v0.1/x0x-1.0.6-probe-320.fwsc",
@@ -26450,7 +26538,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/brutal-fm.png?v=e78effeb"
     },
     {
       "pkg": "https://davidozz0.github.io/clipper-smk/firmware/clipper-1.1-smk37.fwsc",
@@ -26466,7 +26555,8 @@
       "kind": "synth",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://isod89.github.io/clipper-fm1/webapp/installer/"
+      "site": "https://isod89.github.io/clipper-fm1/webapp/installer/",
+      "card": "https://mutant.cloud/shots/clipper-smk.png?v=7daaf177"
     },
     {
       "pkg": "https://github.com/twochannels/CS-1/releases/download/v0.3.2/cs1-0.3.2.fwsc",
@@ -26484,7 +26574,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://twochannels.github.io/CS-1/"
+      "site": "https://twochannels.github.io/CS-1/",
+      "card": "https://mutant.cloud/shots/cs1.png?v=65f44829"
     },
     {
       "pkg": "https://github.com/jrdntnnr/DAKHMEH-FM-1/releases/download/v0.5.4/dakhmeh-0.5.4.fwsc",
@@ -26535,7 +26626,8 @@
       "kind": "groove",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://keremimo.github.io/melodee/"
+      "site": "https://keremimo.github.io/melodee/",
+      "card": "https://mutant.cloud/shots/melodee-smk-37.png?v=e3ab8a5d"
     },
     {
       "pkg": "https://github.com/hirakos999/MODELAR/releases/download/v0.3/modelar-0.3.fwsc",
@@ -26552,7 +26644,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "MPL-2.0"
+      "lic": "MPL-2.0",
+      "card": "https://mutant.cloud/shots/modelar.png?v=59b247f1"
     },
     {
       "pkg": "https://i-am-maxpower.github.io/drift-fm1/firmware/drift-0.1.1.fwsc",
@@ -26568,7 +26661,8 @@
       "kind": "chords",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/drift-i-am-maxpower.png?v=04845985"
     },
     {
       "pkg": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/voicemail-0.1.fwsc",
@@ -26585,7 +26679,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "pkg": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/halflight-0.1.fwsc",
@@ -26602,7 +26697,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "pkg": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/midnight-0.1.fwsc",
@@ -26619,7 +26715,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "pkg": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/worntape-0.1.fwsc",
@@ -26636,7 +26733,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "pkg": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/untrue-0.1.fwsc",
@@ -26653,7 +26751,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/haunted-fm1.png?v=95a518e6"
     },
     {
       "pkg": "https://github.com/benbadio/hera-fm1/releases/download/v1.1/hera-1.1.fwsc",
@@ -26689,7 +26788,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "Apache-2.0",
-      "site": "https://www.m-vave.com/"
+      "site": "https://www.m-vave.com/",
+      "card": "https://mutant.cloud/shots/stock.png?v=762b5478"
     },
     {
       "pkg": "https://yms-file-store.oss-cn-hongkong.aliyuncs.com/software/firmware/SMK-37Elite/SMK-37%20Elite_016.fwsc",
@@ -26704,7 +26804,8 @@
       "kind": "synth",
       "beta": false,
       "lic": "Apache-2.0",
-      "site": "https://www.m-vave.com/"
+      "site": "https://www.m-vave.com/",
+      "card": "https://mutant.cloud/shots/stock.png?v=762b5478"
     },
     {
       "pkg": "https://github.com/WiggisModular/Modular-1/releases/download/v1.0.3/modular-1.fwsc",
@@ -26722,7 +26823,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://wiggismodular.github.io/Modular-1/"
+      "site": "https://wiggismodular.github.io/Modular-1/",
+      "card": "https://mutant.cloud/shots/modular-1.png?v=694a1ca3"
     },
     {
       "pkg": "https://rosen-wav.github.io/more-chords-M-VAVE-FM-1-Custom-Firmware/site/firmware/more-chords-v61-410d52b2500d.fwsc",
@@ -26778,7 +26880,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/spiralfm1.png?v=84761fe9"
     },
     {
       "pkg": "https://izumoe.github.io/yanfei/firmware/yanfei-v1.6.1-y13.fwsc",
@@ -26798,7 +26901,8 @@
       "chip": "old",
       "beta": true,
       "lic": "GPL-3.0",
-      "site": "https://izumoe.github.io/yanfei/"
+      "site": "https://izumoe.github.io/yanfei/",
+      "card": "https://mutant.cloud/shots/yanfei.png?v=8e39a793"
     },
     {
       "pkg": "https://github.com/aceyprime/zen-1/releases/download/v1.2/zen-1-1.2.fwsc",
@@ -26833,7 +26937,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/ambwave.png?v=e2e68969"
     },
     {
       "pkg": "https://github.com/kpalaniuk/gnomad-firmware/releases/download/v1.0.0-r12/gnomad-v1-115e11e.fwsc",
@@ -26923,7 +27028,8 @@
       "kind": "groove",
       "chip": "old",
       "beta": true,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/notesorcery.png?v=3937aa89"
     },
     {
       "pkg": "https://gybe808-dotcom.github.io/FeluccaWavetableOdeathMod/firmware/felucca.fwsc",
@@ -26938,7 +27044,8 @@
       "version": "latest",
       "kind": "synth",
       "chip": "old",
-      "beta": true
+      "beta": true,
+      "card": "https://mutant.cloud/shots/odeath-wave-1.png?v=f082e73c"
     },
     {
       "pkg": "https://github.com/Kenneth-Rakentine/Ravel-FM1/releases/download/v0.3.1/Ravel-FM1.fwsc",
@@ -27040,7 +27147,8 @@
       "kind": "synth",
       "chip": "any",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/fm-plaits.png?v=decb4c7b"
     },
     {
       "pkg": "https://github.com/okumurari2/maku/releases/download/maku-v1.0/maku-1.0.fwsc",
@@ -27076,7 +27184,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://bunker-evolved.sugarypixie10.chatgpt.site/"
+      "site": "https://bunker-evolved.sugarypixie10.chatgpt.site/",
+      "card": "https://mutant.cloud/shots/bunker.png?v=2d1267f4"
     },
     {
       "pkg": "https://github.com/kidbee85-beep/cut-a-dor-release/releases/download/v1.2.1/Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
@@ -27097,7 +27206,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://cut-a-dor.sugarypixie10.chatgpt.site/"
+      "site": "https://cut-a-dor.sugarypixie10.chatgpt.site/",
+      "card": "https://mutant.cloud/shots/cutador.png?v=ea7ca561"
     },
     {
       "pkg": "https://cotrino.github.io/fm1-betis-mode/FM1_BETIS_MODE.fwsc",
@@ -27113,7 +27223,8 @@
       "kind": "groove",
       "chip": "any",
       "beta": true,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/fm1-betis-mode.png?v=cd415966"
     },
     {
       "pkg": "https://github.com/dzwerg/Golana-DZ/releases/download/v0.2.2-beta1/felucca-0.2.2-beta1.fwsc",
@@ -27133,7 +27244,8 @@
       ],
       "chip": "old",
       "beta": true,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/golanadz.png?v=6a7fff4f"
     },
     {
       "pkg": "https://github.com/WillCMcC/kidboy-firmware/releases/download/v0.1/kidboy-2e400c2.fwsc",
@@ -27150,7 +27262,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/kidboy.png?v=71adba4e"
     },
     {
       "pkg": "https://jrdntnnr.github.io/sardab/firmware/felucca-sardab-2.3-persian-splash-preview.fwsc",
@@ -27185,7 +27298,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/selva1.png?v=de976a7d"
     },
     {
       "pkg": "https://github.com/Mr-Roboto/fm1-x0x-rmx/releases/download/v1.1.0/x0x-1.1.0.fwsc",
@@ -27235,7 +27349,8 @@
       "version": "latest",
       "kind": "synth",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/fmel-1-smk-37.png?v=3d1f518b"
     },
     {
       "pkg": "https://github.com/npi3pak/fm1-gator/releases/download/v0.6/gator-0.6.fwsc",
@@ -27406,7 +27521,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/amb-1-evolved.png?v=abb2b646"
     },
     {
       "pkg": "https://github.com/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware/releases/download/v1.5.2/emb.fwsc",
@@ -27456,7 +27572,8 @@
       "kind": "synth",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/fm1-p6.png?v=30544317"
     },
     {
       "pkg": "https://github.com/zednaked/jangada/releases/download/v1.0.1/jangada-1.0.1.fwsc",
@@ -27492,7 +27609,8 @@
       "date": "2026-10-16",
       "kind": "groove",
       "chip": "old",
-      "beta": true
+      "beta": true,
+      "card": "https://mutant.cloud/shots/therefmb1rth.png?v=c71e8c58"
     },
     {
       "pkg": "https://github.com/genkigenki/Felucca/releases/download/ghoulbox-smk37-v2.1/ghoulbox-smk37-2.1-elite.fwsc",
@@ -27576,7 +27694,8 @@
       "date": "2026-10-15",
       "kind": "other",
       "beta": true,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/smk-37-pro-fl-studio-port.png?v=68d3173a"
     },
     {
       "pkg": "https://github.com/spinkham/Felucca/releases/download/v1.0.3-div0fix/felucca-1.0.3-div0fix.fwsc",
@@ -27662,7 +27781,8 @@
       "kind": "chords",
       "chip": "old",
       "beta": true,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/choralroot-j-6.png?v=2c41be3f"
     },
     {
       "pkg": "https://github.com/genkigenki/FoMni37/releases/download/v0.1/fomni37-0.1.fwsc",
@@ -27793,7 +27913,8 @@
       "version": "15-s1c6-reset-signature-isolation",
       "date": "2026-08-14",
       "kind": "other",
-      "beta": true
+      "beta": true,
+      "card": "https://mutant.cloud/shots/smk-37-pro-acidsound-mod.png?v=61444626"
     },
     {
       "pkg": "https://github.com/genkigenki/Snoop37/releases/download/v2.6/snoop37-2.6-elite.fwsc",
@@ -27842,7 +27963,8 @@
       "kind": "groove",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://hericdk.github.io/winampFM/"
+      "site": "https://hericdk.github.io/winampFM/",
+      "card": "https://mutant.cloud/shots/winampfm-smk-37.png?v=58979e99"
     },
     {
       "pkg": "https://github.com/genkigenki/winampFM/releases/download/smk37-v0.1/winamp-smk37.fwsc",
@@ -27859,7 +27981,8 @@
       "kind": "groove",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://hericdk.github.io/winampFM/"
+      "site": "https://hericdk.github.io/winampFM/",
+      "card": "https://mutant.cloud/shots/winampfm-smk-37.png?v=58979e99"
     },
     {
       "pkg": "https://github.com/genkigenki/X0X37/releases/download/v0.1/x0x37-0.1.fwsc",
@@ -27928,7 +28051,8 @@
       "chip": "old",
       "beta": false,
       "lic": "GPL-3.0",
-      "site": "https://fm1-redacted-installer.xrhetor.chatgpt.site/"
+      "site": "https://fm1-redacted-installer.xrhetor.chatgpt.site/",
+      "card": "https://mutant.cloud/shots/redacted.png?v=fee6a0db"
     },
     {
       "pkg": "https://briwil.github.io/Felucca/firmware/felucca-dev-44abc09.fwsc",
@@ -28018,7 +28142,8 @@
       "kind": "other",
       "chip": "old",
       "beta": false,
-      "lic": "GPL-2.0"
+      "lic": "GPL-2.0",
+      "card": "https://mutant.cloud/shots/fm1-doom.png?v=11571931"
     },
     {
       "pkg": "https://shaw-core.github.io/Sloop_ALG02/firmware/sloop-ALG05-TEST.fwsc",
@@ -28037,7 +28162,8 @@
       ],
       "chip": "old",
       "beta": false,
-      "lic": "GPL-3.0"
+      "lic": "GPL-3.0",
+      "card": "https://mutant.cloud/shots/sloop-alg.png?v=14f13574"
     },
     {
       "pkg": "https://github.com/amalahama/smk37-firmware-custom-mod/releases/download/v022/SMK-37_Pro_custom_022.fwsc",
@@ -28053,7 +28179,8 @@
       "date": "2026-10-03",
       "kind": "other",
       "beta": false,
-      "lic": "MIT"
+      "lic": "MIT",
+      "card": "https://mutant.cloud/shots/smk-37-pro-custom-mod.png?v=bb793d7f"
     }
   ],
   "stock": {

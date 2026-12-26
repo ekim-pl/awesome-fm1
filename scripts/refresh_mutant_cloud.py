@@ -9,7 +9,9 @@ from urllib.parse import urlsplit
 
 from aggregate_third_party import Fetcher, atomic_write
 
-UPSTREAM = "https://mutant.cloud/catalog.json"
+ORIGIN = "https://mutant.cloud"
+UPSTREAM = f"{ORIGIN}/catalog.json"
+SHOT_PATH = re.compile(r"/shots/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.(?:png|webp|jpe?g|gif|avif)", re.I)
 # These copies inherit the player's author, license and H1 simulator link.
 POCKET_PLAYER_BUNDLE = "https://github.com/slowphase/fm1-pocket-player/releases/download/pocket-packages/"
 SUPPORTED_PRODUCT = re.compile(r"(?:FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}")
@@ -29,6 +31,18 @@ def https_url(value):
         return False
     url = urlsplit(value)
     return url.scheme == "https" and bool(url.hostname) and url.username is None
+
+
+def artwork_url(row):
+    for field in ("card", "image"):
+        value = row.get(field)
+        if not isinstance(value, str) or re.search(r"[\s\\#\x00-\x1f\x7f]", value):
+            continue
+        path, _, query = value.removeprefix(ORIGIN).partition("?")
+        if SHOT_PATH.fullmatch(path):
+            version = f"?{query}" if re.fullmatch(r"v=[A-Za-z0-9_-]+", query) else ""
+            return f"{ORIGIN}{path}{version}"
+    return None
 
 
 def package_index(data):
@@ -58,11 +72,13 @@ def package_index(data):
         if not supported_package(record) or record["pkg"].lower().startswith(POCKET_PLAYER_BUNDLE):
             continue
         record.update({key: row[key] for key in LISTING_FIELDS if row.get(key) is not None})
+        if card := artwork_url(row):
+            record["card"] = card
         firmwares.append(record)
 
     if not firmwares:
         raise ValueError("No compatible FM-1 or SMK-37 packages in Mutant Cloud catalog")
-    result = {"updated": updated, "hub": "https://mutant.cloud", "upstream": UPSTREAM,
+    result = {"updated": updated, "hub": ORIGIN, "upstream": UPSTREAM,
               "count": len(firmwares), "firmwares": firmwares}
     stock = data.get("stock")
     if stock is not None:
