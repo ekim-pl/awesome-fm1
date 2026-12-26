@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:31:30Z",
+  "updated": "2026-12-26T17:35:30Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -4245,6 +4245,23 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/saulofilho/coqui-fm1"
+    },
+    {
+      "name": "Coracle",
+      "author": "slicetwo",
+      "version": "1.4.8",
+      "kind": "other",
+      "date": "2026-12-26",
+      "size": 610429,
+      "product": "FM-1_514",
+      "sha256": "57a7f1c0fde29eaa9176282853176f32e6b65e6cf9c1ec65667a0b391fdfd9dd",
+      "id": "mutant-coracle",
+      "pkg": "https://github.com/slicetwo/Coracle/releases/download/v1.4.8/coracle-1.4.8.fwsc",
+      "repo": "slicetwo/Coracle",
+      "beta": false,
+      "chip": "unknown",
+      "origin": "mutant",
+      "site": "https://github.com/slicetwo/Coracle"
     },
     {
       "name": "coracle",
