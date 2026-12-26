@@ -1,0 +1,53 @@
+{
+  "id": "perf-1",
+  "name": "PERF-1",
+  "author": "deamonSLINKY",
+  "summary": "Generative groovebox for live performance on the M-VAVE FM-1, with editable synth and drum parts, performance effects, and an auto-DJ.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/deamonSLINKY/PERF-1",
+    "editor": "https://deamonslinky.github.io/PERF-1/studio/",
+    "install": "https://deamonslinky.github.io/PERF-1/install/",
+    "manual": "https://github.com/deamonSLINKY/PERF-1/blob/main/docs/MANUAL.md"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T12:23:20Z",
+  "recommended": {
+    "release": "v1.1.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.1.0",
+      "version": "1.1.0",
+      "channel": "stable",
+      "publishedAt": "2026-11-25T22:07:45Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/deamonSLINKY/PERF-1/releases/download/v1.1.0/perf1-1.1.0.fwsc",
+          "size": 611251,
+          "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
+          "product": "FM-1_76010100",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "deamonSLINKY/PERF-1",
+            "tag": "v1.1.0",
+            "assetId": "793325367"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/deamonSLINKY/PERF-1/releases/tag/v1.1.0",
+            "https://thefirmwarehub.com/firmware/perf1/",
+            "imports/verified.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

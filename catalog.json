@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:15:06Z",
+  "updated": "2026-12-26T12:23:20Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -19156,24 +19156,6 @@
       "site": "https://github.com/dagnazty/PERF-1"
     },
     {
-      "name": "PERF-1",
-      "author": "deamonSLINKY",
-      "version": "1.1.0",
-      "kind": "groove",
-      "date": "2026-11-25",
-      "size": 611251,
-      "product": "FM-1_76010100",
-      "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
-      "id": "mutant-perf1",
-      "pkg": "https://github.com/deamonSLINKY/PERF-1/releases/download/v1.1.0/perf1-1.1.0.fwsc",
-      "repo": "deamonSLINKY/PERF-1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/deamonSLINKY/PERF-1",
-      "card": "https://mutant.cloud/shots/perf1.png?v=97ea3e13"
-    },
-    {
       "name": "perilcrosser-fm1",
       "author": "PerilCrosser",
       "version": "1.1.0",
@@ -27217,6 +27199,27 @@
       "chip": "unknown",
       "beta": false,
       "published": "2026-12-17T04:59:22Z"
+    },
+    {
+      "id": "perf-1",
+      "name": "PERF-1",
+      "author": "deamonSLINKY",
+      "kind": "groove",
+      "what": "Generative groovebox for live performance on the M-VAVE FM-1, with editable synth and drum parts, performance effects, and an auto-DJ.",
+      "version": "1.1.0",
+      "site": "https://github.com/deamonSLINKY/PERF-1",
+      "editor": "https://deamonslinky.github.io/PERF-1/studio/",
+      "install": "https://deamonslinky.github.io/PERF-1/install/",
+      "repo": "deamonSLINKY/PERF-1",
+      "tag": "v1.1.0",
+      "asset": "793325367",
+      "pkg": null,
+      "product": "FM-1_76010100",
+      "size": 611251,
+      "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-11-25T22:07:45Z"
     },
     {
       "name": "Remanence",
