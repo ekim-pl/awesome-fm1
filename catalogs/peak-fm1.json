@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26T12:18:20Z",
+  "firmwares": [
+    {
+      "id": "peak-fm1",
+      "name": "PEAK",
+      "author": "ArchivOne",
+      "kind": "synth",
+      "what": "Eight-voice polyphonic synthesizer for FM-1 with a step sequencer, arpeggiator, MIDI, and stereo USB audio.",
+      "version": "0.17",
+      "site": "https://infoarchivio01-cpu.github.io/peak-fm1/",
+      "install": "https://infoarchivio01-cpu.github.io/peak-fm1/",
+      "repo": "infoarchivio01-cpu/peak-fm1",
+      "tag": "v0.17",
+      "asset": "936807986",
+      "pkg": null,
+      "product": "FM-1_58001700",
+      "size": 616895,
+      "sha256": "24aa04f074830a13e4ba9b63fd597fbea617db11003f5c6473cd4e115ea4889e",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-24T21:16:45Z"
+    }
+  ]
+}
