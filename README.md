@@ -85,6 +85,10 @@ See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommende
 
 Install KR-1, ROBOTIQUE 3, FREEVERB, KLINGKLANG 0.3.3 and VARIA 0.3.1 from the [fm1-dock module catalog](https://joakimeriksson.github.io/fm1-dock/#modules). The [fm1-dock 1.2.0 notes](docs/fm1-dock-1.2.0-verification.md) list all six new modules and twelve updates.
 
+### Publisher downloads
+
+- **HellRaiser** by Potato Studios is a virtual vacuum-tube synthesizer for the M-VAVE FM-1. The publisher offers version 1.0.8 beta for installation through download mode. [Release notes and download](https://github.com/PotatoStudios/HellRaiser/releases/tag/v1.0.8-beta)
+
 ## Use the catalogs
 
 - **M-VAVE OPEN:** The [refresh workflow](.github/workflows/third-party.yml) updates the [M-VAVE OPEN feed](https://ekim-pl.github.io/awesome-fm1/official/mvave-open.json) for FM-1 OPEN and SMK-37 Pro and Elite (OPEN and Factory) from the official workbenches. Firmware packages are hosted by M-VAVE.
