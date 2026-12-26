@@ -1,0 +1,51 @@
+{
+  "id": "hyp-1",
+  "name": "HYP-1",
+  "author": "RedtailWorks",
+  "summary": "Generative techno and acid groovebox with drums, pads, drone, and a 303-style bass line.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://rustypawz.github.io/fm1-HYP1/",
+    "install": "https://rustypawz.github.io/fm1-HYP1/install/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "1.5.83",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "1.5.83",
+      "version": "1.5.83",
+      "channel": "stable",
+      "publishedAt": "2026-12-06T05:25:41Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://rustypawz.github.io/fm1-HYP1/firmware/hyp1-1.5.83.fwsc",
+          "size": 614938,
+          "sha256": "554af37a017c55a01f0acf94b0b18b8c5a804075ac03a96100b8f21f3dc6dc1e",
+          "product": "FM-1_7010583",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "https://rustypawz.github.io/fm1-HYP1/install/",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

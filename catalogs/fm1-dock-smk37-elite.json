@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "fm1-dock-smk37-elite",
+      "name": "fm1-dock (SMK-37 Elite)",
+      "author": "Joakim Eriksson",
+      "kind": "synth",
+      "what": "Modular firmware for installing and switching between instruments, MIDI tools, and effects.",
+      "version": "1.2.0",
+      "site": "https://joakimeriksson.github.io/fm1-dock/",
+      "install": "https://joakimeriksson.github.io/fm1-dock/",
+      "repo": "joakimeriksson/fm1-dock",
+      "tag": "v1.2.0",
+      "asset": "943416009",
+      "pkg": null,
+      "product": "SMK-37 Elite_921",
+      "size": 467953,
+      "sha256": "7aa074886241f3df0967e58ab5d5836b283e823ff677b391989eddf0bebf6325",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-25T23:54:56Z"
+    }
+  ]
+}

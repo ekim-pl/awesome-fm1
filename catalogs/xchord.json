@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "xchord",
+      "name": "XCHORD",
+      "author": "XRCST",
+      "kind": "chords",
+      "what": "Chord and scale MIDI controller with a 16-step sequencer, strumming, and MIDI CC banks.",
+      "version": "0.4.4",
+      "site": "https://xrcstrecords.github.io/fm1-xchord/",
+      "repo": "xrcstrecords/fm1-xchord",
+      "tag": "v0.4.4",
+      "asset": "851745833",
+      "pkg": null,
+      "product": "FM-1_45100404",
+      "size": 609666,
+      "sha256": "e4b61cf6c7283db6f6fffd03cf9041704e5063d86418297715ba6f140b5eb565",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T18:29:25Z"
+    }
+  ]
+}

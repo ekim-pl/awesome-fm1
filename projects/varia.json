@@ -1,0 +1,17 @@
+{
+  "id": "varia",
+  "name": "VARIA",
+  "author": "Joakim Eriksson",
+  "summary": "Multitimbral virtual-analog instrument pack for fm1-dock with a mixer, effects, and tracker.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://joakimeriksson.github.io/fm1-dock/varia/",
+    "install": "https://joakimeriksson.github.io/fm1-dock/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": null,
+  "releases": []
+}

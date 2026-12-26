@@ -1,0 +1,53 @@
+{
+  "id": "obervave",
+  "name": "OberVave",
+  "author": "zvenson",
+  "summary": "Eight-voice analog-style polyphonic synthesizer with four tracks, a sequencer, and a mixer.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/zvenson/obervave"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "v4.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v4.0",
+      "version": "4.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-13T01:38:52Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/zvenson/obervave/releases/download/v4.0/obervave-4.0.fwsc",
+          "size": 612280,
+          "sha256": "17724f28fec093f7a21a126a535b46126c6e090ed98a0b8bc83751493201f6a3",
+          "product": "FM-1_9540",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "zvenson/obervave",
+            "tag": "v4.0",
+            "assetId": "872559182"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/zvenson/obervave/releases/tag/v4.0",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

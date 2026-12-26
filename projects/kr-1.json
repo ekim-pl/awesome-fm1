@@ -1,0 +1,17 @@
+{
+  "id": "kr-1",
+  "name": "KR-1",
+  "author": "Claudio Matsuoka",
+  "summary": "fm1-dock drum machine inspired by the KR-55, with 48 rhythms and MIDI clock sync.",
+  "categories": [
+    "drums"
+  ],
+  "links": {
+    "site": "https://github.com/cmatsuoka/fm1-dock-module-kr-1",
+    "install": "https://joakimeriksson.github.io/fm1-dock/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": null,
+  "releases": []
+}

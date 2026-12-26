@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "atek303",
+      "name": "ATEK303",
+      "author": "Animatek",
+      "kind": "synth",
+      "what": "303-style acid bass synthesizer with an editable pattern generator and effects.",
+      "version": "1.6.1",
+      "site": "https://animatek.github.io/FM1-Animatek/",
+      "repo": "animatek/FM1-Animatek",
+      "tag": "atek303-v1.6.1",
+      "asset": "816774044",
+      "pkg": null,
+      "product": "FM-1_330010601",
+      "size": 614938,
+      "sha256": "0049cbf2ff8f0ea24e2e81b7e6b5147db8b66b66c31c1511f62b8f766b5390da",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-01T09:53:38Z"
+    }
+  ]
+}

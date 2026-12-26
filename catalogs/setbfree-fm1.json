@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-26T17:31:30Z",
   "firmwares": [
     {
       "id": "setbfree-fm1",
@@ -7,19 +7,19 @@
       "author": "R-Jeb",
       "kind": "synth",
       "what": "Drawbar organ firmware with the setBfree and Vintage B3 tone-generator voicings.",
-      "version": "0.8",
+      "version": "0.8.1",
       "site": "https://github.com/R-Jeb/setBfree-fm1",
       "install": "https://r-jeb.github.io/setBfree-fm1/",
       "repo": "R-Jeb/setBfree-fm1",
-      "tag": "v0.8",
-      "asset": "904850372",
+      "tag": "v0.8.1",
+      "asset": "919985935",
       "pkg": null,
       "product": "FM-1_953",
       "size": 621059,
-      "sha256": "d7a8f7a5a2534f5cfd7e8755873f1b706193c04d6c85b74f09ead909042bef7f",
+      "sha256": "ded6d898875af6f3f357ffa2b40e641f79b2a169c5286dfe16e6e03c254a2d4c",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-19T07:08:10Z"
+      "published": "2026-12-22T06:29:41Z"
     }
   ]
 }

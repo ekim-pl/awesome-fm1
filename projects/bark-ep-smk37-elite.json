@@ -1,0 +1,53 @@
+{
+  "id": "bark-ep-smk37-elite",
+  "name": "BARK-EP (SMK-37 Elite)",
+  "author": "Aaron Reichow",
+  "summary": "Physically modelled Rhodes and Wurlitzer electric pianos with stereo effects.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/areichow/bark-ep"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "v20261206.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v20261206.0",
+      "version": "20261206.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-07T03:43:39Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/areichow/bark-ep/releases/download/v20261206.0/bark-ep-20261206.0-smk37-elite.fwsc",
+          "size": 651389,
+          "sha256": "82daeac2edf9f7a26a02c60953f973c62fc07088fa63cc62dafdcf64909268a6",
+          "product": "SMK-37 Elite_1968",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "areichow/bark-ep",
+            "tag": "v20261206.0",
+            "assetId": "843736488"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/areichow/bark-ep/releases/tag/v20261206.0",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

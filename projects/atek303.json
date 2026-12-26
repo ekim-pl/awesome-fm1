@@ -1,0 +1,53 @@
+{
+  "id": "atek303",
+  "name": "ATEK303",
+  "author": "Animatek",
+  "summary": "303-style acid bass synthesizer with an editable pattern generator and effects.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://animatek.github.io/FM1-Animatek/"
+  },
+  "license": "GPL-3.0-or-later",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "atek303-v1.6.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "atek303-v1.6.1",
+      "version": "1.6.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-01T09:53:38Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/animatek/FM1-Animatek/releases/download/atek303-v1.6.1/atek303-1.6.1.fwsc",
+          "size": 614938,
+          "sha256": "0049cbf2ff8f0ea24e2e81b7e6b5147db8b66b66c31c1511f62b8f766b5390da",
+          "product": "FM-1_330010601",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "animatek/FM1-Animatek",
+            "tag": "atek303-v1.6.1",
+            "assetId": "816774044"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/animatek/FM1-Animatek/releases/tag/atek303-v1.6.1",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

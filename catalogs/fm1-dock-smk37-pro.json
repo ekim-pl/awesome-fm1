@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "fm1-dock-smk37-pro",
+      "name": "fm1-dock (SMK-37 Pro)",
+      "author": "Joakim Eriksson",
+      "kind": "synth",
+      "what": "Modular firmware for installing and switching between instruments, MIDI tools, and effects.",
+      "version": "1.2.0",
+      "site": "https://joakimeriksson.github.io/fm1-dock/",
+      "install": "https://joakimeriksson.github.io/fm1-dock/",
+      "repo": "joakimeriksson/fm1-dock",
+      "tag": "v1.2.0",
+      "asset": "943415999",
+      "pkg": null,
+      "product": "SMK-37 Pro_921",
+      "size": 467949,
+      "sha256": "aff46a1d792e172e17499bfed695185ced55d479e5369bfd21a5043401d0d131",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-25T23:54:56Z"
+    }
+  ]
+}

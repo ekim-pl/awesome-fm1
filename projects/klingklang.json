@@ -1,0 +1,17 @@
+{
+  "id": "klingklang",
+  "name": "KLINGKLANG",
+  "author": "Joakim Eriksson",
+  "summary": "fm1-dock instrument pack with two synthesizers, a vocoder, a drum machine, and a tracker.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://joakimeriksson.github.io/fm1-klingklang/",
+    "install": "https://joakimeriksson.github.io/fm1-dock/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": null,
+  "releases": []
+}

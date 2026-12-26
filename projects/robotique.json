@@ -1,0 +1,17 @@
+{
+  "id": "robotique",
+  "name": "ROBOTIQUE 3",
+  "author": "Santein",
+  "summary": "French-touch polyphonic synth module for fm1-dock with a talk-box effect, arpeggiator, and drum beat.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/Santein/fm1-robotique/releases/tag/v3",
+    "install": "https://joakimeriksson.github.io/fm1-dock/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": null,
+  "releases": []
+}

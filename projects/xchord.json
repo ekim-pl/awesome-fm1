@@ -1,0 +1,53 @@
+{
+  "id": "xchord",
+  "name": "XCHORD",
+  "author": "XRCST",
+  "summary": "Chord and scale MIDI controller with a 16-step sequencer, strumming, and MIDI CC banks.",
+  "categories": [
+    "chords"
+  ],
+  "links": {
+    "site": "https://xrcstrecords.github.io/fm1-xchord/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "v0.4.4",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.4.4",
+      "version": "0.4.4",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T18:29:25Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/xrcstrecords/fm1-xchord/releases/download/v0.4.4/xchord-0.4.4.fwsc",
+          "size": 609666,
+          "sha256": "e4b61cf6c7283db6f6fffd03cf9041704e5063d86418297715ba6f140b5eb565",
+          "product": "FM-1_45100404",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "xrcstrecords/fm1-xchord",
+            "tag": "v0.4.4",
+            "assetId": "851745833"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/xrcstrecords/fm1-xchord/releases/tag/v0.4.4",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

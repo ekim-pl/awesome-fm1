@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "bark-ep-smk37-pro",
+      "name": "BARK-EP (SMK-37 Pro)",
+      "author": "Aaron Reichow",
+      "kind": "synth",
+      "what": "Physically modelled Rhodes and Wurlitzer electric pianos with stereo effects.",
+      "version": "20261206.0",
+      "site": "https://github.com/areichow/bark-ep",
+      "repo": "areichow/bark-ep",
+      "tag": "v20261206.0",
+      "asset": "843736481",
+      "pkg": null,
+      "product": "SMK-37 Pro_1968",
+      "size": 651389,
+      "sha256": "0fd050e9a7ed733dfeee79461a7d1e7425360fa8a87b098ec63a1789b3f1f964",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-07T03:43:39Z"
+    }
+  ]
+}

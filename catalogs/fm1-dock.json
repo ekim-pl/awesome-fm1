@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "fm1-dock",
+      "name": "fm1-dock",
+      "author": "Joakim Eriksson",
+      "kind": "synth",
+      "what": "Modular firmware for installing and switching between instruments, MIDI tools, and effects.",
+      "version": "1.2.0",
+      "site": "https://joakimeriksson.github.io/fm1-dock/",
+      "install": "https://joakimeriksson.github.io/fm1-dock/",
+      "repo": "joakimeriksson/fm1-dock",
+      "tag": "v1.2.0",
+      "asset": "943416001",
+      "pkg": null,
+      "product": "FM-1_921",
+      "size": 611118,
+      "sha256": "4e1bc4643e7b42d9062074953f032f8bd9711a5fb3b280c7e277724a11086105",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-25T23:54:56Z"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "freeverb",
+  "name": "FREEVERB",
+  "author": "Jeremy-MW",
+  "summary": "fm1-dock insert reverb with a freeze mode, selectable from the effects menu.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://github.com/Jeremy-MW/freeverb-fm1-dock",
+    "install": "https://joakimeriksson.github.io/fm1-dock/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": null,
+  "releases": []
+}

@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "obervave",
+      "name": "OberVave",
+      "author": "zvenson",
+      "kind": "synth",
+      "what": "Eight-voice analog-style polyphonic synthesizer with four tracks, a sequencer, and a mixer.",
+      "version": "4.0",
+      "site": "https://github.com/zvenson/obervave",
+      "repo": "zvenson/obervave",
+      "tag": "v4.0",
+      "asset": "872559182",
+      "pkg": null,
+      "product": "FM-1_9540",
+      "size": 612280,
+      "sha256": "17724f28fec093f7a21a126a535b46126c6e090ed98a0b8bc83751493201f6a3",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-13T01:38:52Z"
+    }
+  ]
+}

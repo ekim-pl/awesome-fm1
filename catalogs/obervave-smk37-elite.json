@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "obervave-smk37-elite",
+      "name": "OberVave (SMK-37 Elite)",
+      "author": "zvenson",
+      "kind": "synth",
+      "what": "Eight-voice analog-style polyphonic synthesizer with four tracks, a sequencer, and a mixer.",
+      "version": "4.0",
+      "site": "https://github.com/zvenson/obervave",
+      "repo": "zvenson/obervave",
+      "tag": "v4.0",
+      "asset": "872559193",
+      "pkg": null,
+      "product": "SMK-37 Elite_9540",
+      "size": 651327,
+      "sha256": "e9c700f0db359349a1b0b3732c5c20c7bdde857bd43313db5f90b427fc289888",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-13T01:38:52Z"
+    }
+  ]
+}

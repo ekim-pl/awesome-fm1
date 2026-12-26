@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-26T17:31:30Z",
+  "firmwares": [
+    {
+      "id": "hyp-1",
+      "name": "HYP-1",
+      "author": "RedtailWorks",
+      "kind": "groove",
+      "what": "Generative techno and acid groovebox with drums, pads, drone, and a 303-style bass line.",
+      "version": "1.5.83",
+      "site": "https://rustypawz.github.io/fm1-HYP1/",
+      "install": "https://rustypawz.github.io/fm1-HYP1/install/",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://rustypawz.github.io/fm1-HYP1/firmware/hyp1-1.5.83.fwsc",
+      "product": "FM-1_7010583",
+      "size": 614938,
+      "sha256": "554af37a017c55a01f0acf94b0b18b8c5a804075ac03a96100b8f21f3dc6dc1e",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-06T05:25:41Z"
+    }
+  ]
+}

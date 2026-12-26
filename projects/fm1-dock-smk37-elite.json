@@ -1,0 +1,56 @@
+{
+  "id": "fm1-dock-smk37-elite",
+  "name": "fm1-dock (SMK-37 Elite)",
+  "author": "Joakim Eriksson",
+  "summary": "Modular firmware for installing and switching between instruments, MIDI tools, and effects.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://joakimeriksson.github.io/fm1-dock/",
+    "install": "https://joakimeriksson.github.io/fm1-dock/",
+    "manual": "https://joakimeriksson.github.io/fm1-dock/guide.html"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "v1.2.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.2.0",
+      "version": "1.2.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-25T23:54:56Z",
+      "notes": "Adds KR-1, BARK-EP, ROBOTIQUE 3, HYP-1, XCHORD, and FREEVERB, and updates twelve existing instruments. Manage modules in the fm1-dock browser catalog.",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/joakimeriksson/fm1-dock/releases/download/v1.2.0/fm1-dock-1.2.0-smk37-elite.fwsc",
+          "size": 467953,
+          "sha256": "7aa074886241f3df0967e58ab5d5836b283e823ff677b391989eddf0bebf6325",
+          "product": "SMK-37 Elite_921",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "joakimeriksson/fm1-dock",
+            "tag": "v1.2.0",
+            "assetId": "943416009"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.2.0",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -10,9 +10,9 @@
     "site": "https://github.com/R-Jeb/setBfree-fm1",
     "install": "https://r-jeb.github.io/setBfree-fm1/"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-26T17:31:30Z",
   "recommended": {
-    "release": "v0.8",
+    "release": "v0.8.1",
     "artifact": "default"
   },
   "releases": [
@@ -44,6 +44,39 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.8.1",
+      "version": "0.8.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-22T06:29:41Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/R-Jeb/setBfree-fm1/releases/download/v0.8.1/b3organ-0.8.1-smk37-elite.fwsc",
+          "size": 651338,
+          "sha256": "27a5f773ef5ccb49b54d473d7d2e121e2787d5032cd3dc2e7392cbf04af791c4",
+          "product": "SMK-37 Elite_953",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "R-Jeb/setBfree-fm1",
+            "tag": "v0.8.1",
+            "assetId": "919985938"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/R-Jeb/setBfree-fm1/releases/tag/v0.8.1",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
             "method": "fwsc-structure-crc"
           }
         }

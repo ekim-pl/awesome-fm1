@@ -33,6 +33,12 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [PERF-1](https://github.com/deamonSLINKY/PERF-1), generative groovebox for live performance | deamonSLINKY | [Catalog](catalogs/perf-1.json) · [GitHub Releases](https://github.com/deamonSLINKY/PERF-1/releases) · [Browser installer](https://deamonslinky.github.io/PERF-1/install/) |
 | FM-1 | [SOL-1](https://ekim-pl.github.io/solfeggio-fm1/), standalone instrument for layered tones, weather soundscapes, and percussion | ekiM | [Stable release 0.3.6](https://github.com/ekim-pl/solfeggio-fm1/releases/tag/v0.3.6) · [Verification](docs/sol-1-verification.md#036) |
 | FM-1 | [Teachie Beachie](https://github.com/davydegravy/teachie-beachie-fm1), thirty interactive lessons on the FM-1, built on SLOOP 3 | davydegravy | [Browser installer](https://davydegravy.github.io/teachie-beachie-fm1/) |
+| FM-1 / SMK-37 Pro / Elite | [fm1-dock](https://joakimeriksson.github.io/fm1-dock/), modular firmware for instruments, MIDI tools, and effects | Joakim Eriksson | [Modules and verification](docs/fm1-dock-1.2.0-verification.md) |
+| FM-1 / SMK-37 Pro / Elite | [BARK-EP](https://github.com/areichow/bark-ep), physically modelled electric pianos | Aaron Reichow | [GitHub Releases](https://github.com/areichow/bark-ep/releases) |
+| FM-1 | [HYP-1](https://rustypawz.github.io/fm1-HYP1/), generative techno and acid groovebox | RedtailWorks | [Browser installer](https://rustypawz.github.io/fm1-HYP1/install/) |
+| FM-1 | [XCHORD](https://xrcstrecords.github.io/fm1-xchord/), chord and scale MIDI controller | XRCST | [GitHub Releases](https://github.com/xrcstrecords/fm1-xchord/releases) |
+| FM-1 / SMK-37 Pro / Elite | [OberVave](https://github.com/zvenson/obervave), analog-style polyphonic synthesizer | zvenson | [GitHub Releases](https://github.com/zvenson/obervave/releases/tag/v4.0) |
+| FM-1 | [ATEK303](https://animatek.github.io/FM1-Animatek/), acid bass synthesizer and pattern generator | Animatek | [GitHub Releases](https://github.com/animatek/FM1-Animatek/releases/tag/atek303-v1.6.1) |
 | FM-1 | [Fune](https://github.com/hugelton/Fune), multitrack music studio (beta on FM-1) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | FM-1 | [Flurry](https://substatica.github.io/flurry-fm1/), generative music box with snowfall-triggered notes | substatica | [Browser installer](https://substatica.github.io/flurry-fm1/install/) · [Verification](docs/flurry-verification.md) |
 | FM-1 | [PEAK](https://infoarchivio01-cpu.github.io/peak-fm1/), eight-voice synthesizer with a step sequencer (beta) | ArchivOne | [Catalog](catalogs/peak-fm1.json) · [Guide](https://infoarchivio01-cpu.github.io/peak-fm1/guide/) · [Verification](docs/peak-fm1-verification.md) |
@@ -74,6 +80,10 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | SMK-37 Pro / Elite | [Fune](https://github.com/hugelton/Fune), multitrack music studio (alpha on SMK-37) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 
 See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
+
+### fm1-dock modules
+
+Install KR-1, ROBOTIQUE 3, FREEVERB, KLINGKLANG 0.3.3 and VARIA 0.3.1 from the [fm1-dock module catalog](https://joakimeriksson.github.io/fm1-dock/#modules). The [fm1-dock 1.2.0 notes](docs/fm1-dock-1.2.0-verification.md) list all six new modules and twelve updates.
 
 ## Use the catalogs
 

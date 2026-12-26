@@ -1,0 +1,53 @@
+{
+  "id": "obervave-smk37-pro",
+  "name": "OberVave (SMK-37 Pro)",
+  "author": "zvenson",
+  "summary": "Eight-voice analog-style polyphonic synthesizer with four tracks, a sequencer, and a mixer.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/zvenson/obervave"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-26T17:31:30Z",
+  "recommended": {
+    "release": "v4.0",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v4.0",
+      "version": "4.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-13T01:38:52Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/zvenson/obervave/releases/download/v4.0/obervave-4.0-smk37.fwsc",
+          "size": 651327,
+          "sha256": "249f54ce551d209d35227d62eb2d88336f58a945d5c449b04a07a38ec0ec180a",
+          "product": "SMK-37 Pro_9540",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "zvenson/obervave",
+            "tag": "v4.0",
+            "assetId": "872559190"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/zvenson/obervave/releases/tag/v4.0",
+            "docs/fm1-dock-1.2.0-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-26T17:31:30Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

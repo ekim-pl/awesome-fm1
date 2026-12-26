@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-26T17:31:30Z",
   "firmwares": [
     {
       "id": "setbfree-fm1-smk37-elite",
@@ -7,19 +7,19 @@
       "author": "R-Jeb",
       "kind": "synth",
       "what": "Drawbar organ firmware with the setBfree and Vintage B3 tone-generator voicings.",
-      "version": "0.8",
+      "version": "0.8.1",
       "site": "https://github.com/R-Jeb/setBfree-fm1",
       "install": "https://r-jeb.github.io/setBfree-fm1/",
       "repo": "R-Jeb/setBfree-fm1",
-      "tag": "v0.8",
-      "asset": "904850369",
+      "tag": "v0.8.1",
+      "asset": "919985938",
       "pkg": null,
       "product": "SMK-37 Elite_953",
       "size": 651338,
-      "sha256": "aef7e9a6bc8cef02330268296675b76548b29ce0cad786d18111246a31c6fbd7",
+      "sha256": "27a5f773ef5ccb49b54d473d7d2e121e2787d5032cd3dc2e7392cbf04af791c4",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-19T07:08:10Z"
+      "published": "2026-12-22T06:29:41Z"
     }
   ]
 }
