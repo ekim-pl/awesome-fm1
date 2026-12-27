@@ -38,6 +38,10 @@
       "v1.1.0": {
         "product": "FM-1_2502010100",
         "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee"
+      },
+      "v1.1.1": {
+        "product": "FM-1_2502010101",
+        "sha256": "e734d95b0a1aaace0adc2f993787184f7c04eac8b3b9f8e9fd32246a6e880458"
       }
     }
   },
