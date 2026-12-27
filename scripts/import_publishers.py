@@ -222,10 +222,10 @@ def inspect_installer(html, project_id):
     if not meta_start:
         raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
     meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
-    if project_id == 'danzai-intrepid':
+    if project_id in {'danzai-intrepid', 'danzai-streets'}:
         prefix = 'data:application/octet-stream;base64,'
         if not meta['pkg'].startswith(prefix):
-            raise ValueError('Expected embedded INTREPID package')
+            raise ValueError(f'{project_id}: expected embedded firmware data URL')
         encoded = meta['pkg'][len(prefix):]
     else:
         pattern = (r'\bconst\s+FW_B64\s*=\s*"([^"]+)"' if project_id == 'danzai-sampla'

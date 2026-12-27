@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-27T19:01:17Z",
+  "firmwares": [
+    {
+      "version": "1.0",
+      "product": "FM-1_5800",
+      "size": 931701,
+      "sha256": "1a082d3b4f3c95cbd991d09b6ee3e9b06b44bd12bb02cc3ec6b67e13c67649c8",
+      "id": "danzai-streets",
+      "name": "STREETS",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Hip-hop groovebox with 44 tapes, an MPC-style looper, sample chopping and scratching.",
+      "site": "https://danzaimusic.com/firmware/streets/",
+      "install": "https://danzaimusic.com/firmware/streets/STREETS-1.0-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

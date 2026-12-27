@@ -45,3 +45,9 @@ On 26 December 2026 UTC, the firmware from each linked installer was decoded fro
 | [MEGA16 1.0](https://danzaimusic.com/firmware/mega16/MEGA16-1.0-Installer.html) | `FM-1_87010000` | 614,938 | `7e4866170b5dfec136ba633edfb8bd2d1570a858341e16c1154f84cdfc1b1dc8` |
 
 The catalog links to the browser installers. Hardware installation and chip compatibility remain unverified for these hashes.
+
+## STREETS 1.0
+
+On 27 December 2026 UTC, the firmware embedded in the [official browser installer](https://danzaimusic.com/firmware/streets/STREETS-1.0-Installer.html) was inspected from its `meta.pkg` field. It passed the FWSC header, file table, firmware and loader CRC checks. The embedded product ID `FM-1_5800` matches the installer metadata. The 931,701-byte package has SHA-256 `1a082d3b4f3c95cbd991d09b6ee3e9b06b44bd12bb02cc3ec6b67e13c67649c8`.
+
+Hardware installation and chip compatibility remain unverified.

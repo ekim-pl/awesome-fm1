@@ -65,6 +65,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [NES](https://danzaimusic.com/firmware/nes/), NES-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html) |
 | FM-1 | [SMS2](https://danzaimusic.com/firmware/sms2/), Master System II-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html) |
 | FM-1 | [MEGA16](https://danzaimusic.com/firmware/mega16/), Mega Drive and Genesis-style groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/mega16/MEGA16-1.0-Installer.html) |
+| FM-1 | [STREETS](https://danzaimusic.com/firmware/streets/), hip-hop groovebox with an MPC-style looper | DanZai | [Browser installer](https://danzaimusic.com/firmware/streets/STREETS-1.0-Installer.html) |
 | FM-1 | [STEPPA](https://danzaimusic.com/firmware/steppa/), bass-music groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/steppa/install/) |
 | FM-1 | [INTREPID](https://danzaimusic.com/firmware/intrepid/), weather-driven generative instrument | DanZai | [Browser installer](https://danzaimusic.com/firmware/intrepid/INTREPID-1.0.1-Installer.html) |
 | FM-1 | [FM-AI](https://danzaimusic.com/firmware/fm-ai/), groovebox with an on-device neural network | DanZai | [Browser installer](https://danzaimusic.com/firmware/fm-ai/install/) · [Verification](docs/danzai-verification.md#fm-ai-10) |

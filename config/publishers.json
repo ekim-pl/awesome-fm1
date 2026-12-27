@@ -26,6 +26,9 @@
   "danzai-steppa": {
     "type": "danzai-installer"
   },
+  "danzai-streets": {
+    "type": "danzai-installer"
+  },
   "danzai-super16": {
     "type": "danzai-installer"
   },
