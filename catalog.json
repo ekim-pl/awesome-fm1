@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:29:55Z",
+  "updated": "2026-12-27T11:49:58Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -347,19 +347,19 @@
       "author": "Conte Audio Lab",
       "kind": "synth",
       "what": "Six-voice synthesizer inspired by the Roland Alpha Juno-2, with 512 tones, an arpeggiator, a Euclidean sequencer, and Ableton Link.",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "site": "https://github.com/fredconte-code/dco-2",
       "editor": "https://fredconte-code.github.io/dco-2/",
       "repo": "fredconte-code/dco-2",
-      "tag": "v1.1.0",
-      "asset": "915795549",
+      "tag": "v1.1.2",
+      "asset": "947831260",
       "pkg": null,
-      "product": "FM-1_2502010100",
+      "product": "FM-1_2502010102",
       "size": 616895,
-      "sha256": "afac044751235a16cd895afd40b8687b84176e35bb8f9c6b10b6ad9aa69a98ee",
+      "sha256": "053040fa20acdedb7b31a29a2724065d9c08a9407f139357b156351c628759da",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-21T12:37:28Z"
+      "published": "2026-12-26T17:56:42Z"
     },
     {
       "id": "exs-mt4",
@@ -4897,23 +4897,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/halfman73/dayv-x"
-    },
-    {
-      "name": "dco-2",
-      "author": "fredconte-code",
-      "version": "1.1.2",
-      "kind": "other",
-      "date": "2026-12-26",
-      "size": 616895,
-      "product": "FM-1_2502010102",
-      "sha256": "053040fa20acdedb7b31a29a2724065d9c08a9407f139357b156351c628759da",
-      "id": "mutant-dco-2",
-      "pkg": "https://github.com/fredconte-code/dco-2/releases/download/v1.1.2/dco2-1.1.2.fwsc",
-      "repo": "fredconte-code/dco-2",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/fredconte-code/dco-2"
     },
     {
       "name": "dco8",
@@ -28459,7 +28442,7 @@
       "author": "Xfer Inc.",
       "kind": "synth",
       "what": "A wavetable synthesizer for the M-VAVE FM-1, with a browser editor.",
-      "version": "2.73",
+      "version": "2.75",
       "site": "https://shrub.audio/",
       "editor": "https://shrub.audio/editor/",
       "install": "https://shrub.audio/editor/install",
@@ -28469,7 +28452,7 @@
       "pkg": "https://shrub.audio/editor/firmware/SHRUB.fwsc",
       "product": "FM-1_901",
       "size": 695704,
-      "sha256": "1213a4811141ebfe69a3912c81bb6cab713e34c27b8627d69c3ebfc36e2cefa2",
+      "sha256": "bc5f0bd336c0119ae190501f30c1f0fbb20319dadcba1d33610f1592f3d64cfe",
       "chip": "unknown",
       "beta": true
     },
@@ -28609,21 +28592,23 @@
       "published": "2026-12-17T04:19:49Z"
     },
     {
+      "id": "sum-1",
       "name": "SUM-1",
       "author": "grownseed",
-      "version": "0.14.0",
       "kind": "other",
-      "date": "2026-12-26",
-      "size": 616708,
-      "product": "FM-1_8915",
-      "sha256": "ad920d09e764b4b8ede8ab2bf888434a006bcdbdfce414402be740dbd1f98b3b",
-      "id": "sum-1",
-      "pkg": "https://github.com/grownseed/sum-1/releases/download/v0.14.0/sum1-v0.14.0.fwsc",
+      "what": "Four-channel USB audio mixer with per-channel and master effects, plus a four-port USB-MIDI controller mode. The project is in beta.",
+      "version": "0.14.0",
+      "site": "https://sum-1.io/",
       "repo": "grownseed/sum-1",
-      "beta": false,
+      "tag": "v0.14.0",
+      "asset": "947343849",
+      "pkg": null,
+      "product": "FM-1_8915",
+      "size": 616708,
+      "sha256": "ad920d09e764b4b8ede8ab2bf888434a006bcdbdfce414402be740dbd1f98b3b",
       "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/grownseed/sum-1"
+      "beta": false,
+      "published": "2026-12-26T16:09:53Z"
     },
     {
       "id": "switchblade",
