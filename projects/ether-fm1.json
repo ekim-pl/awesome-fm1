@@ -1,0 +1,51 @@
+{
+  "id": "ether-fm1",
+  "name": "Ether-FM1",
+  "author": "lelacnoir-lab",
+  "summary": "String ensemble and solo synthesizer with layering and keyboard splits.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/lelacnoir-lab/Ether-FM1"
+  },
+  "updated": "2026-12-28T09:40:57Z",
+  "recommended": {
+    "release": "v1.9",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.9",
+      "version": "1.9",
+      "channel": "stable",
+      "publishedAt": "2026-12-15T05:17:24Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/lelacnoir-lab/Ether-FM1/releases/download/v1.9/ETHER-1.9-FM1.fwsc",
+          "size": 611159,
+          "sha256": "f016dd0a0bfc99d0f74601af2282f8885901f63e2c0312a1def2b9945292abe2",
+          "product": "FM-1_28401801",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "lelacnoir-lab/Ether-FM1",
+            "tag": "v1.9",
+            "assetId": "883427341"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/lelacnoir-lab/Ether-FM1/releases/tag/v1.9"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:40:57Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

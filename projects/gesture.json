@@ -1,0 +1,83 @@
+{
+  "id": "gesture",
+  "name": "GESTURE",
+  "author": "lelacnoir-lab",
+  "summary": "A chord-controlled orchestral instrument with replaceable musical phrases.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/lelacnoir-lab/GESTURE"
+  },
+  "updated": "2026-12-28T09:40:57Z",
+  "recommended": {
+    "release": "v2.1.2",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v2.1.1",
+      "version": "2.1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-26T17:09:30Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/lelacnoir-lab/GESTURE/releases/download/v2.1.1/GESTURE-2.1.1-EN-FM1.fwsc",
+          "size": 611166,
+          "sha256": "40035be94d6250ad4704cd9796d9ac2ac5f207b479dd68c1d159ce1b72f0f5ea",
+          "product": "FM-1_947211",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "lelacnoir-lab/GESTURE",
+            "tag": "v2.1.1",
+            "assetId": "947617402"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/lelacnoir-lab/GESTURE/releases/tag/v2.1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:40:57Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v2.1.2",
+      "version": "2.1.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-28T06:25:04Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/lelacnoir-lab/GESTURE/releases/download/v2.1.2/GESTURE-2.1.2-EN-FM1.fwsc",
+          "size": 611166,
+          "sha256": "4fd34011ec273eb0a26edac38370fc2475e9f4b28960a97e8463e05a099e0cf9",
+          "product": "FM-1_947211",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "lelacnoir-lab/GESTURE",
+            "tag": "v2.1.2",
+            "assetId": "956653429"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/lelacnoir-lab/GESTURE/releases/tag/v2.1.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:40:57Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

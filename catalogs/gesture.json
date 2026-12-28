@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-28T09:40:57Z",
+  "firmwares": [
+    {
+      "id": "gesture",
+      "name": "GESTURE",
+      "author": "lelacnoir-lab",
+      "kind": "synth",
+      "what": "A chord-controlled orchestral instrument with replaceable musical phrases.",
+      "version": "2.1.2",
+      "site": "https://github.com/lelacnoir-lab/GESTURE",
+      "repo": "lelacnoir-lab/GESTURE",
+      "tag": "v2.1.2",
+      "asset": "956653429",
+      "pkg": null,
+      "product": "FM-1_947211",
+      "size": 611166,
+      "sha256": "4fd34011ec273eb0a26edac38370fc2475e9f4b28960a97e8463e05a099e0cf9",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-28T06:25:04Z"
+    }
+  ]
+}

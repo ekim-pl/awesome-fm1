@@ -109,7 +109,7 @@ def verify(row):
     return dict(row, product=product, sha256=digest)
 
 
-def refresh(inputs, previous, blocked, workers=5):
+def refresh(inputs, previous, blocked, workers=5, *, publisher_only=()):
     old = {r['id']: r for r in previous}
     counts = Counter()
     pending = {}
@@ -126,7 +126,8 @@ def refresh(inputs, previous, blocked, workers=5):
             identity = row.get('sha256') or row['pkg']
             if identity in seen and row['pkg'] not in seen and key not in pending:
                 alternatives.setdefault(identity, []).append(row)
-            if identity in blocked or identity in seen or key in pending:
+            if ((row['repo'] or '').lower() in publisher_only
+                    or identity in blocked or identity in seen or key in pending):
                 counts['duplicate or excluded'] += 1
                 continue
             seen.update((identity, row['pkg']))
@@ -185,7 +186,8 @@ def main():
               for name in ('mutant', 'tfh', 'third-party')}
     if not all(inputs.values()):
         raise ValueError('Empty source snapshot')
-    rows, counts = refresh(inputs, previous['firmwares'], catalog.exclusions(index['projects']))
+    rows, counts = refresh(inputs, previous['firmwares'], catalog.exclusions(index['projects']),
+                           publisher_only=catalog.publisher_only_repositories(ROOT))
     if not rows or len(rows) < len(previous['firmwares']) * 0.9:
         raise ValueError(f'Unexpected loss of imports: {counts}')
     if rows != previous['firmwares']:

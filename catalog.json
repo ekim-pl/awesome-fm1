@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:02:06Z",
+  "updated": "2026-12-28T09:40:57Z",
   "firmwares": [
     {
       "id": "arbi-mpe",
@@ -378,6 +378,25 @@
       "published": "2026-12-26T17:56:42Z"
     },
     {
+      "id": "ether-fm1",
+      "name": "Ether-FM1",
+      "author": "lelacnoir-lab",
+      "kind": "synth",
+      "what": "String ensemble and solo synthesizer with layering and keyboard splits.",
+      "version": "1.9",
+      "site": "https://github.com/lelacnoir-lab/Ether-FM1",
+      "repo": "lelacnoir-lab/Ether-FM1",
+      "tag": "v1.9",
+      "asset": "883427341",
+      "pkg": null,
+      "product": "FM-1_28401801",
+      "size": 611159,
+      "sha256": "f016dd0a0bfc99d0f74601af2282f8885901f63e2c0312a1def2b9945292abe2",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-15T05:17:24Z"
+    },
+    {
       "id": "exs-mt4",
       "name": "EXS/MT4",
       "author": "Exsiderurgica",
@@ -575,6 +594,25 @@
       "chip": "unknown",
       "beta": true,
       "published": "2026-12-22T08:18:38Z"
+    },
+    {
+      "id": "gesture",
+      "name": "GESTURE",
+      "author": "lelacnoir-lab",
+      "kind": "synth",
+      "what": "A chord-controlled orchestral instrument with replaceable musical phrases.",
+      "version": "2.1.2",
+      "site": "https://github.com/lelacnoir-lab/GESTURE",
+      "repo": "lelacnoir-lab/GESTURE",
+      "tag": "v2.1.2",
+      "asset": "956653429",
+      "pkg": null,
+      "product": "FM-1_947211",
+      "size": 611166,
+      "sha256": "4fd34011ec273eb0a26edac38370fc2475e9f4b28960a97e8463e05a099e0cf9",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-28T06:25:04Z"
     },
     {
       "id": "granular-1",
@@ -6481,23 +6519,6 @@
       "site": "https://github.com/SikkenWorks/ETCH"
     },
     {
-      "name": "Ether-FM1",
-      "author": "lelacnoir-lab",
-      "version": "1.9",
-      "kind": "other",
-      "date": "2026-12-15",
-      "size": 611159,
-      "product": "FM-1_28401801",
-      "sha256": "f016dd0a0bfc99d0f74601af2282f8885901f63e2c0312a1def2b9945292abe2",
-      "id": "mutant-ether-fm1",
-      "pkg": "https://github.com/lelacnoir-lab/Ether-FM1/releases/download/v1.9/ETHER-1.9-FM1.fwsc",
-      "repo": "lelacnoir-lab/Ether-FM1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/lelacnoir-lab/Ether-FM1"
-    },
-    {
       "name": "evenkeel-fm1",
       "author": "BestChickCorea",
       "version": "0.9.27",
@@ -12283,23 +12304,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/jdr377/geomeusic"
-    },
-    {
-      "name": "GESTURE",
-      "author": "lelacnoir-lab",
-      "version": "2.1.1",
-      "kind": "other",
-      "date": "2026-12-26",
-      "size": 611166,
-      "product": "FM-1_947211",
-      "sha256": "40035be94d6250ad4704cd9796d9ac2ac5f207b479dd68c1d159ce1b72f0f5ea",
-      "id": "mutant-gesture",
-      "pkg": "https://github.com/lelacnoir-lab/GESTURE/releases/download/v2.1.1/GESTURE-2.1.1-EN-FM1.fwsc",
-      "repo": "lelacnoir-lab/GESTURE",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/lelacnoir-lab/GESTURE"
     },
     {
       "name": "ghettomachine",
@@ -23687,23 +23691,6 @@
       "card": "https://mutant.cloud/shots/sill.png?v=b4367cca"
     },
     {
-      "name": "Sillage",
-      "author": "lelacnoir-lab",
-      "version": "3.9.1",
-      "kind": "other",
-      "date": "2026-12-08",
-      "size": 610403,
-      "product": "FM-1_946391",
-      "sha256": "c79d4af9488776caedbfe8baee9fae48deafab9de9e4b00d123bc3aa175dc840",
-      "id": "mutant-sillage",
-      "pkg": "https://github.com/lelacnoir-lab/Sillage/releases/download/v3.9.1/Sillage.fwsc",
-      "repo": "lelacnoir-lab/Sillage",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/lelacnoir-lab/Sillage"
-    },
-    {
       "name": "Sillon",
       "author": "GT RedLink",
       "version": "2.1.0",
@@ -28973,6 +28960,25 @@
       "sha256": "bc5f0bd336c0119ae190501f30c1f0fbb20319dadcba1d33610f1592f3d64cfe",
       "chip": "unknown",
       "beta": true
+    },
+    {
+      "id": "sillage",
+      "name": "Sillage",
+      "author": "lelacnoir-lab",
+      "kind": "groove",
+      "what": "Eight-track groovebox with wavetable synthesis, polymetric sequencing, and live performance controls.",
+      "version": "3.9.1",
+      "site": "https://github.com/lelacnoir-lab/Sillage",
+      "repo": "lelacnoir-lab/Sillage",
+      "tag": "v3.9.1",
+      "asset": "851320913",
+      "pkg": null,
+      "product": "FM-1_946391",
+      "size": 610403,
+      "sha256": "c79d4af9488776caedbfe8baee9fae48deafab9de9e4b00d123bc3aa175dc840",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T16:39:32Z"
     },
     {
       "id": "sloop",

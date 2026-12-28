@@ -51,6 +51,15 @@ def exclusions(projects):
     return blocked
 
 
+def publisher_only_repositories(root):
+    path = root / 'config/publishers.json'
+    if not path.is_file():
+        return set()
+    publishers = json.loads(path.read_bytes())
+    return {entry['repository'].lower() for entry in publishers.values()
+            if entry['type'] == 'github-release' and entry.get('excludeAutomaticImports')}
+
+
 def newer(candidate, current):
     if candidate.get('version') and candidate.get('version') == current.get('version'):
         return False
@@ -79,6 +88,7 @@ def with_imports(root, combined, projects):
     imported = json.loads(path.read_bytes())
     validate(imported)
     blocked = exclusions(projects)
+    publisher_only = publisher_only_repositories(root)
     reviewed = combined['firmwares']
     blocked.update(r['sha256'] for r in reviewed if 'sha256' in r)
     rows = {r['id']: r for r in reviewed}
@@ -93,7 +103,7 @@ def with_imports(root, combined, projects):
             matches.setdefault(key(row), []).append(row)
     offers = {}
     for row in imported['firmwares']:
-        if row['sha256'] in blocked:
+        if row['sha256'] in blocked or (row.get('repo') or '').lower() in publisher_only:
             continue
         blocked.add(row['sha256'])
         offers.setdefault(key(row), []).append(row)

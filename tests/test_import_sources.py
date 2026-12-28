@@ -94,6 +94,26 @@ class ImportTests(unittest.TestCase):
             self.assertEqual(merge(dict(self.original, beta=True))['one'], current)
             self.assertEqual(merge(dict(self.original, version='0.5'))['one'], current)
 
+    def test_publisher_only_repository_cannot_return_through_automatic_imports(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'config').mkdir()
+            (root / 'imports').mkdir()
+            publishers = {'one': {'type': 'github-release', 'repository': 'Alice/One',
+                                  'excludeAutomaticImports': True}}
+            (root / 'config/publishers.json').write_text(json.dumps(publishers))
+            publisher_only = catalog.publisher_only_repositories(root)
+            with patch.object(sources, 'verify') as verify:
+                rows, _ = sources.refresh({'mutant': [self.row]}, [self.original], set(),
+                                          publisher_only=publisher_only)
+                self.assertEqual(rows, [])
+                verify.assert_not_called()
+
+            current = dict(self.row, version='1.0', sha256='a' * 64)
+            base = dict(updated='2026-01-01T00:00:00Z', firmwares=[current])
+            (root / 'imports/verified.json').write_text(json.dumps(dict(base, firmwares=[self.original])))
+            self.assertEqual(catalog.with_imports(root, base, [])['firmwares'], [current])
+
     def test_version_order_and_release_channels(self):
         self.assertTrue(catalog.newer(dict(version='v2.10'), dict(version='2.9')))
         self.assertFalse(catalog.newer(dict(version='1.0', date='2026-03-01'),

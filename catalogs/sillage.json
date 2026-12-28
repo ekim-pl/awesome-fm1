@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-28T09:40:57Z",
+  "firmwares": [
+    {
+      "id": "sillage",
+      "name": "Sillage",
+      "author": "lelacnoir-lab",
+      "kind": "groove",
+      "what": "Eight-track groovebox with wavetable synthesis, polymetric sequencing, and live performance controls.",
+      "version": "3.9.1",
+      "site": "https://github.com/lelacnoir-lab/Sillage",
+      "repo": "lelacnoir-lab/Sillage",
+      "tag": "v3.9.1",
+      "asset": "851320913",
+      "pkg": null,
+      "product": "FM-1_946391",
+      "size": 610403,
+      "sha256": "c79d4af9488776caedbfe8baee9fae48deafab9de9e4b00d123bc3aa175dc840",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-08T16:39:32Z"
+    }
+  ]
+}

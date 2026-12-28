@@ -1,0 +1,51 @@
+{
+  "id": "sillage",
+  "name": "Sillage",
+  "author": "lelacnoir-lab",
+  "summary": "Eight-track groovebox with wavetable synthesis, polymetric sequencing, and live performance controls.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://github.com/lelacnoir-lab/Sillage"
+  },
+  "updated": "2026-12-28T09:40:57Z",
+  "recommended": {
+    "release": "v3.9.1",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v3.9.1",
+      "version": "3.9.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-08T16:39:32Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/lelacnoir-lab/Sillage/releases/download/v3.9.1/Sillage.fwsc",
+          "size": 610403,
+          "sha256": "c79d4af9488776caedbfe8baee9fae48deafab9de9e4b00d123bc3aa175dc840",
+          "product": "FM-1_946391",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "lelacnoir-lab/Sillage",
+            "tag": "v3.9.1",
+            "assetId": "851320913"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/lelacnoir-lab/Sillage/releases/tag/v3.9.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:40:57Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
