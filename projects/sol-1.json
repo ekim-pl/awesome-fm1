@@ -7,7 +7,7 @@
     "synth"
   ],
   "links": {
-    "card": "https://ekim-pl.github.io/awesome-fm1/images/sol-1.webp",
+    "card": "https://raw.githubusercontent.com/ekim-pl/solfeggio-fm1/main/assets/sol-1.webp",
     "site": "https://ekim-pl.github.io/solfeggio-fm1/",
     "manual": "https://github.com/ekim-pl/solfeggio-fm1/blob/main/docs/player.md"
   },
