@@ -1,17 +1,23 @@
 # DanZai firmware verification
 
-Inspected on 6 December 2026 using the [DanZai firmware directory](https://danzaimusic.com/firmware/) and its linked installers.
+Packages were identified through the [DanZai firmware directory](https://danzaimusic.com/firmware/) and its linked installers.
+
+## BANG BANG 2.0.3
+
+On 28 December 2026 UTC, the [publisher installer](https://danzaimusic.com/firmware/bangbang/install/) identified version 2.0.3 and linked a single FWSC package for THE CREW. The [package](https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-2.0.3-crew.fwsc) passed the FWSC header, file table, firmware and loader CRC checks. It is 609,744 bytes and identifies as `FM-1_900`. Its SHA-256 is `c00de8b82416098954b4c9d705a03a6435011cc45ab5c060fbb059354ae9d82a`.
+
+The browser installer also writes separate vocal data after flashing. Use DanZai's installer for that step. Hardware installation and chip compatibility remain unverified for this package.
 
 ## BANG BANG 1.2.1
 
-The [publisher installer](https://danzaimusic.com/firmware/bangbang/install/) points to two FWSC packages. Both pass the repository's FWSC header, file table, firmware and loader CRC checks. Both are 610,090 bytes and identify as `FM-1_900`.
+On 6 December 2026, the installer for version 1.2.1 pointed to two FWSC packages. Both passed the repository's FWSC header, file table, firmware and loader CRC checks. Both are 610,090 bytes and identify as `FM-1_900`.
 
 | Installer option | SHA-256 |
 | --- | --- |
 | [THE PUPPET](https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-1.2.1.fwsc) | `3980de26b60a25d5f07c835ea9f1e7c37dd1ecd7b68c62a3b3d53bd1f88b6380` |
 | [THE CREW](https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-1.2.1-crew.fwsc) | `30d4c35a1292660703ae87acf9712cb47b7e47e0f250bc4dd6443358345cc6bb` |
 
-THE PUPPET is the publisher's default and the legacy catalog recommendation. The browser installer also writes the robot vocal sample from a separate BBDATA file after flashing. Use DanZai's installer for that step. Hardware installation and chip compatibility remain unverified for both FWSC hashes.
+THE PUPPET was the publisher's default for 1.2.1. The browser installer also writes the robot vocal sample from a separate BBDATA file after flashing. Use DanZai's installer for that step. Hardware installation and chip compatibility remain unverified for both FWSC hashes.
 
 ## Browser installation
 

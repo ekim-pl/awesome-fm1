@@ -10,10 +10,10 @@
     "site": "https://danzaimusic.com/firmware/bangbang/",
     "install": "https://danzaimusic.com/firmware/bangbang/install/"
   },
-  "updated": "2026-12-06T19:57:19Z",
+  "updated": "2026-12-28T18:43:10Z",
   "recommended": {
-    "release": "v1.2.1",
-    "artifact": "puppet"
+    "release": "v2.0.3",
+    "artifact": "crew"
   },
   "releases": [
     {
@@ -60,6 +60,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-06T19:57:19Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v2.0.3",
+      "version": "2.0.3",
+      "channel": "stable",
+      "notes": "THE CREW screen. Use DanZai's browser installer to load the separate vocal data.",
+      "artifacts": [
+        {
+          "id": "crew",
+          "format": "fwsc",
+          "url": "https://danzaimusic.com/firmware/bangbang/install/files/bangbang-fm1-2.0.3-crew.fwsc",
+          "size": 609744,
+          "sha256": "c00de8b82416098954b4c9d705a03a6435011cc45ab5c060fbb059354ae9d82a",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "docs/danzai-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T18:43:10Z",
             "method": "fwsc-structure-crc"
           }
         }
