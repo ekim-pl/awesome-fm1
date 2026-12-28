@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "remanence",
@@ -7,18 +7,18 @@
       "author": "jaak-stjaaques",
       "kind": "groove",
       "what": "A live looper with a single tape loop that progressively degrades during playback.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "site": "https://github.com/jaak-stjaaques/Remanence",
-      "repo": "jaak-stjaaques/Remanence",
-      "tag": "v0.0.1",
-      "asset": "903253890",
-      "pkg": null,
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.2/remanence-0.0.2.fwsc",
       "product": "FM-1_736218",
       "size": 612222,
-      "sha256": "6f0bcd53058d4b2a2936666f18cd1b945099a1ed3dbf6c58d30e03a1fc19abb4",
+      "sha256": "87868d616ef8da709bb840406150330cfee1d0973be85474fb6aa178bca919c0",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-18T22:11:40Z"
+      "published": "2026-12-19T20:19:49Z"
     }
   ]
 }

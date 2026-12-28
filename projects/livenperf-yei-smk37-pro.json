@@ -10,9 +10,9 @@
     "site": "https://github.com/jimmhyaraya/livenperf-yei",
     "install": "https://livenperf.jimmhy.band/yei/install/"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.2",
+    "release": "v0.6.7",
     "artifact": "default"
   },
   "releases": [
@@ -44,6 +44,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.6.7",
+      "version": "0.6.7",
+      "channel": "beta",
+      "publishedAt": "2026-12-23T14:13:40Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jimmhyaraya/livenperf-yei/releases/download/v0.6.7/livenperf-yei-smk37-pro-0.6.7.fwsc",
+          "size": 651566,
+          "sha256": "41b2ef4d1332db6b9465669f00fb1da077462bf8369c262994f38c1e1e5eea40",
+          "product": "SMK-37 Pro_568067",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jimmhyaraya/livenperf-yei/releases/tag/v0.6.7"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

@@ -13,9 +13,9 @@
     "manual": "https://jazzyrhythmer.github.io/fmpc3000/manual/"
   },
   "license": "GPL-3.0-only",
-  "updated": "2026-12-09T22:23:37Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "drum-v0.1.0",
+    "release": "drum-v0.1.1",
     "artifact": "default"
   },
   "releases": [
@@ -71,6 +71,56 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-09T22:23:37Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drum-v0.1.1",
+      "version": "0.1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-10T12:19:24Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/fmpc3000/releases/download/drum-v0.1.1/fmpc3000-0.1.1.fwsc",
+          "size": 609649,
+          "sha256": "89706825c322e08e8affec44e48f5c1859c828dbb86ea5aa0d4565a3a4c9ee4a",
+          "product": "FM-1_3000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/fmpc3000/releases/tag/drum-v0.1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
+            "method": "fwsc-structure-crc"
+          }
+        },
+        {
+          "id": "bluetooth",
+          "format": "fwsc",
+          "url": "https://github.com/jazzyrhythmer/fmpc3000/releases/download/drum-v0.1.1/fmpc3000-0.1.1-bluetooth.fwsc",
+          "size": 609649,
+          "sha256": "9b7fdcdce9048acb04de08abd785515847fe8dc60e6133e3cf729390e25bd820",
+          "product": "FM-1_3000",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jazzyrhythmer/fmpc3000/releases/tag/drum-v0.1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

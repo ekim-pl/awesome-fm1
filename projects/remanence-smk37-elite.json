@@ -9,9 +9,9 @@
   "links": {
     "site": "https://github.com/jaak-stjaaques/Remanence"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.0.1",
+    "release": "v0.0.2",
     "artifact": "default"
   },
   "releases": [
@@ -43,6 +43,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.0.2",
+      "version": "0.0.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T20:19:49Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.2/remanence-0.0.2-smk37-elite.fwsc",
+          "size": 651327,
+          "sha256": "cd68b3278cb279721a3d1df6aaced01e314241cb720f5f42775f0c9a7cb20c8d",
+          "product": "SMK-37 Elite_990",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jaak-stjaaques/Remanence/releases/tag/v0.0.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

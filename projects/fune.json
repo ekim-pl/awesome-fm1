@@ -10,9 +10,9 @@
     "site": "https://github.com/hugelton/Fune",
     "install": "https://hugelton.com/fune/install/"
   },
-  "updated": "2026-12-19T18:27:09Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.0.3-alpha",
+    "release": "v0.0.4-alpha",
     "artifact": "default"
   },
   "releases": [
@@ -44,6 +44,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:27:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.0.4-alpha",
+      "version": "0.0.4-alpha",
+      "channel": "beta",
+      "publishedAt": "2026-12-22T08:18:38Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/hugelton/Fune/releases/download/v0.0.4-alpha/fune-fm1.fwsc",
+          "size": 612223,
+          "sha256": "71910dbc70aace9bf2e09dfd88a9ee9fb45840354fe4c592fbaf899820fd7198",
+          "product": "FM-1_1300",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/hugelton/Fune/releases/tag/v0.0.4-alpha"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

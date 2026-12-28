@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:26:56Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "jt-80x0",
@@ -7,19 +7,19 @@
       "author": "Kris (bk40-home)",
       "kind": "synth",
       "what": "JP-8000/JP-8080-style virtual analog synthesizer for the FM-1 with Super Saw, split and dual modes, an arpeggiator and effects.",
-      "version": "4.5",
+      "version": "4.6",
       "site": "https://github.com/bk40-home/M-vance",
       "editor": "https://bk40-home.github.io/M-vance/sim/bank/editor.html",
       "repo": "bk40-home/M-vance",
-      "tag": "v4.5",
-      "asset": "924179817",
+      "tag": "v4.6",
+      "asset": "955372375",
       "pkg": null,
-      "product": "FM-1_968085",
+      "product": "FM-1_968086",
       "size": 612394,
-      "sha256": "3a73006169917d09eabe66dd1e6ffba6808da36ff0d41b2717fc243f6cf7a609",
+      "sha256": "05d9f368029a815c7e56806648aaa89011d57e9111a1f202e972bf62ecb414d0",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-22T22:03:35Z"
+      "published": "2026-12-28T00:59:43Z"
     }
   ]
 }

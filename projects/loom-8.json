@@ -10,9 +10,9 @@
   "links": {
     "site": "https://github.com/charlesvestal/fm1-loom"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.40",
+    "release": "v0.44",
     "artifact": "default"
   },
   "releases": [
@@ -44,6 +44,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.44",
+      "version": "0.44",
+      "channel": "stable",
+      "publishedAt": "2026-12-26T10:32:23Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.44/loom-0.44.fwsc",
+          "size": 723220,
+          "sha256": "0ff1bc1ec7fb712e4785438f0348330f9bea7fc889c4ddbb872d9883ee59c2b3",
+          "product": "FM-1_10004400",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "charlesvestal/fm1-loom",
+            "tag": "v0.44",
+            "assetId": "945838620"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/charlesvestal/fm1-loom/releases/tag/v0.44"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

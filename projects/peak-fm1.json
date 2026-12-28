@@ -12,9 +12,9 @@
     "manual": "https://infoarchivio01-cpu.github.io/peak-fm1/guide/"
   },
   "license": "MPL-2.0",
-  "updated": "2026-12-26T12:18:20Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.17",
+    "release": "v0.18.1",
     "artifact": "default"
   },
   "releases": [
@@ -46,6 +46,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-26T12:18:20Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.18.1",
+      "version": "0.18.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-27T14:02:12Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/infoarchivio01-cpu/peak-fm1/releases/download/v0.18.1/peak-0.18.1.fwsc",
+          "size": 616895,
+          "sha256": "0f2130bb51ebd0f86c90932b236a2c8148e101cacef60f001ec5964a2d9e5135",
+          "product": "FM-1_83001801",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "infoarchivio01-cpu/peak-fm1",
+            "tag": "v0.18.1",
+            "assetId": "952550694"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/infoarchivio01-cpu/peak-fm1/releases/tag/v0.18.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

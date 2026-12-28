@@ -8,17 +8,17 @@
   ],
   "links": {
     "site": "https://danzaimusic.com/firmware/sampla/",
-    "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html"
+    "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6.1-Installer.html"
   },
-  "updated": "2026-12-06T23:35:04Z",
+  "updated": "2026-12-28T08:57:43Z",
   "recommended": null,
   "releases": [],
   "extensions": {
     "embeddedFirmware": {
-      "version": "1.6",
+      "version": "1.6.1",
       "product": "FM-1_987",
       "size": 612225,
-      "sha256": "7fb613e3db2a54ef2e20e3357120483e7edb23cce323feb128a84f4a1c33d855"
+      "sha256": "1512a69e476c4c60f35418a611dce5b0ffc71ecbe53115cb9cf581edc7aab8a4"
     }
   }
 }

@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-28T09:01:27Z",
+  "firmwares": [
+    {
+      "id": "s1vave",
+      "name": "S1Vave",
+      "author": "Andrew GG",
+      "kind": "synth",
+      "what": "Dual-oscillator synthesizer inspired by the Roland SH-101 and S-1.",
+      "version": "3.0",
+      "site": "https://andrewgg.one/s1vave/",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/AndrewGG88/S1Vave/releases/download/v3.0/s1vave-3.0.fwsc",
+      "product": "FM-1_950",
+      "size": 610259,
+      "sha256": "fb9cd40a34c2a660b12962fbd241315ac444ea849a9e873c4ebbad447639a25b",
+      "chip": "unknown",
+      "beta": false,
+      "published": "2026-12-27T17:22:33Z"
+    }
+  ]
+}

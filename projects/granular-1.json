@@ -9,9 +9,9 @@
   "links": {
     "site": "https://github.com/psharp5/granular-1"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v1.0",
+    "release": "v1.1",
     "artifact": "default"
   },
   "releases": [
@@ -43,6 +43,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.1",
+      "version": "1.1",
+      "channel": "stable",
+      "publishedAt": "2026-12-20T02:52:15Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/psharp5/granular-1/releases/download/v1.1/GRANULAR-1-FM-1_00000005.fwsc",
+          "size": 174236,
+          "sha256": "1cd4bd11d7788b2c455a314b38702ee0f50e1d912bda5c9ff4707aaebdbd1372",
+          "product": "FM-1_00000005",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "psharp5/granular-1",
+            "tag": "v1.1",
+            "assetId": "908759771"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/psharp5/granular-1/releases/tag/v1.1"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

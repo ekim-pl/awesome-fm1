@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:27:09Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "fune-smk37-pro",
@@ -7,19 +7,19 @@
       "author": "Hügelton Instruments",
       "kind": "groove",
       "what": "A multitrack music studio from Hügelton. The publisher labels this keyboard build alpha and reports it as untested on hardware.",
-      "version": "0.0.3-alpha",
+      "version": "0.0.4-alpha",
       "site": "https://github.com/hugelton/Fune",
       "install": "https://hugelton.com/fune/install/",
-      "repo": "hugelton/Fune",
-      "tag": "v0.0.3-alpha",
-      "asset": "806553057",
-      "pkg": null,
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/hugelton/Fune/releases/download/v0.0.4-alpha/fune-smk37-pro.fwsc",
       "product": "SMK-37 Pro_913",
       "size": 653202,
-      "sha256": "0dfa5651de07dfe78fcc6520f0407150f2fcad362011d3b038ec20079526fa3e",
+      "sha256": "87ae01aabb8b1e223a883d17e0dc6c3e50d0fe69701380d1e429d3a0d2642b35",
       "chip": "unknown",
       "beta": true,
-      "published": "2026-11-29T00:47:29Z"
+      "published": "2026-12-22T08:18:38Z"
     }
   ]
 }

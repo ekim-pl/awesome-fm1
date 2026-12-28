@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:27:09Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "fune",
@@ -7,19 +7,19 @@
       "author": "Hügelton Instruments",
       "kind": "groove",
       "what": "A multitrack music studio from Hügelton. The publisher labels the FM-1 build beta.",
-      "version": "0.0.3-alpha",
+      "version": "0.0.4-alpha",
       "site": "https://github.com/hugelton/Fune",
       "install": "https://hugelton.com/fune/install/",
-      "repo": "hugelton/Fune",
-      "tag": "v0.0.3-alpha",
-      "asset": "806553066",
-      "pkg": null,
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/hugelton/Fune/releases/download/v0.0.4-alpha/fune-fm1.fwsc",
       "product": "FM-1_1300",
       "size": 612223,
-      "sha256": "f08eb467cf37feac2f76f8dae7bb2ca4cc174344f37bb9ebf2de1cf746197fba",
+      "sha256": "71910dbc70aace9bf2e09dfd88a9ee9fb45840354fe4c592fbaf899820fd7198",
       "chip": "unknown",
       "beta": true,
-      "published": "2026-11-29T00:47:29Z"
+      "published": "2026-12-22T08:18:38Z"
     }
   ]
 }

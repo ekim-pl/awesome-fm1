@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "remanence-smk37-pro",
@@ -7,18 +7,18 @@
       "author": "jaak-stjaaques",
       "kind": "groove",
       "what": "A live looper with a single tape loop that progressively degrades during playback.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "site": "https://github.com/jaak-stjaaques/Remanence",
-      "repo": "jaak-stjaaques/Remanence",
-      "tag": "v0.0.1",
-      "asset": "903253891",
-      "pkg": null,
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.2/remanence-0.0.2-smk37.fwsc",
       "product": "SMK-37 Pro_990",
       "size": 651327,
-      "sha256": "5dd7cb8dafa0ac02d4b7d19df648d04919398ab16fe46b14bedd8a4c1a04e262",
+      "sha256": "db1a6e545a89bcd8770ff042b9efc339b222d84f19ee099967fb4be798703b8e",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-18T22:11:40Z"
+      "published": "2026-12-19T20:19:49Z"
     }
   ]
 }

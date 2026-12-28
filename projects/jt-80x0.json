@@ -12,9 +12,9 @@
     "manual": "https://bk40-home.github.io/M-vance/cheatsheet.html"
   },
   "license": "GPL-3.0",
-  "updated": "2026-12-26T20:26:56Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v4.5",
+    "release": "v4.6",
     "artifact": "default"
   },
   "releases": [
@@ -45,6 +45,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-26T20:26:56Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v4.6",
+      "version": "4.6",
+      "channel": "stable",
+      "publishedAt": "2026-12-28T00:59:43Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/bk40-home/M-vance/releases/download/v4.6/jt80x0-4.6.fwsc",
+          "size": 612394,
+          "sha256": "05d9f368029a815c7e56806648aaa89011d57e9111a1f202e972bf62ecb414d0",
+          "product": "FM-1_968086",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "bk40-home/M-vance",
+            "tag": "v4.6",
+            "assetId": "955372375"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/bk40-home/M-vance/releases/tag/v4.6"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

@@ -43,6 +43,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [Flurry](https://substatica.github.io/flurry-fm1/), generative music box with snowfall-triggered notes | substatica | [Browser installer](https://substatica.github.io/flurry-fm1/install/) · [Verification](docs/flurry-verification.md) |
 | FM-1 | [PEAK](https://infoarchivio01-cpu.github.io/peak-fm1/), eight-voice synthesizer with a step sequencer (beta) | ArchivOne | [Catalog](catalogs/peak-fm1.json) · [Guide](https://infoarchivio01-cpu.github.io/peak-fm1/guide/) · [Verification](docs/peak-fm1-verification.md) |
 | FM-1 | [DCO-2](https://github.com/fredconte-code/dco-2), six-voice synthesizer inspired by the Roland Alpha Juno-2 | Conte Audio Lab | [GitHub Releases](https://github.com/fredconte-code/dco-2/releases) · [Browser editor](https://fredconte-code.github.io/dco-2/) |
+| FM-1 / SMK-37 Pro / Elite | [S1Vave](https://andrewgg.one/s1vave/), dual-oscillator synthesizer inspired by the Roland SH-101 and S-1 | Andrew GG | [Release 3.0](https://github.com/AndrewGG88/S1Vave/releases/tag/v3.0) |
 | FM-1 | [Matrix 6000](https://github.com/fredconte-code/matrix-6000), six-voice synthesizer inspired by the Oberheim Matrix-1000, Matrix-6 and Matrix-6R | Conte Audio Lab | [GitHub Releases](https://github.com/fredconte-code/matrix-6000/releases) · [Browser editor](https://fredconte-code.github.io/matrix-6000/) |
 | FM-1 | [fm1-d50 (xrcstrecords)](https://github.com/xrcstrecords/fm1-d50), Roland D-50 emulation requiring a user-supplied D-50 data file | xrcstrecords | [Browser installer](https://xrcstrecords.github.io/fm1-d50/install/) · [Verification](docs/fm1-d50-xrcstrecords-verification.md) |
 | FM-1 | [Solinaesque](https://github.com/rev3rend/solinaesque) | R. Luke DuBois | [Browser installer](https://rev3rend.github.io/solinaesque/webapp/installer/) |
@@ -60,7 +61,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
 | FM-1 | [EXS/MT4](https://exsiderurgica.github.io/turing-groovebox-site/mt4/), four-voice generative groovebox | Exsiderurgica | [Verification](docs/exs-mt4-verification.md) |
 | FM-1 | [BANG BANG](https://danzaimusic.com/firmware/bangbang/), generative groovebox | DanZai | [Verification](docs/danzai-verification.md) |
-| FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6-Installer.html) |
+| FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6.1-Installer.html) |
 | FM-1 | [SUPER16](https://danzaimusic.com/firmware/super16/), 16-bit console-inspired groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) |
 | FM-1 | [NES](https://danzaimusic.com/firmware/nes/), NES-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html) |
 | FM-1 | [SMS2](https://danzaimusic.com/firmware/sms2/), Master System II-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html) |
@@ -87,7 +88,7 @@ See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommende
 
 ### fm1-dock modules
 
-Install KR-1, ROBOTIQUE 3, FREEVERB, KLINGKLANG 0.3.3 and VARIA 0.3.1 from the [fm1-dock module catalog](https://joakimeriksson.github.io/fm1-dock/#modules). The [fm1-dock 1.2.0 notes](docs/fm1-dock-1.2.0-verification.md) list all six new modules and twelve updates.
+Install KR-1, ROBOTIQUE 3, FREEVERB, KLINGKLANG 0.3.3 and VARIA 0.3.1 from the [fm1-dock module catalog](https://joakimeriksson.github.io/fm1-dock/#modules). Santein also offers [ROBOTIQUE 4](https://github.com/Santein/fm1-robotique/releases/tag/v4) as a standalone module download. The [fm1-dock 1.2.0 notes](docs/fm1-dock-1.2.0-verification.md) list all six new modules and twelve updates.
 
 ### Publisher downloads
 

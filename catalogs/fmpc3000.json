@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:23:37Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "fmpc3000",
@@ -7,20 +7,20 @@
       "author": "Jazzy Rhythmer",
       "kind": "groove",
       "what": "Lo-fi sampler for the M-VAVE FM-1 with four user samples, eight sequencer tracks, on-device sample chopping and MPC3000-style swing.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "site": "https://jazzyrhythmer.github.io/fmpc3000/",
       "editor": "https://jazzyrhythmer.github.io/fmpc3000/webapp/editor/",
       "install": "https://jazzyrhythmer.github.io/fmpc3000/webapp/installer/",
-      "repo": "jazzyrhythmer/fmpc3000",
-      "tag": "drum-v0.1.0",
-      "asset": "857126792",
-      "pkg": null,
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/jazzyrhythmer/fmpc3000/releases/download/drum-v0.1.1/fmpc3000-0.1.1.fwsc",
       "product": "FM-1_3000",
       "size": 609649,
-      "sha256": "db0f9aa95c7339be38d2f86c0ac36bb5399c8b8c56e4521d10040edf0f13f00a",
+      "sha256": "89706825c322e08e8affec44e48f5c1859c828dbb86ea5aa0d4565a3a4c9ee4a",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-12-08T17:05:50Z"
+      "published": "2026-12-10T12:19:24Z"
     }
   ]
 }

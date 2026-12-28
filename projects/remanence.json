@@ -9,9 +9,9 @@
   "links": {
     "site": "https://github.com/jaak-stjaaques/Remanence"
   },
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "recommended": {
-    "release": "v0.0.1",
+    "release": "v0.0.2",
     "artifact": "default"
   },
   "releases": [
@@ -43,6 +43,35 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-19T18:49:31Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.0.2",
+      "version": "0.0.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-19T20:19:49Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/jaak-stjaaques/Remanence/releases/download/v0.0.2/remanence-0.0.2.fwsc",
+          "size": 612222,
+          "sha256": "87868d616ef8da709bb840406150330cfee1d0973be85474fb6aa178bca919c0",
+          "product": "FM-1_736218",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/jaak-stjaaques/Remanence/releases/tag/v0.0.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
             "method": "fwsc-structure-crc"
           }
         }

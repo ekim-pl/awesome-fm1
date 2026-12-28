@@ -1,0 +1,50 @@
+{
+  "id": "s1vave-smk37-pro",
+  "name": "S1Vave (SMK-37 Pro)",
+  "author": "Andrew GG",
+  "summary": "Dual-oscillator synthesizer inspired by the Roland SH-101 and S-1.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://andrewgg.one/s1vave/",
+    "manual": "https://github.com/AndrewGG88/S1Vave/blob/v3.0/docs/S1VAVE_V3_GUIDE.md"
+  },
+  "releases": [
+    {
+      "id": "v3.0",
+      "version": "3.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-27T17:22:33Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/AndrewGG88/S1Vave/releases/download/v3.0/s1vave-3.0-smk37.fwsc",
+          "size": 651450,
+          "sha256": "145ef2a75b64fa972477f918c7e3c4cdeb45a300ee8f72a3abc372f6f2d1e8e6",
+          "product": "SMK-37 Pro_950",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/AndrewGG88/S1Vave/releases/tag/v3.0",
+            "https://github.com/AndrewGG88/S1Vave/releases/download/v3.0/SHA256SUMS"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-28T09:01:27Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-28T09:01:27Z",
+  "recommended": {
+    "release": "v3.0",
+    "artifact": "default"
+  }
+}

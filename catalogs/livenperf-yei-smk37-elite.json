@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:31Z",
+  "updated": "2026-12-28T09:01:27Z",
   "firmwares": [
     {
       "id": "livenperf-yei-smk37-elite",
@@ -7,19 +7,19 @@
       "author": "jimmhyaraya",
       "kind": "synth",
       "what": "Beta firmware combining five synthesizers in a shared performance interface. The publisher reports testing installation and playback on an SMK-37 Elite.",
-      "version": "0.2",
+      "version": "0.6.7",
       "site": "https://github.com/jimmhyaraya/livenperf-yei",
       "install": "https://livenperf.jimmhy.band/yei/install/",
-      "repo": "jimmhyaraya/livenperf-yei",
-      "tag": "v0.2",
-      "asset": "903802189",
-      "pkg": null,
-      "product": "SMK-37 Elite_568020",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://github.com/jimmhyaraya/livenperf-yei/releases/download/v0.6.7/livenperf-yei-smk37-elite-0.6.7.fwsc",
+      "product": "SMK-37 Elite_568067",
       "size": 651570,
-      "sha256": "196557553cf250e9439a067f64b2cdbaaa8521e17bb9915359a3bb3deefd5d05",
+      "sha256": "a9d3d50adf41743bbc3a96a3565cb8357c615a9712fdf70b09588bd7382dda62",
       "chip": "unknown",
       "beta": true,
-      "published": "2026-12-19T00:57:49Z"
+      "published": "2026-12-23T14:13:40Z"
     }
   ]
 }
