@@ -84,7 +84,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | SMK-37 Pro / Elite | [SLOOP Multichannel](https://github.com/MiloMeowzers/mewcoder-smk37/releases/tag/v2.8.1-smk37.1), groovebox with six USB audio stems | MiloMeowzers | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | SMK-37 Pro / Elite | [Fune](https://github.com/hugelton/Fune), multitrack music studio (alpha on SMK-37) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 
-See the [website](https://ekim-pl.github.io/awesome-fm1/#catalog) for recommended versions from the published catalog. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
+See the [published catalog](https://ekim-pl.github.io/awesome-fm1/catalog.json) for recommended versions. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
 
 ### fm1-dock modules
 

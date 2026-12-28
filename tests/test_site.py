@@ -19,8 +19,8 @@ class SiteTests(unittest.TestCase):
                 prefix = "../" if lang else ""
                 with self.subTest(lang=lang):
                     self.assertIn('<html lang="en">', html)
-                    self.assertIn("Recommended firmware releases", html)
-                    self.assertIn('href="https://ekim-pl.github.io/solfeggio-fm1/">SOL-1</a> · 0.3.6</span>', html)
+                    self.assertNotIn("Recommended firmware releases", html)
+                    self.assertNotIn('id="catalog"', html)
                     self.assertIn(f'<link rel="canonical" href="{build_site.BASE}/">', html)
                     self.assertNotIn("hreflang", html)
                     self.assertNotIn('http-equiv="refresh"', html)
@@ -28,7 +28,7 @@ class SiteTests(unittest.TestCase):
                     self.assertIn(f'src="{prefix}images/flasher-en.png"', html)
                     self.assertLess(html.index(f'src="{prefix}translate.js?'),
                                     html.index("https://cdn.gtranslate.net/widgets/latest/globe.js"))
-                for url in ("https://mutant.cloud/catalog.json", prefix + "mutant/catalog.json",
+                for url in (build_site.REPO + "#firmware-directory", "https://mutant.cloud/catalog.json", prefix + "mutant/catalog.json",
                             "https://thefirmwarehub.com/",
                             "https://creativecommons.org/licenses/by/4.0/",
                             build_site.REPO + "/blob/main/LICENSE.md"):

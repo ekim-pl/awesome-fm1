@@ -41,31 +41,8 @@ ICONS = {
     'Discord': '<path d="M7 5a19 19 0 0 1 10 0l1-2m-11 2L6 3M7 5C4 6 2 11 2 17l5 3 2-3m8-12c3 1 5 6 5 12l-5 3-2-3M6 16a15 15 0 0 0 12 0"/><circle cx="8" cy="12" r="1"/><circle cx="16" cy="12" r="1"/>',
 }
 
-
-def firmware_artwork(row, prefix):
-    card = row.get('card') or ''
-    if not card.startswith(f'{BASE}/images/'):
-        return ''
-    source = prefix + card.removeprefix(f'{BASE}/')
-    return (f'<img class="firmware-artwork" src="{escape(source, quote=True)}" '
-            'alt="" width="96" height="96" loading="lazy" decoding="async"> ')
-
-
 def build():
     t = json.loads((ROOT / 'website/content.json').read_text(encoding='utf-8'))
-    feeds = [(path.name, json.loads(path.read_text(encoding='utf-8'))['firmwares'])
-             for path in sorted((ROOT / 'catalogs').glob('*.json'))]
-    projects_without_download = []
-    for filename, rows in feeds:
-        if not rows:
-            project = json.loads((ROOT / 'projects' / filename).read_text(encoding='utf-8'))
-            if site := project['links'].get('site'):
-                projects_without_download.append((site, project['name']))
-    project_list = ''.join(
-        f'<li><span translate="no" class="notranslate">{link(site, name)}</span>'
-        f' · {escape(t["noRecommendedDownload"])}</li>'
-        for site, name in projects_without_download
-    )
     OUT.mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'website/style.css', OUT / 'style.css')
     for asset in ('translate.css', 'translate.js'):
@@ -96,24 +73,16 @@ def build():
     # Legacy links keep their fragments and select a language in the widget.
     for preferred in ('', 'en', 'pl', 'zh-CN'):
         prefix = '../' if preferred else ''
-        firmware_list = ''.join(
-            f'<li>{firmware_artwork(row, prefix)}<span translate="no" class="notranslate">{link(address, row["name"]) if address else escape(row["name"])}'
-            f' · {escape(row["version"])}</span>'
-            f'{" (" + escape(t["beta"]) + ")" if row.get("beta") else ""}'
-            f' · {link(prefix + "catalogs/" + filename, t["standaloneFeed"])}</li>'
-            for filename, rows in feeds for row in rows
-            for address in [row.get("install") if "sha256" not in row else row.get("site")]
-        ) + project_list
         language_control = translation(
             f"{prefix}translate.js?v={script_version}", preferred=preferred, protected_pattern=PROTECTED_NAMES,
         )
         head = f'''{GTM}<title>Awesome FM-1 — {escape(t['directory'])}</title><meta name="description" content="{escape(t['intro'], quote=True)}"><link rel="canonical" href="{BASE}/"><link rel="icon" href="{prefix}favicon.ico?v={favicon_version}" sizes="any"><link rel="stylesheet" href="{prefix}style.css?v={style_version}"><link rel="stylesheet" href="{prefix}translate.css?v={translation_style_version}"><meta name="theme-color" content="#121817">'''
         body = f'''<a class="skip" href="#main">{t['skip']}</a><header><a class="brand" translate="no" href="{prefix or './'}"><img src="{prefix}logo.svg?v={logo_version}" alt="" width="48" height="48"><span class="brand-name">AWESOME <span>FM-1</span></span></a><nav class="languages" aria-label="Choose language">
 {language_control}</nav>{icon_link(REPO, 'GitHub', ICONS['GitHub'], 'github')}</header>
-<main id="main"><section class="hero"><div><p class="kicker">{t['eyebrow']}</p><h1>{t['title']}</h1><p class="intro">{t['intro']}</p><div class="actions">{link('#catalog', t['directory'], 'button')}{link('#contribute', t['contribute'])}</div></div><div class="synth" translate="no" aria-hidden="true"><div class="synth-top">AWESOME FM-1 <span>COMMUNITY / 001</span></div><div class="display"><span>FIND YOUR NEXT SOUND</span><svg viewBox="0 0 400 120"><path d="M0 60H25L45 12 70 108 95 12 120 108 145 12 170 108 195 12 220 108 245 12 270 108 295 12 320 108 345 12 370 60H400"/></svg><b>FM—1</b></div><div class="knobs"><i></i><i></i><i></i><span>EXPLORE<br>CREATE<br>CONTRIBUTE</span></div></div></section>
+<main id="main"><section class="hero"><div><p class="kicker">{t['eyebrow']}</p><h1>{t['title']}</h1><p class="intro">{t['intro']}</p><div class="actions">{link(REPO + '#firmware-directory', t['directory'], 'button')}{link('#contribute', t['contribute'])}</div></div><div class="synth" translate="no" aria-hidden="true"><div class="synth-top">AWESOME FM-1 <span>COMMUNITY / 001</span></div><div class="display"><span>FIND YOUR NEXT SOUND</span><svg viewBox="0 0 400 120"><path d="M0 60H25L45 12 70 108 95 12 120 108 145 12 170 108 195 12 220 108 245 12 270 108 295 12 320 108 345 12 370 60H400"/></svg><b>FM—1</b></div><div class="knobs"><i></i><i></i><i></i><span>EXPLORE<br>CREATE<br>CONTRIBUTE</span></div></div></section>
 <section class="companion"><p class="kicker">01 / FM-1 FLASHER</p><h2>{t['flasherTitle']}</h2><p>{t['flasherText']}</p><div class="links">{link(FLASHER + '/', t['flasherLink'])}{link('https://github.com/ekim-pl/android-fm1-flasher', t['flasherRepo'])}</div></section>
 <section id="contribute" class="contribute"><div><p class="kicker">02 / PULL REQUEST</p><h2>{t['joinTitle']}</h2><p>{t['joinText']}</p>{link(REPO + '/blob/main/README.md#contributing', t['guidelines'], 'button')}</div><div><ol>{''.join('<li>' + escape(step) + '</li>' for step in t['steps'])}</ol><p class="note">{t['rules']}</p></div></section>
-<section class="catalog" id="catalog"><h2>{t['catalogTitle']}</h2><p>{t['catalogText']}</p><ul>{firmware_list}</ul><p class="note">{t['verificationText']}</p><div class="links">{link(prefix + 'catalog.json', t['catalogLink'])}{link(REPO + '/blob/main/docs/firmware-repository.md', t['repositoryGuide'])}</div></section><section class="flasher-promo" aria-labelledby="flasher-promo-title"><img src="{prefix}images/flasher-en.png" alt="" width="1024" height="500" loading="lazy"><div><p class="kicker">04 / MOBILE APP</p><h2 id="flasher-promo-title">FM-1 Flasher</h2><p>{t['flasherCtaText']}</p>{link(FLASHER + '/', t['flasherLink'], 'button')}<div class="store-badges"><a href="https://ekim-pl.github.io/android-fm1-flasher/fdroid/repo/"><img alt="Get it on F-Droid" src="https://img.shields.io/badge/Get%20it%20on-F--Droid-1976D2?style=for-the-badge&amp;logo=fdroid&amp;logoColor=white"></a></div></div></section><section class="catalog"><p class="kicker">05 / EXPERIMENTAL CHANNELS</p><h2>{t['thirdTitle']}</h2><p>{t['thirdText']}</p><div class="links">{link(prefix + 'third-party/catalog.json', t['thirdLink'])}{link(REPO + '/blob/main/third-party/inventory.jsonl', t['inventoryLink'])}</div></section>
+<section class="flasher-promo" aria-labelledby="flasher-promo-title"><img src="{prefix}images/flasher-en.png" alt="" width="1024" height="500" loading="lazy"><div><p class="kicker">04 / MOBILE APP</p><h2 id="flasher-promo-title">FM-1 Flasher</h2><p>{t['flasherCtaText']}</p>{link(FLASHER + '/', t['flasherLink'], 'button')}<div class="store-badges"><a href="https://ekim-pl.github.io/android-fm1-flasher/fdroid/repo/"><img alt="Get it on F-Droid" src="https://img.shields.io/badge/Get%20it%20on-F--Droid-1976D2?style=for-the-badge&amp;logo=fdroid&amp;logoColor=white"></a></div></div></section><section class="catalog"><p class="kicker">05 / EXPERIMENTAL CHANNELS</p><h2>{t['thirdTitle']}</h2><p>{t['thirdText']}</p><div class="links">{link(prefix + 'third-party/catalog.json', t['thirdLink'])}{link(REPO + '/blob/main/third-party/inventory.jsonl', t['inventoryLink'])}</div></section>
 <section class="catalog" id="sources" aria-labelledby="sources-title">
 <h2 id="sources-title">{escape(t['sourcesTitle'])}</h2>
 <p>{escape(t['sourcesIntro'])}</p>
