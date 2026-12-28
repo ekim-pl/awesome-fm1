@@ -42,6 +42,15 @@ ICONS = {
 }
 
 
+def firmware_artwork(row, prefix):
+    card = row.get('card') or ''
+    if not card.startswith(f'{BASE}/images/'):
+        return ''
+    source = prefix + card.removeprefix(f'{BASE}/')
+    return (f'<img class="firmware-artwork" src="{escape(source, quote=True)}" '
+            'alt="" width="96" height="96" loading="lazy" decoding="async"> ')
+
+
 def build():
     t = json.loads((ROOT / 'website/content.json').read_text(encoding='utf-8'))
     feeds = [(path.name, json.loads(path.read_text(encoding='utf-8'))['firmwares'])
@@ -88,7 +97,7 @@ def build():
     for preferred in ('', 'en', 'pl', 'zh-CN'):
         prefix = '../' if preferred else ''
         firmware_list = ''.join(
-            f'<li><span translate="no" class="notranslate">{link(address, row["name"]) if address else escape(row["name"])}'
+            f'<li>{firmware_artwork(row, prefix)}<span translate="no" class="notranslate">{link(address, row["name"]) if address else escape(row["name"])}'
             f' · {escape(row["version"])}</span>'
             f'{" (" + escape(t["beta"]) + ")" if row.get("beta") else ""}'
             f' · {link(prefix + "catalogs/" + filename, t["standaloneFeed"])}</li>'
