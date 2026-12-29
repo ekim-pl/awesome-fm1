@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-29T00:00:00Z",
+  "firmwares": [
+    {
+      "id": "synwav",
+      "name": "SYNWAV",
+      "author": "Ping-Sheng Wu",
+      "kind": "other",
+      "what": "Game for two or three FM-1 units linked directly over Wi-Fi, with a solo mode against the computer. Waveform and ADSR settings shape the sound and trail of each shot.",
+      "version": "0.23",
+      "site": "https://edu.pingshengwu.com/synwav/",
+      "install": "https://edu.pingshengwu.com/synwav/install",
+      "repo": "PSW5/synwav",
+      "tag": "v0.23",
+      "asset": "952577625",
+      "pkg": null,
+      "product": "FM-1_6837002300",
+      "size": 616707,
+      "sha256": "ce5ff42f3fb989ef2b184a27365b2ac64783f0a933913ebc12bb238092998edd",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-27T14:07:36Z"
+    }
+  ]
+}
