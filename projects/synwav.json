@@ -11,7 +11,7 @@
     "manual": "https://edu.pingshengwu.com/synwav/manual.html"
   },
   "license": "GPL-3.0-only",
-  "updated": "2026-12-29T10:15:43Z",
+  "updated": "2026-12-29T10:27:10Z",
   "recommended": {
     "release": "v0.23",
     "artifact": "default"
@@ -30,7 +30,7 @@
           "size": 616707,
           "sha256": "ce5ff42f3fb989ef2b184a27365b2ac64783f0a933913ebc12bb238092998edd",
           "product": "FM-1_6837002300",
-          "legacyChip": "unknown",
+          "legacyChip": "new",
           "upstream": {
             "type": "github-release",
             "repository": "PSW5/synwav",
@@ -41,6 +41,9 @@
           "available": true,
           "evidence": [
             "https://github.com/PSW5/synwav/releases/tag/v0.23",
+            "https://github.com/PSW5/synwav/releases/download/v0.23/firmware.json",
+            "https://github.com/charlesvestal/fm1-base/blob/f5a9d4f89765a285c2d32b9acdf99bae33dc76ec/device/fm1_flash_ok.h",
+            "https://github.com/ekim-pl/awesome-fm1/blob/main/docs/synwav-verification.md#flash-compatibility",
             "https://thefirmwarehub.com/"
           ],
           "inspection": {

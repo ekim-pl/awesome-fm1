@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:15:43Z",
+  "updated": "2026-12-29T10:27:10Z",
   "firmwares": [
     {
       "id": "acid-1",
@@ -29952,7 +29952,7 @@
       "product": "FM-1_6837002300",
       "size": 616707,
       "sha256": "ce5ff42f3fb989ef2b184a27365b2ac64783f0a933913ebc12bb238092998edd",
-      "chip": "unknown",
+      "chip": "new",
       "beta": true,
       "published": "2026-12-27T14:07:36Z"
     },
