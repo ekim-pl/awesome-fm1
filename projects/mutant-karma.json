@@ -1,0 +1,61 @@
+{
+  "id": "mutant-karma",
+  "name": "KARMA",
+  "author": "Ariel Muchnik",
+  "summary": "Four-track groovebox with a drum synth, a 64-step sequencer, sampling, a vocoder and multichannel USB audio.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/",
+    "install": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/installer/",
+    "editor": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/editor/",
+    "manual": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/blob/v3.2/GUIDE.md"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-29T19:58:17Z",
+  "recommended": {
+    "release": "v3.2",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v3.2",
+      "version": "3.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-27T15:16:07Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/download/v3.2/karma-3.2.fwsc",
+          "size": 610092,
+          "sha256": "d74b008a02d8fa58e63a2e1e8b9577eb3bb4053f71b5f8ae6c01691b8cd341d8",
+          "product": "FM-1_926",
+          "legacyChip": "new",
+          "upstream": {
+            "type": "github-release",
+            "repository": "eatyourgreensstudio-dotcom/karma-fm1",
+            "tag": "v3.2",
+            "assetId": "952897176"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/tag/v3.2",
+            "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/blob/v3.2/firmware/hal/fm1_flash_id.h",
+            "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/blob/v3.2/firmware/loader/loader.c",
+            "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/blob/v3.2/firmware/src/project.c"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T19:53:51Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "directDownload": true
+  }
+}

@@ -84,6 +84,13 @@
     "assetTemplate": "GESTURE-{version}-EN-FM1.fwsc",
     "excludeAutomaticImports": true
   },
+  "mutant-karma": {
+    "type": "github-release",
+    "repository": "eatyourgreensstudio-dotcom/karma-fm1",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+",
+    "assetTemplate": "karma-{version}.fwsc",
+    "excludeAutomaticImports": true
+  },
   "mutant-kmen-fm1": {
     "type": "github-release",
     "repository": "oliverstej-ux/kmen-fm1",

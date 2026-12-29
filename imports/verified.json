@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:59:03Z",
+  "updated": "2026-12-29T19:58:17Z",
   "firmwares": [
     {
       "name": "386DX",
@@ -14322,23 +14322,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/ShadyBaklawa/kalk-fm1"
-    },
-    {
-      "name": "KARMA",
-      "author": "Ariel Muchnik",
-      "version": "3.2",
-      "kind": "groove",
-      "date": "2026-12-27",
-      "size": 610092,
-      "product": "FM-1_926",
-      "sha256": "d74b008a02d8fa58e63a2e1e8b9577eb3bb4053f71b5f8ae6c01691b8cd341d8",
-      "id": "mutant-karma",
-      "pkg": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/download/v3.2/karma-3.2.fwsc",
-      "repo": "eatyourgreensstudio-dotcom/karma-fm1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/"
     },
     {
       "name": "KAWA",

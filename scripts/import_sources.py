@@ -20,9 +20,6 @@ import shrub
 
 ROOT = repository.ROOT
 HUB = 'https://thefirmwarehub.com/'
-PROJECT_SITES = {
-    'eatyourgreensstudio-dotcom/karma-fm1': 'https://eatyourgreensstudio-dotcom.github.io/karma-fm1/',
-}
 REPO = re.compile(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
 HOSTS = {'thefirmwarehub.com', 'raw.githubusercontent.com', 'shrub.audio',
          'baudgirl.com', 'dx7.designburgapps.com', 'melodee.fm1.waveloop.app',
@@ -94,7 +91,7 @@ def normalize(source, item):
     if source != 'third-party' and not (row.get('sha256') and row.get('product')):
         raise ValueError('Missing identity')
     if repo:
-        row['site'] = PROJECT_SITES.get(repo.lower(), 'https://github.com/' + repo)
+        row['site'] = 'https://github.com/' + repo
     if source == 'mutant' and (card := artwork_url(item)):
         row['card'] = card
     return row

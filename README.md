@@ -30,6 +30,7 @@ The Git tree stores catalog metadata. Publishers host the packages, including th
 | --- | --- | --- | --- |
 | FM-1 | [SHRUB](https://shrub.audio/), wavetable synthesizer with a browser editor | Xfer Inc. | [Verification history](docs/verification.md) |
 | FM-1 | [SLOOP](https://github.com/isod89/sloop-fm1), groovebox | isod89 | [Verification history](docs/sloop-verification.md) |
+| FM-1 | [KARMA](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/), four-track groovebox with a 64-step sequencer, sampling and USB audio | Ariel Muchnik | [Catalog](catalogs/mutant-karma.json) · [Editor](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/editor/) · [Verification](docs/karma-verification.md) |
 | FM-1 | [KMEN](https://kmen.app/), eight-track groovebox for live tekno | spiralshawty | [Browser installer](https://kmen.app/install/) · [Simulator](https://kmen.app/sim/) · [Verification](docs/kmen-verification.md) |
 | FM-1 | [PERF-1](https://github.com/deamonSLINKY/PERF-1), generative groovebox for live performance | deamonSLINKY | [Catalog](catalogs/perf-1.json) · [GitHub Releases](https://github.com/deamonSLINKY/PERF-1/releases) · [Browser installer](https://deamonslinky.github.io/PERF-1/install/) |
 | FM-1 | [SOL-1](https://ekim-pl.github.io/solfeggio-fm1/), standalone instrument for layered tones, weather soundscapes, and percussion | ekiM | [Stable release 0.3.6](https://github.com/ekim-pl/solfeggio-fm1/releases/tag/v0.3.6) · [Verification](docs/sol-1-verification.md#036) |
