@@ -8,11 +8,10 @@
   ],
   "links": {
     "site": "https://edu.pingshengwu.com/synwav/",
-    "install": "https://edu.pingshengwu.com/synwav/install",
     "manual": "https://edu.pingshengwu.com/synwav/manual.html"
   },
   "license": "GPL-3.0-only",
-  "updated": "2026-12-29T00:00:00Z",
+  "updated": "2026-12-29T10:15:43Z",
   "recommended": {
     "release": "v0.23",
     "artifact": "default"
@@ -43,7 +42,11 @@
           "evidence": [
             "https://github.com/PSW5/synwav/releases/tag/v0.23",
             "https://thefirmwarehub.com/"
-          ]
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T10:15:43Z",
+            "method": "fwsc-structure-crc"
+          }
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:00:00Z",
+  "updated": "2026-12-29T10:15:43Z",
   "firmwares": [
     {
       "id": "synwav",
@@ -9,7 +9,6 @@
       "what": "Game for two or three FM-1 units linked directly over Wi-Fi, with a solo mode against the computer. Waveform and ADSR settings shape the sound and trail of each shot.",
       "version": "0.23",
       "site": "https://edu.pingshengwu.com/synwav/",
-      "install": "https://edu.pingshengwu.com/synwav/install",
       "repo": "PSW5/synwav",
       "tag": "v0.23",
       "asset": "952577625",
