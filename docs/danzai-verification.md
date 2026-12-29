@@ -57,3 +57,13 @@ The catalog links to the browser installers. Hardware installation and chip comp
 On 27 December 2026 UTC, the firmware embedded in the [official browser installer](https://danzaimusic.com/firmware/streets/STREETS-1.0-Installer.html) was inspected from its `meta.pkg` field. It passed the FWSC header, file table, firmware and loader CRC checks. The embedded product ID `FM-1_5800` matches the installer metadata. The 931,701-byte package has SHA-256 `1a082d3b4f3c95cbd991d09b6ee3e9b06b44bd12bb02cc3ec6b67e13c67649c8`.
 
 Hardware installation and chip compatibility remain unverified.
+
+## THE LAST DJ SYNTH 1.0
+
+In FM-1 Flasher, refresh **Awesome FM-1**, open **THE LAST DJ SYNTH** and choose **Download**. The app reads the FWSC from DanZai's HTML without running the installer. Version 1.0 needs no separate sound bank. The optional m-bootloader is a separate package in the [browser installer](https://danzaimusic.com/firmware/the-last-dj-synth/THE-LAST-DJ-SYNTH-1.0-Installer.html).
+
+On 29 December 2026 UTC, the package embedded in `meta.pkg` passed the FWSC header, file table, firmware and loader CRC checks. Its product ID `FM-1_47010000` matches the installer metadata. The 616,561-byte package has SHA-256 `a2a22b129f784ff61599350edf5f46dfaf71ff18800f5a4aab6bf40ac0d63d0d`.
+
+The FM-1 Flasher 0.28.3 development build's shared JVM library loaded the local catalog and the downloaded installer, verified the package, reopened it offline and accepted the 602,112-byte flash image for MIDI installation. Simulated MIDI transfers from stock V15 and V16 completed with the expected product ID. The app blocks a direct transition from OPEN V14.
+
+Hardware installation and flash-chip compatibility are unverified. The app requires separate confirmation for unknown compatibility. Check with the firmware author before proceeding. [FM-1 Flasher installation guide](https://github.com/ekim-pl/android-fm1-flasher/blob/main/docs/user-guide.md#forced-installation-when-compatibility-is-unknown)

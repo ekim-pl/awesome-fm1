@@ -222,7 +222,7 @@ def inspect_installer(html, project_id):
     if not meta_start:
         raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
     meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
-    if project_id in {'danzai-intrepid', 'danzai-streets'}:
+    if project_id in {'danzai-intrepid', 'danzai-streets', 'danzai-the-last-dj-synth'}:
         prefix = 'data:application/octet-stream;base64,'
         if not meta['pkg'].startswith(prefix):
             raise ValueError(f'{project_id}: expected embedded firmware data URL')
@@ -252,8 +252,9 @@ def import_danzai_installer(project, observed_at, proposed):
     page = repository.https(site)
     if page.hostname not in hosts or not re.fullmatch(r'/firmware/[a-z0-9]+(?:-[a-z0-9]+)*/', page.path):
         raise ValueError('Expected an official DanZai firmware page')
+    installer_name = project['name'].replace(' ', '-')
     versioned_path = re.compile(
-        re.escape(page.path + project['name']) + r'-([0-9]+(?:\.[0-9]+)+)-Installer\.html',
+        re.escape(page.path + installer_name) + r'-([0-9]+(?:\.[0-9]+)+)-Installer\.html',
         re.IGNORECASE,
     )
     installers = {}

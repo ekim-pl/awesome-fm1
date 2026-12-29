@@ -32,6 +32,9 @@
   "danzai-super16": {
     "type": "danzai-installer"
   },
+  "danzai-the-last-dj-synth": {
+    "type": "danzai-installer"
+  },
   "dco-2": {
     "type": "github-release",
     "repository": "fredconte-code/dco-2",

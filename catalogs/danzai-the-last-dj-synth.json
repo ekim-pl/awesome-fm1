@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-29T08:16:42Z",
+  "firmwares": [
+    {
+      "version": "1.0",
+      "product": "FM-1_47010000",
+      "size": 616561,
+      "sha256": "a2a22b129f784ff61599350edf5f46dfaf71ff18800f5a4aab6bf40ac0d63d0d",
+      "id": "danzai-the-last-dj-synth",
+      "name": "THE LAST DJ SYNTH",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "Techno groovebox with 12 tracks, 32 demo patterns, a live looper, parameter locks and punch-in effects.",
+      "site": "https://danzaimusic.com/firmware/the-last-dj-synth/",
+      "install": "https://danzaimusic.com/firmware/the-last-dj-synth/THE-LAST-DJ-SYNTH-1.0-Installer.html",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}
