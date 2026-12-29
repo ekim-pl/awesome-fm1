@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:06:17Z",
+  "updated": "2026-12-29T18:17:08Z",
   "firmwares": [
     {
       "name": "386DX",
@@ -14256,23 +14256,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/Kaikani/klp-music-bank"
-    },
-    {
-      "name": "kmen-fm1",
-      "author": "oliverstej-ux",
-      "version": "1.0",
-      "kind": "other",
-      "date": "2026-12-25",
-      "size": 616895,
-      "product": "FM-1_236900",
-      "sha256": "cf3dfbda7f686e9db1bea8e13618e884e110ab153898ff0fa0c6a99fd38711e8",
-      "id": "mutant-kmen-fm1",
-      "pkg": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0/kmen-1.0.fwsc",
-      "repo": "oliverstej-ux/kmen-fm1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/oliverstej-ux/kmen-fm1"
     },
     {
       "name": "knobi-six",

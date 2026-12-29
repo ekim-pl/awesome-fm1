@@ -84,6 +84,13 @@
     "assetTemplate": "GESTURE-{version}-EN-FM1.fwsc",
     "excludeAutomaticImports": true
   },
+  "mutant-kmen-fm1": {
+    "type": "github-release",
+    "repository": "oliverstej-ux/kmen-fm1",
+    "tagPattern": "v[0-9]+(?:\\.[0-9]+)+(?:-[0-9]+(?:\\.[0-9]+)+)?",
+    "assetTemplate": "kmen-{version}.fwsc",
+    "excludeAutomaticImports": true
+  },
   "matrix-6000": {
     "type": "github-release",
     "repository": "fredconte-code/matrix-6000",

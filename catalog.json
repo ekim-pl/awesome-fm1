@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:30:52Z",
+  "updated": "2026-12-29T18:31:12Z",
   "firmwares": [
     {
       "id": "acid-1",
@@ -15228,21 +15228,24 @@
       "site": "https://github.com/Kaikani/klp-music-bank"
     },
     {
-      "name": "kmen-fm1",
-      "author": "oliverstej-ux",
-      "version": "1.0",
-      "kind": "other",
-      "date": "2026-12-25",
-      "size": 616895,
-      "product": "FM-1_236900",
-      "sha256": "cf3dfbda7f686e9db1bea8e13618e884e110ab153898ff0fa0c6a99fd38711e8",
       "id": "mutant-kmen-fm1",
-      "pkg": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0/kmen-1.0.fwsc",
+      "name": "KMEN",
+      "author": "spiralshawty",
+      "kind": "groove",
+      "what": "Eight-track groovebox for live tekno with generated patterns, eight scenes per project and sixteen drops.",
+      "version": "1.0-1.13",
+      "site": "https://kmen.app/",
+      "install": "https://kmen.app/install/",
       "repo": "oliverstej-ux/kmen-fm1",
+      "tag": "v1.0-1.13",
+      "asset": "942276279",
+      "pkg": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0-1.13/kmen-1.0-1.13.fwsc",
+      "product": "FM-1_236900",
+      "size": 616895,
+      "sha256": "69cb5eb5ea1325f9f7e84b7d43abd13d8fac598d19248c701d3459921882e93a",
+      "chip": "new",
       "beta": false,
-      "chip": "unknown",
-      "origin": "mutant",
-      "site": "https://github.com/oliverstej-ux/kmen-fm1"
+      "published": "2026-12-25T19:06:53Z"
     },
     {
       "name": "knobi-six",

@@ -1,0 +1,93 @@
+{
+  "id": "mutant-kmen-fm1",
+  "name": "KMEN",
+  "author": "spiralshawty",
+  "summary": "Eight-track groovebox for live tekno with generated patterns, eight scenes per project and sixteen drops.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://kmen.app/",
+    "install": "https://kmen.app/install/",
+    "manual": "https://github.com/oliverstej-ux/kmen-fm1/blob/main/docs/MANUAL.md"
+  },
+  "license": "MPL-2.0",
+  "updated": "2026-12-29T18:31:12Z",
+  "recommended": {
+    "release": "v1.0-1.13",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0",
+      "version": "1.0",
+      "channel": "stable",
+      "publishedAt": "2026-12-25T11:12:28Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0/kmen-1.0.fwsc",
+          "size": 616895,
+          "sha256": "cf3dfbda7f686e9db1bea8e13618e884e110ab153898ff0fa0c6a99fd38711e8",
+          "product": "FM-1_236900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "oliverstej-ux/kmen-fm1",
+            "tag": "v1.0",
+            "assetId": "940186529"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/oliverstej-ux/kmen-fm1/releases/tag/v1.0",
+            "https://kmen.app/updates.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T18:16:17Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.0-1.13",
+      "version": "1.0-1.13",
+      "channel": "stable",
+      "publishedAt": "2026-12-25T19:06:53Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0-1.13/kmen-1.0-1.13.fwsc",
+          "size": 616895,
+          "sha256": "69cb5eb5ea1325f9f7e84b7d43abd13d8fac598d19248c701d3459921882e93a",
+          "product": "FM-1_236900",
+          "legacyChip": "new",
+          "upstream": {
+            "type": "github-release",
+            "repository": "oliverstej-ux/kmen-fm1",
+            "tag": "v1.0-1.13",
+            "assetId": "942276279"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/oliverstej-ux/kmen-fm1/releases/tag/v1.0-1.13",
+            "https://github.com/oliverstej-ux/kmen-fm1/tree/v1.0-1.13#install",
+            "https://github.com/oliverstej-ux/kmen-fm1/blob/v1.0-1.13/base/device/fm1_flash_ok.h",
+            "https://kmen.app/updates.html"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T18:16:18Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "directDownload": true
+  }
+}

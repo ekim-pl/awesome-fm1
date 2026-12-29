@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-29T18:31:12Z",
+  "firmwares": [
+    {
+      "id": "mutant-kmen-fm1",
+      "name": "KMEN",
+      "author": "spiralshawty",
+      "kind": "groove",
+      "what": "Eight-track groovebox for live tekno with generated patterns, eight scenes per project and sixteen drops.",
+      "version": "1.0-1.13",
+      "site": "https://kmen.app/",
+      "install": "https://kmen.app/install/",
+      "repo": "oliverstej-ux/kmen-fm1",
+      "tag": "v1.0-1.13",
+      "asset": "942276279",
+      "pkg": "https://github.com/oliverstej-ux/kmen-fm1/releases/download/v1.0-1.13/kmen-1.0-1.13.fwsc",
+      "product": "FM-1_236900",
+      "size": 616895,
+      "sha256": "69cb5eb5ea1325f9f7e84b7d43abd13d8fac598d19248c701d3459921882e93a",
+      "chip": "new",
+      "beta": false,
+      "published": "2026-12-25T19:06:53Z"
+    }
+  ]
+}
