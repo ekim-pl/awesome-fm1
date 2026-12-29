@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-29T09:02:00Z",
+  "firmwares": [
+    {
+      "id": "acid-1",
+      "name": "ACID-1",
+      "author": "seppolanden-debug (Kuoppa)",
+      "kind": "synth",
+      "what": "303-style monophonic bass synthesizer with a 16-step sequencer, 16 patterns, effects and MIDI clock input.",
+      "version": "0.1",
+      "site": "https://github.com/seppolanden-debug/303",
+      "install": "https://seppolanden-debug.github.io/303/",
+      "repo": "seppolanden-debug/303",
+      "tag": "v0.1",
+      "asset": "952573044",
+      "pkg": null,
+      "product": "FM-1_9000100",
+      "size": 609682,
+      "sha256": "8d2fac2368c8598fad635f4e081359e91bfc42fc85bf632d95d0f3e0f9ebc292",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-27T14:04:50Z"
+    }
+  ]
+}

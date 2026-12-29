@@ -38,6 +38,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | FM-1 | [HYP-1](https://rustypawz.github.io/fm1-HYP1/), generative techno and acid groovebox | RedtailWorks | [Browser installer](https://rustypawz.github.io/fm1-HYP1/install/) |
 | FM-1 | [XCHORD](https://xrcstrecords.github.io/fm1-xchord/), chord and scale MIDI controller | XRCST | [GitHub Releases](https://github.com/xrcstrecords/fm1-xchord/releases) |
 | FM-1 / SMK-37 Pro / Elite | [OberVave](https://github.com/zvenson/obervave), analog-style polyphonic synthesizer | zvenson | [GitHub Releases](https://github.com/zvenson/obervave/releases/tag/v4.0) |
+| FM-1 | [ACID-1](https://seppolanden-debug.github.io/303/), 303-style bass synthesizer and 16-step sequencer | seppolanden-debug (Kuoppa) | [GitHub Releases (beta)](https://github.com/seppolanden-debug/303/releases/tag/v0.1) |
 | FM-1 | [ATEK303](https://animatek.github.io/FM1-Animatek/), acid bass synthesizer and pattern generator | Animatek | [GitHub Releases](https://github.com/animatek/FM1-Animatek/releases/tag/atek303-v1.6.1) |
 | FM-1 | [Fune](https://github.com/hugelton/Fune), multitrack music studio (beta on FM-1) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | FM-1 | [Flurry](https://substatica.github.io/flurry-fm1/), generative music box with snowfall-triggered notes | substatica | [Browser installer](https://substatica.github.io/flurry-fm1/install/) · [Verification](docs/flurry-verification.md) |
