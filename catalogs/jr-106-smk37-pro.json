@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-29T15:01:13Z",
+  "firmwares": [
+    {
+      "id": "jr-106-smk37-pro",
+      "name": "Jr-106 (SMK-37 Pro)",
+      "author": "FLM Firmware Lab (Fabio Lopes Music)",
+      "kind": "synth",
+      "what": "Beta Juno-106-inspired six-voice synthesizer with chorus, an arpeggiator, a sequencer, reverb and delay.",
+      "version": "0.7",
+      "site": "https://github.com/fabiolopesmusic/Jr-106",
+      "repo": "fabiolopesmusic/Jr-106",
+      "tag": "v0.7",
+      "asset": "865924516",
+      "pkg": "https://github.com/fabiolopesmusic/Jr-106/releases/download/v0.7/jr106-smk37-pro-v0.7.fwsc",
+      "product": "SMK-37 Pro_900",
+      "size": 651202,
+      "sha256": "0da72158a4d96337978dcfaaa58f0f3de26472a939c04404862833c5bb400026",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-11T15:14:17Z"
+    }
+  ]
+}

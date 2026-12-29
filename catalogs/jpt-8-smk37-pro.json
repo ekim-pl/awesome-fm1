@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-29T15:01:13Z",
+  "firmwares": [
+    {
+      "id": "jpt-8-smk37-pro",
+      "name": "JPT-8 (SMK-37 Pro)",
+      "author": "FLM Firmware Lab (Fabio Lopes Music)",
+      "kind": "synth",
+      "what": "Beta Jupiter-8-inspired eight-voice synthesizer with dual and split modes, a programmable arpeggiator, reverb and delay.",
+      "version": "1.8",
+      "site": "https://fabiolopesmusic.github.io/JPT-8/",
+      "editor": "https://fabiolopesmusic.github.io/JPT-8/patches.html",
+      "repo": "fabiolopesmusic/JPT-8",
+      "tag": "v1.8",
+      "asset": "960022711",
+      "pkg": "https://github.com/fabiolopesmusic/JPT-8/releases/download/v1.8/jpt8-smk37-pro-v1.8.fwsc",
+      "product": "SMK-37 Pro_900",
+      "size": 651202,
+      "sha256": "fca14f0447e36d760eb9473554956111521e66be2f5dcd8591ac38f4c9561ec2",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-28T18:01:53Z"
+    }
+  ]
+}

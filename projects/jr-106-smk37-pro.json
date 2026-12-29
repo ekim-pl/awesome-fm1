@@ -1,0 +1,89 @@
+{
+  "id": "jr-106-smk37-pro",
+  "name": "Jr-106 (SMK-37 Pro)",
+  "author": "FLM Firmware Lab (Fabio Lopes Music)",
+  "summary": "Beta Juno-106-inspired six-voice synthesizer with chorus, an arpeggiator, a sequencer, reverb and delay.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/fabiolopesmusic/Jr-106"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-29T15:01:13Z",
+  "recommended": {
+    "release": "v0.7",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.5",
+      "version": "0.5",
+      "channel": "beta",
+      "publishedAt": "2026-11-29T23:32:04Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/fabiolopesmusic/Jr-106/releases/download/v0.5/jr106-smk37-pro-v0.5.fwsc",
+          "size": 651202,
+          "sha256": "d954c7a385cd0d5c4ba289f9e2c4469eec2c33a583c7a7a1e734811bc5bda869",
+          "product": "SMK-37 Pro_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "fabiolopesmusic/Jr-106",
+            "tag": "v0.5",
+            "assetId": "810296199"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/fabiolopesmusic/Jr-106/releases/tag/v0.5",
+            "docs/flm-firmware-lab-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T14:55:40Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.7",
+      "version": "0.7",
+      "channel": "beta",
+      "publishedAt": "2026-12-11T15:14:17Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/fabiolopesmusic/Jr-106/releases/download/v0.7/jr106-smk37-pro-v0.7.fwsc",
+          "size": 651202,
+          "sha256": "0da72158a4d96337978dcfaaa58f0f3de26472a939c04404862833c5bb400026",
+          "product": "SMK-37 Pro_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "fabiolopesmusic/Jr-106",
+            "tag": "v0.7",
+            "assetId": "865924516"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/fabiolopesmusic/Jr-106/releases/tag/v0.7",
+            "docs/flm-firmware-lab-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T14:55:40Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "directDownload": true
+  }
+}

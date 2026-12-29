@@ -150,6 +150,7 @@ def legacy_component(project):
     release, artifact = choice
     github = artifact['upstream']['type'] == 'github-release'
     upstream = artifact['upstream'] if github else {}
+    direct = not github or project.get('extensions', {}).get('directDownload', False)
     kind = project['categories']
     row = {
         'id': project['id'], 'name': project['name'], 'author': project['author'],
@@ -159,7 +160,7 @@ def legacy_component(project):
            if key in project['links']},
         'repo': upstream.get('repository'), 'tag': upstream.get('tag'), 'asset': upstream.get('assetId'),
         # Legacy Flasher chooses a scoped direct URL ahead of pinned GitHub asset resolution.
-        'pkg': None if github else artifact['url'], 'product': artifact['product'], 'size': artifact['size'],
+        'pkg': artifact['url'] if direct else None, 'product': artifact['product'], 'size': artifact['size'],
         'sha256': artifact['sha256'], 'chip': artifact['legacyChip'], 'beta': release['channel'] == 'beta',
     }
     if 'publishedAt' in release:

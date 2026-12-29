@@ -221,6 +221,15 @@ class RepositoryTests(unittest.TestCase):
         shrub, = repository.legacy_component(self.project('shrub'))['firmwares']
         self.assertEqual(shrub['pkg'], repository.recommended(self.project('shrub'))[1]['url'])
 
+    def test_flm_downloads_use_model_specific_release_urls(self):
+        for project_id in ('jpt-8-smk37-pro', 'jpt-8-smk37-elite', 'jr-106-smk37-pro'):
+            project = self.project(project_id)
+            _, artifact = repository.recommended(project)
+            row, = repository.legacy_component(project)['firmwares']
+            self.assertEqual(row['pkg'], artifact['url'])
+            self.assertEqual(row['asset'], artifact['upstream']['assetId'])
+            self.assertNotIn('install', row)
+
     def test_combined_catalog_includes_both_model_specific_smk_entries(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)

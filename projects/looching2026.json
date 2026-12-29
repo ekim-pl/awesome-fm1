@@ -10,9 +10,9 @@
     "site": "https://github.com/rev3rend/looching2026",
     "install": "https://rev3rend.github.io/looching2026/webapp/installer/"
   },
-  "updated": "2026-12-22T15:21:09Z",
+  "updated": "2026-12-29T15:06:26Z",
   "recommended": {
-    "release": "v1.1",
+    "release": "v1.2",
     "artifact": "default"
   },
   "releases": [
@@ -77,6 +77,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-22T15:21:09Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v1.2",
+      "version": "1.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-28T20:25:22Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/rev3rend/looching2026/releases/download/v1.2/looching2026-1.2.fwsc",
+          "size": 610086,
+          "sha256": "3e555b81792a9f18209a4ae491ef78ee4a21ac5a40d95943c74aa7c43c7b322b",
+          "product": "FM-1_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "rev3rend/looching2026",
+            "tag": "v1.2",
+            "assetId": "960706868"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/rev3rend/looching2026/releases/tag/v1.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-29T15:06:26Z",
             "method": "fwsc-structure-crc"
           }
         }
