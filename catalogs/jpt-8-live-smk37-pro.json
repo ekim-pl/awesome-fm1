@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-29T18:30:52Z",
+  "firmwares": [
+    {
+      "id": "jpt-8-live-smk37-pro",
+      "name": "JPT-8 Live (SMK-37 Pro)",
+      "author": "ekim-pl / based on JPT-8 by FLM Firmware Lab",
+      "kind": "synth",
+      "what": "Unofficial JPT-8 build for live patch editing in FM-1 Flasher. Requires stock V016. Tested in simulation only. Back up your USER bank before installing.",
+      "version": "1.8-L1",
+      "site": "https://github.com/ekim-pl/awesome-fm1/releases/tag/jpt8-live-v1.8-L1",
+      "editor": "https://fabiolopesmusic.github.io/JPT-8/patches.html",
+      "repo": "ekim-pl/awesome-fm1",
+      "tag": "jpt8-live-v1.8-L1",
+      "asset": "966772587",
+      "pkg": "https://github.com/ekim-pl/awesome-fm1/releases/download/jpt8-live-v1.8-L1/jpt8-live-smk37-pro-v1.8-L1.fwsc",
+      "product": "SMK-37 Pro_900",
+      "size": 651202,
+      "sha256": "5afca4a7339f7d6d50a4c9c5731b51da76c488f4710a5e1ff6f17b9bcecaae38",
+      "chip": "unknown",
+      "beta": true,
+      "published": "2026-12-29T18:30:07Z"
+    }
+  ]
+}

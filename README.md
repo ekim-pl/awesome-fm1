@@ -16,7 +16,7 @@ Awesome FM-1 is independent and is not affiliated with the creators of the liste
 
 **Know a firmware project we should include? Open a pull request with its package URL or project repository URL.** A link and a short description are enough to start a review; a complete catalog entry is welcome too.
 
-This repository stores metadata, not firmware binaries. Packages remain hosted by their publishers. Inclusion identifies a source; it does not certify a firmware package or establish hardware compatibility.
+The Git tree stores catalog metadata. Publishers host the packages, including the JPT-8 Live builds in this project’s GitHub Releases. Inclusion identifies a source; it does not certify a firmware package or establish hardware compatibility.
 
 ## Explore
 
@@ -86,6 +86,7 @@ This repository stores metadata, not firmware binaries. Packages remain hosted b
 | SMK-37 Pro / Elite | [SLOOP Multichannel](https://github.com/MiloMeowzers/mewcoder-smk37/releases/tag/v2.8.1-smk37.1), groovebox with six USB audio stems | MiloMeowzers | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | SMK-37 Pro / Elite | [Fune](https://github.com/hugelton/Fune), multitrack music studio (alpha on SMK-37) | Hügelton Instruments | [Verification](docs/fune-sloop-multichannel-verification.md) |
 | SMK-37 Pro / Elite | [JPT-8](https://fabiolopesmusic.github.io/JPT-8/), Jupiter-8-inspired eight-voice synthesizer (beta) | FLM Firmware Lab | [GitHub Releases](https://github.com/fabiolopesmusic/JPT-8/releases) · [Verification](docs/flm-firmware-lab-verification.md#jpt-8) |
+| SMK-37 Pro / Elite | [JPT-8 Live](https://github.com/ekim-pl/awesome-fm1/releases/tag/jpt8-live-v1.8-L1), unofficial build for live patch editing in FM-1 Flasher (experimental) | ekim-pl, based on JPT-8 by FLM Firmware Lab | [Pro](catalogs/jpt-8-live-smk37-pro.json) · [Elite](catalogs/jpt-8-live-smk37-elite.json) · [Verification](docs/jpt8-live-verification.md) |
 | SMK-37 Pro | [Jr-106](https://github.com/fabiolopesmusic/Jr-106), Juno-106-inspired six-voice synthesizer (beta) | FLM Firmware Lab | [GitHub Releases](https://github.com/fabiolopesmusic/Jr-106/releases) · [Verification](docs/flm-firmware-lab-verification.md#jr-106) |
 
 See the [published catalog](https://ekim-pl.github.io/awesome-fm1/catalog.json) for recommended versions. The [migration report](docs/migration-rollout.md) records package structure, CRC, size, hash and product checks for the five original entries. Hardware installation remains untested.
