@@ -16,15 +16,9 @@
       "product": "FM-1_8915",
       "size": 616708,
       "sha256": "ff662e0f8a5506103e042ce8564cb3b33ab385e4eb59aebde75bafdf59d00456",
-      "chip": "new",
+      "chip": "unknown",
       "beta": false,
-      "published": "2026-12-30T15:27:23Z",
-      "chipSources": {
-        "tfh": "new"
-      }
+      "published": "2026-12-30T15:27:23Z"
     }
-  ],
-  "sources": {
-    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
-  }
+  ]
 }
