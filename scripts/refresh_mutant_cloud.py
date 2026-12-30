@@ -45,6 +45,24 @@ def artwork_url(row):
     return None
 
 
+def publisher_release(row):
+    repo = row.get("repo")
+    return bool(repo and row["pkg"].lower().startswith(f"https://github.com/{repo}/releases/download/".lower()))
+
+
+def unique_packages(rows):
+    """Keep the first listing on ties, preferring the declared publisher's release."""
+    packages = {}
+    for row in rows:
+        digest = row["sha256"]
+        previous = packages.get(digest)
+        if previous and (previous["product"], previous["size"]) != (row["product"], row["size"]):
+            raise ValueError(f"Conflicting package metadata for {digest}")
+        if not previous or (publisher_release(row) and not publisher_release(previous)):
+            packages[digest] = row
+    return list(packages.values())
+
+
 def package_index(data):
     rows = data.get("firmwares")
     updated = data.get("updated")
@@ -72,12 +90,18 @@ def package_index(data):
         if not supported_package(record) or record["pkg"].lower().startswith(POCKET_PLAYER_BUNDLE):
             continue
         record.update({key: row[key] for key in LISTING_FIELDS if row.get(key) is not None})
+        # Flasher rejects encoded separators even in a GitHub release tag.
+        if publisher_release(record):
+            record["pkg"] = re.sub(
+                r"(/releases/download/[a-zA-Z0-9_-]+)%2[Ff](?=[a-zA-Z0-9_-][a-zA-Z0-9_.-]*/[^/]+$)",
+                r"\1/", record["pkg"])
         if card := artwork_url(row):
             record["card"] = card
         firmwares.append(record)
 
     if not firmwares:
         raise ValueError("No compatible FM-1 or SMK-37 packages in Mutant Cloud catalog")
+    firmwares = unique_packages(firmwares)
     result = {"updated": updated, "hub": ORIGIN, "upstream": UPSTREAM,
               "count": len(firmwares), "firmwares": firmwares}
     stock = data.get("stock")

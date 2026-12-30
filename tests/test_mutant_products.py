@@ -34,7 +34,7 @@ class MutantProductTests(unittest.TestCase):
         products = ["FM-1_011", "SMK-37 Pro_001", "SMK-37 Elite_923", "MKE-P37_800",
                     "STARRYKEY37 PLAY_001", "Pocket AMP_123", "FM-1_Q03", "SMK-37 Pro_2b",
                     "SMK-37 Elite_12345678901234567", "SMK-37+VA_101", "FM-1_012"]
-        rows = [dict(id=str(n), name="FM-1", product=product, sha256="b" * 64, size=1200,
+        rows = [dict(id=str(n), name="FM-1", product=product, sha256=f"{n:064x}", size=1200,
                      pkg="https://example.org/demo.fwsc") for n, product in enumerate(products)]
         rows[-1]["size"] = 4194305
         data = dict(updated="2026-12-13", count=len(rows), firmwares=rows,
@@ -51,10 +51,23 @@ class MutantProductTests(unittest.TestCase):
     def test_published_index_matches_flasher_models(self):
         data = json.loads((ROOT / "mutant/catalog.json").read_text())
         self.assertEqual(len(data["firmwares"]), data["count"])
+        self.assertEqual(len({row["sha256"] for row in data["firmwares"]}), data["count"])
         product = re.compile(r"(?:FM-1|SMK-37 Pro|SMK-37 Elite)_[0-9]{1,16}")
         for row in data["firmwares"] + ([data["stock"]] if "stock" in data else []):
             self.assertIsNotNone(product.fullmatch(row["product"]), row["product"])
             self.assertTrue(960 <= row["size"] <= 4194304)
+
+    def test_duplicate_prefers_publisher_release_with_flasher_compatible_tag(self):
+        mirror = dict(id="mirror", name="FM-1", product="FM-1_011", sha256="b" * 64,
+                      size=1200, pkg="https://example.org/demo.fwsc")
+        url = "https://github.com/alice/demo/releases/download/fm1%2Fv1.0/demo.fwsc"
+        release = dict(mirror, id="release", repo="alice/demo", pkg=url)
+        for rows in ([mirror, release], [release, mirror]):
+            index = package_index(dict(updated="2026-12-29", count=2, firmwares=rows))
+            self.assertEqual([dict(release, pkg=url.replace("%2F", "/"))], index["firmwares"])
+            self.assertEqual(1, index["count"])
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            package_index(dict(updated="2026-12-29", count=2, firmwares=[mirror, dict(release, size=1300)]))
 
     def test_index_publishes_only_mutant_cloud_thumbnail_links(self):
         base = dict(name="FM-1", product="FM-1_011", sha256="b" * 64, size=1200,
@@ -67,6 +80,8 @@ class MutantProductTests(unittest.TestCase):
             dict(base, id="traversal", image="https://mutant.cloud/shots/%2e%2e/demo.png"),
             dict(base, id="malformed", image=["/shots/demo.png"]),
         ]
+        for n, row in enumerate(rows):
+            row["sha256"] = f"{n:064x}"
         index = package_index(dict(updated="2026-12-19", count=len(rows), firmwares=rows))
         self.assertEqual([row.get("card") for row in index["firmwares"]], [
             "https://mutant.cloud/shots/demo.png?v=f42162b6",

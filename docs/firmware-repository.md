@@ -22,13 +22,27 @@ Thank you to the catalog maintainers and every firmware author who publishes rel
 
 ## Automatic package imports
 
-For a single FM-1 Flasher source, use [catalog.json](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json). The list shown on the website, individual feeds and the signed repository continue to use reviewed projects. The main feed also includes M-VAVE OPEN packages and the automatic offers in `imports/verified.json`. These carry `origin` and `chip: "unknown"`. Projects that only offer a browser installer stay on the website, in their individual feeds and in the versioned repository. FM-1 Flasher requires a SHA-256 and product identifier on every entry in the main feed. Package inspection cannot establish authorship, hardware compatibility or safe behavior on the device.
+For a single FM-1 Flasher source, use [catalog.json](https://raw.githubusercontent.com/ekim-pl/awesome-fm1/main/catalog.json). The list shown on the website, individual feeds and the signed repository continue to use reviewed projects. The main feed also includes M-VAVE OPEN packages and the automatic offers in `imports/verified.json`. These carry an `origin` field identifying the metadata source. Projects that only offer a browser installer stay on the website, in their individual feeds and in the versioned repository. FM-1 Flasher requires a SHA-256 and product identifier on every entry in the main feed. Package inspection cannot establish authorship, hardware compatibility or safe behavior on the device.
 
 Run `.venv/bin/python scripts/import_sources.py` after refreshing the source snapshots. This downloads new packages into memory. Keep the generated metadata file between runs. The importer processes Mutant Cloud, The Firmware Hub and third-party offers in that order. It resolves relative Hub paths and includes FWSC assets of the latest listed GitHub release from each discovery record. Projects without downloadable packages, unsupported origins, inactive entries and stock objects stay outside this import.
 
-The importer checks allowed HTTPS origins and redirects, enforces the size limit, inspects the FWSC header, product and file CRCs, computes SHA-256 and compares declared values. It reuses inspection results for unchanged package identities. Duplicate hashes, historical reviewed artifacts and withdrawn hashes are excluded. The same product code may be shared by unrelated projects.
+The importer checks allowed HTTPS origins and redirects, enforces the size limit, inspects the FWSC header, product and file CRCs, computes SHA-256 and compares declared values. It reuses inspection results for unchanged package identities. The Mutant index and the combined import each keep one row per SHA-256. A GitHub release URL matching the declared repository wins over a mirror, with input order breaking ties. The importer repeats this check after inspection because discovery assets can lack a declared digest. It keeps a previously inspected release URL for the same source ID, repository, product, size and digest when the provider lists a mirror. The `origin` field identifies the metadata feed. Use `pkg` or the release coordinates to identify the download host. Historical reviewed artifacts and withdrawn hashes are excluded. The same product code may be shared by unrelated projects.
 
 A newer package can replace a reviewed recommendation in the main feed under its existing ID only for a unique repository and product match with a direct release URL in that GitHub repository. Ambiguous offers remain separate. Automatic updates compare numeric versions or publication dates and keep stable releases from switching to beta. A failed download keeps the last inspected offer for that source ID. Offers missing from the source snapshots drop out on refresh. Empty inputs or a loss of more than 10% of imported entries stop publication. Inspect the Actions summary for counts.
+
+### FM-1 flash chip information
+
+The main and standalone Flasher feeds supplement unknown FM-1 ratings with data from the local [Mutant Cloud index](../mutant/catalog.json) and [The Firmware Hub snapshot](../tfh/catalog.json). The importer matches the exact SHA-256, product and byte size independently of download URL or project name. It stores the contributing reports in `chipSources`. The two feeds may use different IDs for the same file. [The Firmware Hub](https://thefirmwarehub.com/) provides firmware metadata under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These exports combine the reports and translate them into Flasher ratings.
+
+| Reports | Exported `chip` | FM-1 Flasher interpretation |
+|---|---|---|
+| One or more `new`, no other rating | `new` | Both Puya P25Q80 and UC25HQ80 |
+| One or more `old`, no other rating | `old` | Puya P25Q80 only |
+| Only `any`, conflicting ratings or no match | `unknown` | No automatic approval from chip metadata |
+
+The [Mutant Cloud scanner](https://github.com/konsumer/mutantcloud/blob/e0ca67cb72782f9b74f9e0c9197255f6f1a5c2e3/src/pkg.js) reports `any` when it detects neither chip ID check. Conflicting reports within a single feed appear as `conflict`. The importer recomputes these fields even when it reuses a cached inspection. A rating disappears if the matching report disappears. A reviewed `old` or `new` rating takes precedence. The external reports do not modify project history, the signed repository or SMK-37 packages.
+
+Run `.venv/bin/python scripts/import_sources.py --chips-only` to update the verified imports and Flasher exports from both local snapshots without fetching packages. A regular import does this automatically. Run `.venv/bin/python scripts/repository.py --check` and `.venv/bin/python scripts/catalog.py --check` afterwards.
 
 ## Contribute a project or release
 

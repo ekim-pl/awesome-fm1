@@ -1,4 +1,5 @@
 """Inspect external FWSC packages and build the automatic part of catalog.json."""
+import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
@@ -14,7 +15,7 @@ from jsonschema import ValidationError
 import catalog
 from aggregate_third_party import atomic_write
 from import_publishers import ASSET_HOSTS, fetch_publisher_page, utc_now
-from refresh_mutant_cloud import artwork_url
+from refresh_mutant_cloud import artwork_url, publisher_release, unique_packages
 import repository
 import shrub
 
@@ -35,7 +36,8 @@ def origins(url, repo):
             or any(p in ('.', '..') for p in parts.path.split('/'))):
         raise ValueError('Invalid package path')
     if host == 'github.com':
-        if not repo or not re.fullmatch('/' + re.escape(repo) + r'/releases/download/[^/]+/[^/]+',
+        # Release tags may contain slashes (e.g. wavegraph-fm1/v0.2.0).
+        if not repo or not re.fullmatch('/' + re.escape(repo) + r'/releases/download/(?:[^/]+/)+[^/]+',
                                         parts.path, re.I):
             raise ValueError('Release outside the declared repository')
         return ASSET_HOSTS
@@ -119,15 +121,24 @@ def refresh(inputs, previous, blocked, workers=5, *, publisher_only=()):
         for label, item in candidates(source, items):
             try:
                 row = normalize(label, item)
+                prior = old.get(row['id'])
+                # Keep an inspected publisher URL when a feed still lists its mirror.
+                if (prior and not publisher_release(row) and publisher_release(prior)
+                        and all(row.get(k) == prior[k] for k in ('sha256', 'product', 'size', 'repo'))):
+                    origins(prior['pkg'], row['repo'])
+                    row['pkg'] = prior['pkg']
             except (ValueError, KeyError, TypeError, AttributeError):
                 counts['invalid metadata or URL'] += 1
                 continue
             key = row['id']
             identity = row.get('sha256') or row['pkg']
-            if identity in seen and row['pkg'] not in seen and key not in pending:
-                alternatives.setdefault(identity, []).append(row)
             if ((row['repo'] or '').lower() in publisher_only
-                    or identity in blocked or identity in seen or key in pending):
+                    or identity in blocked or row['pkg'] in seen or key in pending):
+                counts['duplicate or excluded'] += 1
+                continue
+            if identity in seen:
+                alternatives.setdefault(identity, []).append(row)
+                seen.add(row['pkg'])
                 counts['duplicate or excluded'] += 1
                 continue
             seen.update((identity, row['pkg']))
@@ -159,14 +170,17 @@ def refresh(inputs, previous, blocked, workers=5, *, publisher_only=()):
             return prior, 'invalid metadata or package'
 
     def inspect_with_fallback(row):
-        result, status = inspect(row)
+        choices = [row, *alternatives.get(row.get('sha256'), [])]
+        choices.sort(key=publisher_release, reverse=True)
+        result, status = inspect(choices[0])
         if result is None:
-            for alternative in alternatives.get(row.get('sha256'), []):
+            for alternative in choices[1:]:
                 replacement, _ = inspect(alternative)
                 if replacement and replacement['sha256'] == row['sha256']:
                     return replacement, 'accepted via alternate source'
         return result, status
 
+    # Discovery assets may have no digest until after inspection.
     accepted = []
     with ThreadPoolExecutor(workers) as pool:
         for number, (result, status) in enumerate(pool.map(inspect_with_fallback, pending.values()), 1):
@@ -175,32 +189,47 @@ def refresh(inputs, previous, blocked, workers=5, *, publisher_only=()):
             counts[status] += 1
             if result and result['sha256'] not in blocked:
                 accepted.append(result)
-    return sorted(accepted, key=lambda r: r['id']), counts
+    unique = unique_packages(accepted)
+    counts['duplicate after inspection'] = len(accepted) - len(unique)
+    chips = catalog.chip_index(inputs)
+    return [catalog.with_chip(row, chips) for row in sorted(unique, key=lambda r: r['id'])], counts
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--chips-only', action='store_true',
+                        help='Update flash chip metadata from local snapshots without downloading packages')
+    args = parser.parse_args()
     path = ROOT / 'imports/verified.json'
     previous = repository.read(path) if path.exists() else {'firmwares': []}
     index = repository.build_index()
-    inputs = {name: repository.read(ROOT / name / 'catalog.json')['firmwares']
-              for name in ('mutant', 'tfh', 'third-party')}
+    sources = catalog.CHIP_SOURCES if args.chips_only else (*catalog.CHIP_SOURCES, 'third-party')
+    inputs = {name: repository.read(ROOT / name / 'catalog.json')['firmwares'] for name in sources}
     if not all(inputs.values()):
         raise ValueError('Empty source snapshot')
-    rows, counts = refresh(inputs, previous['firmwares'], catalog.exclusions(index['projects']),
-                           publisher_only=catalog.publisher_only_repositories(ROOT))
+    if args.chips_only:
+        chips = catalog.chip_index(inputs)
+        rows = [catalog.with_chip(row, chips) for row in previous['firmwares']]
+        counts = Counter()
+    else:
+        rows, counts = refresh(inputs, previous['firmwares'], catalog.exclusions(index['projects']),
+                               publisher_only=catalog.publisher_only_repositories(ROOT))
     if not rows or len(rows) < len(previous['firmwares']) * 0.9:
         raise ValueError(f'Unexpected loss of imports: {counts}')
     if rows != previous['firmwares']:
         data = {'updated': utc_now(), 'firmwares': rows}
         catalog.validate(data)
         atomic_write(path, repository.encode(data).decode())
-    before = {r['id']: r.get('sha256') for r in repository.read(ROOT / 'catalog.json')['firmwares']}
+    current = repository.read(ROOT / 'catalog.json')['firmwares']
+    before = {r['id']: r.get('sha256') for r in current}
+    old_chips = {r['id']: r.get('chip') for r in current}
     repository.export_legacy(index)
     published = repository.read(ROOT / 'catalog.json')['firmwares']
     after = {r['id']: r.get('sha256') for r in published}
     counts.update(added=len(after.keys() - before.keys()), removed=len(before.keys() - after.keys()),
                   updated=sum(before[k] != after[k] for k in before.keys() & after.keys()), total=len(after))
     counts.update(Counter(row.get('origin', 'reviewed') for row in published))
+    counts['chip changes'] = sum(r['id'] in old_chips and old_chips[r['id']] != r.get('chip') for r in published)
     report = json.dumps(counts, indent=2)
     print(report)
     if os.getenv('GITHUB_STEP_SUMMARY'):

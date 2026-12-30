@@ -38,6 +38,41 @@ class ImportTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     sources.verify(self.original)
 
+    def test_release_precedes_mirror_and_survives_refresh(self):
+        mirror = dict(self.row, pkg='fw/one.fwsc')
+        release = dict(self.row, pkg=self.row['pkg'].replace('/v2/', '/fm1/v2/'))
+        inputs = {'tfh': [mirror], 'mutant': [release]}
+        with patch.object(sources, 'verify', side_effect=lambda row: row) as verify:
+            rows, _ = sources.refresh(inputs, [], set())
+            self.assertEqual(rows, [sources.normalize('mutant', release)])
+            verify.assert_called_once_with(rows[0])
+
+            prior = sources.normalize('tfh', release)
+            rows, _ = sources.refresh({'tfh': [mirror]}, [prior], set())
+            self.assertEqual(rows, [prior])
+            verify.assert_called_once()
+
+            changed = dict(mirror, sha256='d' * 64, version='3.0')
+            rows, _ = sources.refresh({'tfh': [changed]}, [prior], set())
+            self.assertEqual(rows, [sources.normalize('tfh', changed)])
+
+    def test_deduplicate_after_discovery_digest_is_known(self):
+        mirror = dict(self.row, pkg='fw/one.fwsc')
+        asset = dict(tag='v2', name='one.fwsc', url=self.row['pkg'], size=len(self.raw))
+        record = dict(repo=self.row['repo'], upstream_releases=[asset])
+        discovery = dict(name='One', catalog_meta={'collection': [record]})
+        inputs = {'tfh': [mirror], 'third-party': [discovery]}
+        with patch.object(sources, 'fetch_publisher_page', return_value=self.raw), \
+                patch.object(sources.shrub, 'inspect', return_value=self.row['product']):
+            rows, counts = sources.refresh(inputs, [], set())
+            self.assertEqual([row['pkg'] for row in rows], [self.row['pkg']])
+            self.assertEqual(counts['duplicate after inspection'], 1)
+
+    def test_published_packages_have_unique_digests(self):
+        for path in ('imports/verified.json', 'catalog.json'):
+            rows = json.loads((sources.ROOT / path).read_bytes())['firmwares']
+            self.assertEqual(len(rows), len({row['sha256'] for row in rows}), path)
+
     def test_thumbnail_updates_reuse_package_verification(self):
         card = 'https://mutant.cloud/shots/one.png?v=123'
         inputs = {'mutant': [dict(self.row, card=card)]}
@@ -47,6 +82,50 @@ class ImportTests(unittest.TestCase):
             rows, _ = sources.refresh({'mutant': [self.row]}, rows, set())
             self.assertEqual(rows, [self.original])
             verify.assert_not_called()
+
+    def test_chip_metadata_refreshes_independently_of_download_source(self):
+        release = dict(self.row, chip='new')
+        mirror = dict(self.row, pkg='fw/one.fwsc', chip='new')
+        with patch.object(sources, 'verify') as verify:
+            rows, _ = sources.refresh({'mutant': [release], 'tfh': [mirror]}, [self.original], set())
+            self.assertEqual(rows, [dict(self.original, chip='new', chipSources={'mutant': 'new', 'tfh': 'new'})])
+            rows, _ = sources.refresh({'mutant': [release], 'tfh': [dict(mirror, chip='old')]}, rows, set())
+            self.assertEqual(rows, [dict(self.original, chipSources={'mutant': 'new', 'tfh': 'old'})])
+            rows, _ = sources.refresh({'mutant': [self.row], 'tfh': [dict(mirror, chip='old')]}, rows, set())
+            self.assertEqual(rows, [dict(self.original, chip='old', chipSources={'tfh': 'old'})])
+            rows, _ = sources.refresh({'mutant': [self.row]}, rows, set())
+            self.assertEqual(rows, [self.original])
+            verify.assert_not_called()
+
+    def test_chip_evidence_requires_the_exact_fm1_package(self):
+        report = dict(self.row, chip='new')
+        for change in (dict(size=1025), dict(product='FM-1_124'), dict(sha256='c' * 64),
+                       dict(active=False), dict(chip='unrecognized')):
+            index = catalog.chip_index({'mutant': [dict(report, **change)], 'third-party': [report]})
+            self.assertEqual(catalog.with_chip(self.original, index), self.original)
+        smk = dict(report, product='SMK-37 Pro_123')
+        self.assertEqual(catalog.chip_index({'tfh': [smk]}), {})
+        reviewed = dict(self.row, chip='old')
+        self.assertEqual(catalog.with_chip(reviewed, catalog.chip_index({'tfh': [report]})), reviewed)
+
+    def test_ambiguous_chip_evidence_does_not_authorize_installation(self):
+        for ratings, expected in ((['any'], 'any'), (['new', 'old'], 'conflict'), (['old', 'new'], 'conflict')):
+            index = catalog.chip_index({'tfh': [dict(self.row, chip=value) for value in ratings]})
+            self.assertEqual(catalog.with_chip(self.original, index), dict(self.original, chipSources={'tfh': expected}))
+
+    def test_failed_upgrade_never_inherits_chip_from_a_different_hash(self):
+        previous = dict(self.original, chip='old', chipSources={'mutant': 'old'})
+        changed = dict(self.row, sha256='d' * 64, chip='new', version='3.0')
+        with patch.object(sources, 'verify', side_effect=OSError):
+            rows, _ = sources.refresh({'mutant': [changed]}, [previous], set())
+        self.assertEqual(rows, [self.original])
+
+    def test_imported_chips_match_current_snapshots(self):
+        inputs = {name: json.loads((sources.ROOT / name / 'catalog.json').read_bytes())['firmwares']
+                  for name in catalog.CHIP_SOURCES}
+        index = catalog.chip_index(inputs)
+        for row in json.loads((sources.ROOT / 'imports/verified.json').read_bytes())['firmwares']:
+            self.assertEqual(row, catalog.with_chip(row, index), row['id'])
 
     def test_download_scope(self):
         for url in ['https://localhost/a.fwsc', 'http://thefirmwarehub.com/fw/a.fwsc',

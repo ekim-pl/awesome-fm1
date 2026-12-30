@@ -19,7 +19,13 @@
       "sha256": "5f12db5300b906a3892d0a01b020603395b6bbb38c1d61cb1178a302c685494f",
       "chip": "unknown",
       "beta": true,
-      "published": "2026-12-09T21:01:38Z"
+      "published": "2026-12-09T21:01:38Z",
+      "chipSources": {
+        "mutant": "any"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/"
+  }
 }

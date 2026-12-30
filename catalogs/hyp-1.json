@@ -17,9 +17,15 @@
       "product": "FM-1_7010583",
       "size": 614938,
       "sha256": "554af37a017c55a01f0acf94b0b18b8c5a804075ac03a96100b8f21f3dc6dc1e",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-06T05:25:41Z"
+      "published": "2026-12-06T05:25:41Z",
+      "chipSources": {
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

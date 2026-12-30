@@ -17,9 +17,17 @@
       "product": "FM-1_5891",
       "size": 616708,
       "sha256": "d90252f04aadee377f4756613434dddbf5bdbcfb8218e3f0bce0a7c4c544371f",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-08T23:00:30Z"
+      "published": "2026-12-08T23:00:30Z",
+      "chipSources": {
+        "mutant": "new",
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/",
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

@@ -19,7 +19,15 @@
       "sha256": "4d661dae903801385adc99abe3387474b059210f1c49037cef3ef1cacb6f5956",
       "chip": "unknown",
       "beta": false,
-      "published": "2026-11-03T23:34:08Z"
+      "published": "2026-11-03T23:34:08Z",
+      "chipSources": {
+        "mutant": "any",
+        "tfh": "any"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/",
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

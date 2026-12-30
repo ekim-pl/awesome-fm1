@@ -16,9 +16,17 @@
       "product": "FM-1_1968",
       "size": 612233,
       "sha256": "80abd80c0be3968b05293ba3206c90be73b0fa46f49043a3d0c99b5c8617706b",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-07T03:43:39Z"
+      "published": "2026-12-07T03:43:39Z",
+      "chipSources": {
+        "mutant": "new",
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/",
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

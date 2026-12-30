@@ -49,6 +49,12 @@
         "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
         "product": {"type": "string", "pattern": "^(?:FM-1|SMK-37 Pro|SMK-37 Elite|SMK-37\\+VA)_[0-9]{1,16}$"},
         "chip": {"type": "string"},
+        "chipSources": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {"enum": ["mutant", "tfh"]},
+          "additionalProperties": {"enum": ["old", "new", "any", "conflict"]}
+        },
         "size": {"type": "integer", "minimum": 960, "maximum": 4194304},
         "beta": {"type": "boolean"},
         "kind": {

@@ -16,9 +16,15 @@
       "product": "FM-1_47592900",
       "size": 909956,
       "sha256": "93d891d3730b94c1461d7273150c61aeceb6d7c7243e82ab6f9b7d1938e0628e",
-      "chip": "unknown",
+      "chip": "new",
       "beta": true,
-      "published": "2026-12-09T18:02:07Z"
+      "published": "2026-12-09T18:02:07Z",
+      "chipSources": {
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

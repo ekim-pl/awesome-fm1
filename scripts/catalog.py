@@ -10,6 +10,45 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / "schema/catalog.schema.json").read_text())
 VALIDATOR = Draft202012Validator(SCHEMA)
+CHIP_SOURCES = {
+    'mutant': 'https://mutant.cloud/',
+    'tfh': 'The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)',
+}
+
+
+def chip_index(inputs):
+    """Collect FM-1 observations before URL selection or deduplication."""
+    index = {}
+    for source in CHIP_SOURCES:
+        for item in inputs.get(source, []):
+            product, digest, size = item.get('product'), item.get('sha256'), item.get('size')
+            chip = item.get('chip')
+            if (item.get('active') is False or chip not in ('old', 'new', 'any')
+                    or not isinstance(product, str) or not product.startswith('FM-1_')
+                    or not isinstance(digest, str) or not re.fullmatch('[0-9a-f]{64}', digest)
+                    or type(size) is not int):
+                continue
+            reports = index.setdefault((digest, product, size), {})
+            reports[source] = chip if reports.get(source, chip) == chip else 'conflict'
+    return index
+
+
+def with_chip(row, index):
+    """Recompute imported claims even for cached packages, preserving reviewed ratings."""
+    if not row.get('product', '').startswith('FM-1_'):
+        return row
+    if not row.get('origin') and 'chipSources' not in row and row.get('chip') in ('old', 'new'):
+        return row
+    result = dict(row, chip='unknown')
+    result.pop('chipSources', None)
+    reports = index.get((row.get('sha256'), row['product'], row.get('size')))
+    if reports:
+        result['chipSources'] = reports
+        # "any" means neither chip ID was detected. It cannot authorize a flash.
+        values = set(reports.values())
+        if values == {'new'} or values == {'old'}:
+            result['chip'] = next(iter(values))
+    return result
 
 
 def validate(catalog):
@@ -122,8 +161,7 @@ def with_imports(root, combined, projects):
             rows[row['id']] = row
     merged = combine([{'updated': combined['updated'], 'firmwares': list(rows.values())},
                       {'updated': imported['updated'], 'firmwares': []}])
-    merged['sources'] = {'tfh': 'The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)',
-                         'mutant': 'https://mutant.cloud/',
+    merged['sources'] = {**CHIP_SOURCES,
                          'third-party': 'https://github.com/ekim-pl/awesome-fm1/tree/main/third-party'}
     return merged
 

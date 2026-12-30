@@ -170,6 +170,15 @@ def legacy_component(project):
 
 def export_legacy(index, check=False, root=ROOT):
     components = {project['id']: legacy_component(project) for project in index['projects']}
+    # External observations belong to the Flasher exports, outside the signed project history.
+    chips = catalog.chip_index({name: read(path)['firmwares'] for name in catalog.CHIP_SOURCES
+                                if (path := root / name / 'catalog.json').is_file()})
+    for component in components.values():
+        component['firmwares'] = [catalog.with_chip(row, chips) for row in component['firmwares']]
+        credits = {name: catalog.CHIP_SOURCES[name] for row in component['firmwares']
+                   for name in row.get('chipSources', {})}
+        if credits:
+            component['sources'] = credits
     combined = catalog.combine(list(components.values())) if components else {
         'updated': index['updated'], 'firmwares': [],
     }

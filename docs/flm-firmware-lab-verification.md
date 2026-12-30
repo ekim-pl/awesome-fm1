@@ -4,7 +4,11 @@ FLM Firmware Lab (Fabio Lopes Music) publishes both projects under GPL-3.0-only.
 
 On 2026-12-29, we downloaded the GitHub release assets, checked the FWSC structure and CRCs, matched sizes to GitHub release metadata and matched the calculated SHA-256 values to the publisher's `SHA256SUMS`. Hardware installation was not tested during this review. All listed builds have unknown chip compatibility.
 
+The three recommended packages use `extensions.directDownload` to populate the Flasher catalog's `pkg` field with the model-specific FWSC URL. The GitHub tag and asset ID identify the same file. Android builds with FLM support check the exact SHA-256, model and starting firmware V016. Back up the keyboard before installation. The first boot clears settings in the shared data area. [Publisher's SMK-37 notes](https://github.com/fabiolopesmusic/JPT-8/blob/v1.8/SMK37.md#safety)
+
 ## JPT-8
+
+The [JPT-8 patch editor](https://fabiolopesmusic.github.io/JPT-8/patches.html) exchanges 64 USER slots in a `jpt8-user-bank` JSON file. JPT-8 and Jr-106 share the Pro product identifier. A JPT-8 editor protocol reply distinguishes the synth before a bank transfer.
 
 The publisher reports testing on SMK-37 Pro. The SMK-37 Elite and MKE-P37 packages are marked as untested on keyboards. The MKE-P37 build is available through the publisher's installer and release page. The catalog currently accepts SMK-37 Pro and Elite packages for this project. [Project and installer](https://fabiolopesmusic.github.io/JPT-8/) · [v1.8 release](https://github.com/fabiolopesmusic/JPT-8/releases/tag/v1.8)
 

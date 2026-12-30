@@ -211,7 +211,7 @@ class RepositoryTests(unittest.TestCase):
         repository.export_legacy(self.index, check=True)
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            for name in ('config/repository.json', 'official/mvave-open.json', 'tfh/catalog.json'):
+            for name in ('config/repository.json', 'official/mvave-open.json', 'tfh/catalog.json', 'mutant/catalog.json'):
                 path = root / name
                 path.parent.mkdir()
                 path.write_bytes((repository.ROOT / name).read_bytes())

@@ -18,9 +18,17 @@
       "product": "FM-1_3000",
       "size": 609649,
       "sha256": "89706825c322e08e8affec44e48f5c1859c828dbb86ea5aa0d4565a3a4c9ee4a",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-10T12:19:24Z"
+      "published": "2026-12-10T12:19:24Z",
+      "chipSources": {
+        "mutant": "new",
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/",
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

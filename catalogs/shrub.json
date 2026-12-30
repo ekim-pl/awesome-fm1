@@ -19,7 +19,13 @@
       "size": 695704,
       "sha256": "88fd661398b638d0ced4757a66b84e14c3460c9819025f23bcdec60f2c8a2ac6",
       "chip": "unknown",
-      "beta": true
+      "beta": true,
+      "chipSources": {
+        "mutant": "any"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/"
+  }
 }

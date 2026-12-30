@@ -17,9 +17,15 @@
       "product": "FM-1_921",
       "size": 611118,
       "sha256": "4e1bc4643e7b42d9062074953f032f8bd9711a5fb3b280c7e277724a11086105",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-25T23:54:56Z"
+      "published": "2026-12-25T23:54:56Z",
+      "chipSources": {
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

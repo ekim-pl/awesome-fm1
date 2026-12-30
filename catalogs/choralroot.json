@@ -16,9 +16,17 @@
       "product": "FM-1_920",
       "size": 676628,
       "sha256": "8d23af9e0c6634058ded1cf74c8d22cd2b593894f3962ff1c503b0262069a2b1",
-      "chip": "unknown",
+      "chip": "new",
       "beta": false,
-      "published": "2026-12-15T23:07:53Z"
+      "published": "2026-12-15T23:07:53Z",
+      "chipSources": {
+        "mutant": "new",
+        "tfh": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/",
+    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
+  }
 }

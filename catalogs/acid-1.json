@@ -17,9 +17,15 @@
       "product": "FM-1_9000100",
       "size": 609682,
       "sha256": "8d2fac2368c8598fad635f4e081359e91bfc42fc85bf632d95d0f3e0f9ebc292",
-      "chip": "unknown",
+      "chip": "new",
       "beta": true,
-      "published": "2026-12-27T14:04:50Z"
+      "published": "2026-12-27T14:04:50Z",
+      "chipSources": {
+        "mutant": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/"
+  }
 }
