@@ -11,9 +11,9 @@
     "manual": "https://sum-1.io/docs.html"
   },
   "license": "MPL-2.0",
-  "updated": "2026-12-29T15:06:26Z",
+  "updated": "2026-12-30T17:15:03Z",
   "recommended": {
-    "release": "v0.14.1",
+    "release": "v0.14.2",
     "artifact": "default"
   },
   "releases": [
@@ -365,6 +365,38 @@
           ],
           "inspection": {
             "checkedAt": "2026-12-29T15:06:26Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v0.14.2",
+      "version": "0.14.2",
+      "channel": "stable",
+      "publishedAt": "2026-12-30T15:27:23Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/grownseed/sum-1/releases/download/v0.14.2/sum1-v0.14.2.fwsc",
+          "size": 616708,
+          "sha256": "ff662e0f8a5506103e042ce8564cb3b33ab385e4eb59aebde75bafdf59d00456",
+          "product": "FM-1_8915",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "grownseed/sum-1",
+            "tag": "v0.14.2",
+            "assetId": "972456126"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/grownseed/sum-1/releases/tag/v0.14.2"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-30T17:15:03Z",
             "method": "fwsc-structure-crc"
           }
         }
