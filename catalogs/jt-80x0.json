@@ -17,15 +17,9 @@
       "product": "FM-1_968086",
       "size": 612394,
       "sha256": "05d9f368029a815c7e56806648aaa89011d57e9111a1f202e972bf62ecb414d0",
-      "chip": "new",
+      "chip": "unknown",
       "beta": false,
-      "published": "2026-12-28T00:59:43Z",
-      "chipSources": {
-        "mutant": "new"
-      }
+      "published": "2026-12-28T00:59:43Z"
     }
-  ],
-  "sources": {
-    "mutant": "https://mutant.cloud/"
-  }
+  ]
 }
