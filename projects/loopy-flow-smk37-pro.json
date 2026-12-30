@@ -1,0 +1,51 @@
+{
+  "id": "loopy-flow-smk37-pro",
+  "name": "LOOP.Y Flow (SMK-37 Pro)",
+  "author": "TzR Flows",
+  "summary": "MIDI controller firmware for Loopy Pro with clip feedback on the keyboard pads and display.",
+  "categories": [
+    "other"
+  ],
+  "links": {
+    "site": "https://tzrmes-max.github.io/TzR-Flows/",
+    "install": "https://tzrmes-max.github.io/TzR-Flows/install/"
+  },
+  "license": "GPL-3.0-only",
+  "updated": "2026-12-30T11:45:05Z",
+  "recommended": {
+    "release": "v1.0.21",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v1.0.21",
+      "version": "1.0.21",
+      "channel": "stable",
+      "notes": "Adds an option for chords to follow the selected scale and updates USB MIDI port names for Loopy Pro.",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://tzrmes-max.github.io/TzR-Flows/firmware/LOOP.Y-Flow-1.0.21-SMK37-Pro-midi-only.fwsc",
+          "size": 651730,
+          "sha256": "d7839b3eefb8c36167c792421d2919703968fa4c0935e5580e0ae074dad897c4",
+          "product": "SMK-37 Pro_900",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "direct"
+          },
+          "mutable": true,
+          "available": true,
+          "evidence": [
+            "https://github.com/tzrmes-max/TzR-Flows/blob/main/CHANGELOG.md#1021",
+            "docs/loopy-flow-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-30T11:45:05Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}

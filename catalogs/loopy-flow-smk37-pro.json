@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-30T11:45:05Z",
+  "firmwares": [
+    {
+      "id": "loopy-flow-smk37-pro",
+      "name": "LOOP.Y Flow (SMK-37 Pro)",
+      "author": "TzR Flows",
+      "kind": "other",
+      "what": "MIDI controller firmware for Loopy Pro with clip feedback on the keyboard pads and display.",
+      "version": "1.0.21",
+      "site": "https://tzrmes-max.github.io/TzR-Flows/",
+      "install": "https://tzrmes-max.github.io/TzR-Flows/install/",
+      "repo": null,
+      "tag": null,
+      "asset": null,
+      "pkg": "https://tzrmes-max.github.io/TzR-Flows/firmware/LOOP.Y-Flow-1.0.21-SMK37-Pro-midi-only.fwsc",
+      "product": "SMK-37 Pro_900",
+      "size": 651730,
+      "sha256": "d7839b3eefb8c36167c792421d2919703968fa4c0935e5580e0ae074dad897c4",
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}
