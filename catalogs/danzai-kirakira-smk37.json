@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-29T22:29:09Z",
+  "firmwares": [
+    {
+      "version": "1.0.0",
+      "product": "SMK-37 Elite_946",
+      "size": 657727,
+      "sha256": "9a78d3bb750290f0b39f2b136ae38cec1a78b679ef8ebb0b84ea1dc895d891ed",
+      "id": "danzai-kirakira-smk37",
+      "name": "KIRAKIRA (SMK-37 Elite)",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "J-pop groovebox with singing voices, a piano roll and pad controls for the SMK-37 Elite.",
+      "site": "https://danzaimusic.com/firmware/kirakira/",
+      "install": "https://danzaimusic.com/firmware/kirakira/smk37/",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

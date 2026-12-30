@@ -5,10 +5,25 @@
     "tagPattern": "v[0-9]+(?:\\.[0-9]+)+(?:-(?:alpha|beta|rc)[.-]?[0-9]*)?",
     "assetTemplate": "choralroot-{version}.fwsc"
   },
+  "danzai-bangbang-smk37": {
+    "type": "danzai-installer"
+  },
   "danzai-fm-ai": {
     "type": "danzai-installer"
   },
+  "danzai-ghost": {
+    "type": "danzai-installer"
+  },
   "danzai-intrepid": {
+    "type": "danzai-installer"
+  },
+  "danzai-kirakira": {
+    "type": "danzai-installer"
+  },
+  "danzai-kirakira-smk37": {
+    "type": "danzai-installer"
+  },
+  "danzai-mangla": {
     "type": "danzai-installer"
   },
   "danzai-mega16": {
@@ -33,6 +48,9 @@
     "type": "danzai-installer"
   },
   "danzai-the-last-dj-synth": {
+    "type": "danzai-installer"
+  },
+  "danzai-xmas": {
     "type": "danzai-installer"
   },
   "dco-2": {

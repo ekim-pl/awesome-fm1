@@ -67,3 +67,18 @@ On 29 December 2026 UTC, the package embedded in `meta.pkg` passed the FWSC head
 The FM-1 Flasher 0.28.3 development build's shared JVM library loaded the local catalog and the downloaded installer, verified the package, reopened it offline and accepted the 602,112-byte flash image for MIDI installation. Simulated MIDI transfers from stock V15 and V16 completed with the expected product ID. The app blocks a direct transition from OPEN V14.
 
 Hardware installation and flash-chip compatibility are unverified. The app requires separate confirmation for unknown compatibility. Check with the firmware author before proceeding. [FM-1 Flasher installation guide](https://github.com/ekim-pl/android-fm1-flasher/blob/main/docs/user-guide.md#forced-installation-when-compatibility-is-unknown)
+
+## December 29 installer checks
+
+On 29 December 2026 UTC, the embedded FWSC packages below passed the repository header, file table and CRC checks. Hardware installation and chip compatibility remain unverified. Use the linked installers for any additional sound data.
+
+| Installer | Version | Product | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| [KIRAKIRA](https://danzaimusic.com/firmware/kirakira/fm1/) | 1.1.0 | `FM-1_46010100` | 915538 | `461e7408ddd930231eb21a8b5a189b09ce749d8e8e5c09dfccfa3b6c4b4ccac2` |
+| [MANGLA](https://danzaimusic.com/firmware/mangla/MANGLA-1.0-Installer.html) | 1.0 | `FM-1_62010000` | 614938 | `5dfc179e8ca4104e992f9cc6287575761d14852d7c416e9f124ceb245bf88794` |
+| [XMAS](https://danzaimusic.com/firmware/xmas/XMAS-1.0-Installer.html) | 1.0 | `FM-1_52010000` | 997652 | `4bde648a9875e7118abf2c3a3ed11d70050dcc2ca5e59856cf8c4f5cb89ed678` |
+| [GHOST IN THE MACHINE](https://danzaimusic.com/firmware/ghost/Ghost-in-the-Machine-1.12-Installer.html) | 1.12 | `FM-1_5800` | 616567 | `86b52fbf80363262a74f25684220d84ce0b785b93ac44d3c218588bdc3aa6f64` |
+| [KIRAKIRA (SMK-37 Elite)](https://danzaimusic.com/firmware/kirakira/smk37/) | 1.0.0 | `SMK-37 Elite_946` | 657727 | `9a78d3bb750290f0b39f2b136ae38cec1a78b679ef8ebb0b84ea1dc895d891ed` |
+| [BANG BANG (SMK-37 Elite)](https://danzaimusic.com/firmware/bangbang-smk37/install/) | 2.0.3 | `SMK-37 Elite_970` | 657727 | `5008142ae0e279e5dbc3ad020c6a7659c38f5a2193b24fbcab0d5323c8f94210` |
+
+KIRAKIRA uses separate installers and versions for each device. Ghost in the Machine is published as 1.12 with internal metadata `1.12 dev`. BANG BANG for SMK-37 Elite defaults to THE PUPPET. Applying the installer's THE CREW byte changes also passed FWSC checks for the same product and size with SHA-256 `3e2d800b54b26933a45d4231b5ce178533c14ec67fdc02b61307ea0dfed8164a`.

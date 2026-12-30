@@ -1,0 +1,25 @@
+{
+  "id": "danzai-bangbang-smk37",
+  "name": "BANG BANG (SMK-37 Elite)",
+  "author": "DanZai",
+  "summary": "Generative groovebox with 51 genres, pad effects and fader mixing for the SMK-37 Elite. The package hash covers THE PUPPET.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/bangbang-smk37/",
+    "install": "https://danzaimusic.com/firmware/bangbang-smk37/install/",
+    "manual": "https://danzaimusic.com/firmware/bangbang/readme/"
+  },
+  "updated": "2026-12-29T22:29:09Z",
+  "recommended": null,
+  "releases": [],
+  "extensions": {
+    "embeddedFirmware": {
+      "version": "2.0.3",
+      "product": "SMK-37 Elite_970",
+      "size": 657727,
+      "sha256": "5008142ae0e279e5dbc3ad020c6a7659c38f5a2193b24fbcab0d5323c8f94210"
+    }
+  }
+}

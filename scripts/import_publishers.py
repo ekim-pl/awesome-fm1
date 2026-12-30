@@ -218,16 +218,32 @@ class ReviewedInstallerUnavailable(ValueError):
 
 def inspect_installer(html, project_id):
     # Read only the firmware field. Installers may also contain stock and sound banks.
-    meta_start = re.search(r'\bconst\s+meta\s*=\s*', html)
-    if not meta_start:
-        raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
-    meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
-    if project_id in {'danzai-intrepid', 'danzai-streets', 'danzai-the-last-dj-synth'}:
+    elite = project_id in {'danzai-bangbang-smk37', 'danzai-kirakira-smk37'}
+    if elite:
+        # Elite installers use a JS object with unquoted keys and a separate sound bank.
+        match = re.search(
+            r'\bconst\s+META\s*=\s*\{\s*product:\s*"([^"]+)",\s*version:\s*"([^"]+)",\s*pkg:\s*"([^"]+)"',
+            html,
+        )
+        if not match:
+            raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
+        meta = {'product': match[1], 'version': match[2]}
+        encoded = match[3]
+    else:
+        meta_start = re.search(r'\bconst\s+meta\s*=\s*', html)
+        if not meta_start:
+            raise MissingInstallerMetadata(f'Missing installer metadata ({len(html)} characters)')
+        meta, _ = json.JSONDecoder().raw_decode(html, meta_start.end())
+        if project_id == 'danzai-ghost' and meta['version'] == '1.12 dev':
+            # The public installer and its URL both identify this build as 1.12.
+            meta['version'] = '1.12'
+    if project_id in {'danzai-intrepid', 'danzai-streets', 'danzai-the-last-dj-synth',
+                      'danzai-ghost', 'danzai-kirakira', 'danzai-mangla', 'danzai-xmas'}:
         prefix = 'data:application/octet-stream;base64,'
         if not meta['pkg'].startswith(prefix):
             raise ValueError(f'{project_id}: expected embedded firmware data URL')
         encoded = meta['pkg'][len(prefix):]
-    else:
+    elif not elite:
         pattern = (r'\bconst\s+FW_B64\s*=\s*"([^"]+)"' if project_id == 'danzai-sampla'
                    else r'<script\b[^>]*\bid="fw-data"[^>]*>([^<]+)</script>')
         matches = re.findall(pattern, html)
@@ -237,7 +253,8 @@ def inspect_installer(html, project_id):
     raw = base64.b64decode(''.join(encoded.split()), validate=True)
     product = shrub.inspect(raw)
     digest = hashlib.sha256(raw).hexdigest()
-    if product != meta['product'] or not re.fullmatch(r'FM-1_[0-9]+', product):
+    target = 'SMK-37 Elite' if elite else 'FM-1'
+    if product != meta['product'] or not re.fullmatch(target + r'_[0-9]+', product):
         raise ValueError('Installer product differs from FWSC identity')
     if 'sha256' in meta and digest != meta['sha256']:
         raise ValueError('Installer firmware SHA-256 mismatch')
@@ -257,6 +274,7 @@ def import_danzai_installer(project, observed_at, proposed):
         re.escape(page.path + installer_name) + r'-([0-9]+(?:\.[0-9]+)+)-Installer\.html',
         re.IGNORECASE,
     )
+    installer_path = {'danzai-kirakira': 'fm1/', 'danzai-kirakira-smk37': 'smk37/'}.get(project['id'], 'install/')
     installers = {}
 
     def add_installer(href):
@@ -269,7 +287,7 @@ def import_danzai_installer(project, observed_at, proposed):
         match = versioned_path.fullmatch(parts.path)
         if match:
             installers[url] = tuple(map(int, match[1].split('.')))
-        elif parts.path == page.path + 'install/':
+        elif parts.path == page.path + installer_path:
             installers[url] = ()
 
     class Links(HTMLParser):

@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-29T22:29:09Z",
+  "firmwares": [
+    {
+      "version": "1.1.0",
+      "product": "FM-1_46010100",
+      "size": 915538,
+      "sha256": "461e7408ddd930231eb21a8b5a189b09ce749d8e8e5c09dfccfa3b6c4b4ccac2",
+      "id": "danzai-kirakira",
+      "name": "KIRAKIRA",
+      "author": "DanZai",
+      "kind": "groove",
+      "what": "J-pop groovebox with two singing voices, a piano roll, a looper and 16 punch-in effects.",
+      "site": "https://danzaimusic.com/firmware/kirakira/",
+      "install": "https://danzaimusic.com/firmware/kirakira/fm1/",
+      "pkg": null,
+      "chip": "unknown",
+      "beta": false
+    }
+  ]
+}

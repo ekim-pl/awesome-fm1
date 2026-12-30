@@ -132,6 +132,17 @@ class RepositoryTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, 'SHA-256'):
                         import_publishers.inspect_installer(html.replace(digest, '0' * 64), 'danzai-' + name)
 
+    def test_danzai_elite_reads_base_package_and_checks_device(self):
+        html = ('const META = { product: "SMK-37 Elite_970", version: "2.0.3", '
+                'pkg: "YmFzZQ==", crew: [[0,147]], data: "YmFuaw==" };')
+        with patch.object(import_publishers.shrub, 'inspect', return_value='SMK-37 Elite_970'):
+            info, raw = import_publishers.inspect_installer(html, 'danzai-bangbang-smk37')
+            self.assertEqual(raw, b'base')
+            self.assertEqual(info['version'], '2.0.3')
+        with patch.object(import_publishers.shrub, 'inspect', return_value='FM-1_970'):
+            with self.assertRaisesRegex(ValueError, 'product'):
+                import_publishers.inspect_installer(html.replace('SMK-37 Elite', 'FM-1'), 'danzai-kirakira-smk37')
+
     def test_danzai_changed_bytes_under_reviewed_version_preserve_previous_entry(self):
         project_id = 'danzai-steppa'
         original = deepcopy(self.project(project_id))

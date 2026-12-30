@@ -1,0 +1,25 @@
+{
+  "id": "danzai-ghost",
+  "name": "GHOST IN THE MACHINE",
+  "author": "DanZai",
+  "summary": "Wi-Fi theremin and groovebox with four gesture loops. Installer metadata labels version 1.12 as 1.12 dev.",
+  "categories": [
+    "groove"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/ghost/",
+    "install": "https://danzaimusic.com/firmware/ghost/Ghost-in-the-Machine-1.12-Installer.html",
+    "manual": "https://danzaimusic.com/firmware/ghost/readme/"
+  },
+  "updated": "2026-12-29T22:29:09Z",
+  "recommended": null,
+  "releases": [],
+  "extensions": {
+    "embeddedFirmware": {
+      "version": "1.12",
+      "product": "FM-1_5800",
+      "size": 616567,
+      "sha256": "86b52fbf80363262a74f25684220d84ce0b785b93ac44d3c218588bdc3aa6f64"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "danzai-xmas",
+  "name": "XMAS",
+  "author": "DanZai",
+  "summary": "Christmas orchestra with 44 carols, 11 ensembles and four-part harmony.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://danzaimusic.com/firmware/xmas/",
+    "install": "https://danzaimusic.com/firmware/xmas/XMAS-1.0-Installer.html",
+    "manual": "https://danzaimusic.com/firmware/xmas/"
+  },
+  "updated": "2026-12-29T22:29:09Z",
+  "recommended": null,
+  "releases": [],
+  "extensions": {
+    "embeddedFirmware": {
+      "version": "1.0",
+      "product": "FM-1_52010000",
+      "size": 997652,
+      "sha256": "4bde648a9875e7118abf2c3a3ed11d70050dcc2ca5e59856cf8c4f5cb89ed678"
+    }
+  }
+}
