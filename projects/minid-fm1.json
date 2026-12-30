@@ -1,0 +1,53 @@
+{
+  "id": "minid-fm1",
+  "name": "MiniD",
+  "author": "staxxsoftware",
+  "summary": "Three-oscillator subtractive synthesizer for the M-VAVE FM-1 with presets, a two-bar sequencer, a latching arpeggiator, and chord mode.",
+  "categories": [
+    "synth"
+  ],
+  "links": {
+    "site": "https://github.com/staxxsoftware/MiniD-FM1/releases/",
+    "install": "https://github.com/staxxsoftware/MiniD-FM1/blob/v0.9.0-beta/INSTALL-AND-RECOVERY.md"
+  },
+  "updated": "2026-12-30T16:55:44Z",
+  "recommended": {
+    "release": "v0.9.0-beta",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.9.0-beta",
+      "version": "0.9.0",
+      "channel": "beta",
+      "publishedAt": "2026-12-30T15:40:25Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/staxxsoftware/MiniD-FM1/releases/download/v0.9.0-beta/MiniD-FM1.fwsc",
+          "size": 612229,
+          "sha256": "aad8e3bd9d3d1c4fa0e54b124fc9657f3a79b8aeeeec2a75b04852ccc2fccfad",
+          "product": "FM-1_990",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "staxxsoftware/MiniD-FM1",
+            "tag": "v0.9.0-beta",
+            "assetId": "972513572"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "https://github.com/staxxsoftware/MiniD-FM1/releases/tag/v0.9.0-beta",
+            "https://github.com/staxxsoftware/MiniD-FM1/blob/v0.9.0-beta/INSTALL-AND-RECOVERY.md"
+          ],
+          "inspection": {
+            "checkedAt": "2026-12-30T16:55:44Z",
+            "method": "fwsc-structure-crc"
+          }
+        }
+      ]
+    }
+  ]
+}
