@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:31:46Z",
+  "updated": "2026-12-31T00:32:29Z",
   "firmwares": [
     {
       "name": "386DX",
@@ -454,7 +454,8 @@
       "site": "https://github.com/stephencummins/fm1-aisling",
       "card": "https://mutant.cloud/shots/aisling.png?v=3a3cd6f2",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -1187,14 +1188,14 @@
     {
       "name": "Araminta",
       "author": "Wulgaren",
-      "version": "6.1",
+      "version": "6.2",
       "kind": "groove",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 610151,
-      "product": "FM-1_4261",
-      "sha256": "7204fe8d100a46d28499007938535c0785bc18c3c50723864ba3c499317e754d",
+      "product": "FM-1_4262",
+      "sha256": "921aad058972384e43964c105e03fe9453289d751445f2a1f31618da36553e51",
       "id": "mutant-araminta",
-      "pkg": "https://github.com/Wulgaren/Araminta/releases/download/v6.1/felucca-6.1.fwsc",
+      "pkg": "https://github.com/Wulgaren/Araminta/releases/download/v6.2/felucca-6.2.fwsc",
       "repo": "Wulgaren/Araminta",
       "beta": false,
       "chip": "new",
@@ -1711,7 +1712,8 @@
       "origin": "mutant",
       "site": "https://github.com/bwzuk/axo-1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -4535,6 +4537,27 @@
       }
     },
     {
+      "name": "Coracle",
+      "author": "slicetwo",
+      "version": "1.7.0",
+      "kind": "other",
+      "date": "2026-12-30",
+      "size": 610429,
+      "product": "FM-1_517",
+      "sha256": "a3fb348ec46c8d2ddd12f2967176e3ff01c0b78e51f02c3ac44702ec453cb6a4",
+      "id": "mutant-coracle",
+      "pkg": "https://github.com/slicetwo/Coracle/releases/download/v1.7.0/coracle-1.7.0.fwsc",
+      "repo": "slicetwo/Coracle",
+      "beta": false,
+      "chip": "new",
+      "origin": "mutant",
+      "site": "https://github.com/slicetwo/Coracle",
+      "chipSources": {
+        "mutant": "new",
+        "tfh": "new"
+      }
+    },
+    {
       "name": "coracle",
       "author": "unclewayback",
       "version": "latest",
@@ -4778,7 +4801,8 @@
       "origin": "mutant",
       "site": "https://github.com/gaskb/cozy-fm1-games",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -4935,7 +4959,8 @@
       "origin": "mutant",
       "site": "https://github.com/charlesvestal/fm1-ctl",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -4981,14 +5006,14 @@
     {
       "name": "CUdGEL",
       "author": "voxmnemonic",
-      "version": "1.9.1",
+      "version": "1.9.2",
       "kind": "other",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 492084,
-      "product": "FM-1_8410901",
-      "sha256": "570c7ce8fecca4ba0e541709600c8ae77a2e88788d0aa01ecd03b3e46f5173ba",
+      "product": "FM-1_8410902",
+      "sha256": "afca74683aecf6cb58754a6526cee058797ba0a050209289752bb38581e658f2",
       "id": "mutant-cudgel",
-      "pkg": "https://github.com/voxmnemonic/CUdGEL/releases/download/v1.9.1/CUdGEL-FM1-v1.9.1.fwsc",
+      "pkg": "https://github.com/voxmnemonic/CUdGEL/releases/download/v1.9.2/CUdGEL-FM1-v1.9.2.fwsc",
       "repo": "voxmnemonic/CUdGEL",
       "beta": false,
       "chip": "unknown",
@@ -5188,7 +5213,8 @@
       "origin": "mutant",
       "site": "https://github.com/spmstoutjesdijk-star/dark-matter-techno-beats",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -5211,7 +5237,8 @@
       "origin": "mutant",
       "site": "https://github.com/spmstoutjesdijk-star/dark-matter-techno-patterns",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -7142,7 +7169,8 @@
       "origin": "mutant",
       "site": "https://github.com/KidElectric/f8-tracker",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -9238,7 +9266,8 @@
       "origin": "mutant",
       "site": "https://github.com/DspFreaks/Fm1-D50",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -9305,14 +9334,14 @@
     {
       "name": "fm1-desktop",
       "author": "daives01",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "kind": "other",
-      "date": "2026-12-08",
+      "date": "2026-12-30",
       "size": 610076,
       "product": "FM-1_900",
       "sha256": "afdc23aa311f6674893eeab5a1b0f8feffed6a49882068fec1ee7f462a622470",
       "id": "mutant-fm1-desktop",
-      "pkg": "https://github.com/daives01/fm1-desktop/releases/download/v0.1.1/sloop-desktop-2.8.5-d4.fwsc",
+      "pkg": "https://github.com/daives01/fm1-desktop/releases/download/v0.1.2/sloop-desktop-2.8.5-d4.fwsc",
       "repo": "daives01/fm1-desktop",
       "beta": false,
       "chip": "new",
@@ -11122,7 +11151,8 @@
       "origin": "mutant",
       "site": "https://github.com/toonvank/fm1-oxide",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -12303,13 +12333,10 @@
       "pkg": "https://github.com/PatttF/fm-106/releases/download/1.02/fm106.fwsc",
       "repo": "PatttF/fm-106",
       "beta": false,
-      "chip": "new",
+      "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/PatttF/fm-106",
-      "card": "https://mutant.cloud/shots/fm106.png?v=ec0a563d",
-      "chipSources": {
-        "tfh": "new"
-      }
+      "card": "https://mutant.cloud/shots/fm106.png?v=ec0a563d"
     },
     {
       "name": "FM1-800",
@@ -13019,7 +13046,8 @@
       "origin": "mutant",
       "site": "https://github.com/MartinShake/fmini-1EWI",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -13038,27 +13066,6 @@
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/ruppert/fmini-1",
-      "chipSources": {
-        "mutant": "new",
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "fmini-1-pro",
-      "author": "glamcoder",
-      "version": "1.0.3",
-      "kind": "other",
-      "date": "2026-12-15",
-      "size": 610237,
-      "product": "FM-1_69770100",
-      "sha256": "531fc581e94438329f6c731c7e20cc2300ff00a87c3985e4133f15f937b19214",
-      "id": "mutant-fmini-1-pro",
-      "pkg": "https://github.com/glamcoder/fmini-1-pro/releases/download/v1.0.3/fmini-1-pro-fm1-1.0.3.fwsc",
-      "repo": "glamcoder/fmini-1-pro",
-      "beta": false,
-      "chip": "new",
-      "origin": "mutant",
-      "site": "https://github.com/glamcoder/fmini-1-pro",
       "chipSources": {
         "mutant": "new",
         "tfh": "new"
@@ -13465,8 +13472,7 @@
       "origin": "mutant",
       "site": "https://github.com/charlesvestal/fm1-fomni",
       "chipSources": {
-        "mutant": "new",
-        "tfh": "new"
+        "mutant": "new"
       }
     },
     {
@@ -13656,12 +13662,9 @@
       "pkg": "https://github.com/debmasta/frasil-bt/releases/download/dev/frasil-bt.fwsc",
       "repo": "debmasta/frasil-bt",
       "beta": true,
-      "chip": "new",
+      "chip": "unknown",
       "origin": "mutant",
-      "site": "https://github.com/debmasta/frasil-bt",
-      "chipSources": {
-        "mutant": "new"
-      }
+      "site": "https://github.com/debmasta/frasil-bt"
     },
     {
       "name": "FRASIL (smk37-elite)",
@@ -13714,8 +13717,7 @@
       "origin": "mutant",
       "site": "https://github.com/StripedBear/freitakt",
       "chipSources": {
-        "mutant": "new",
-        "tfh": "new"
+        "mutant": "new"
       }
     },
     {
@@ -14751,7 +14753,8 @@
       "origin": "mutant",
       "site": "https://github.com/SammiBabe666/gravedrift",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -15040,7 +15043,8 @@
       "origin": "mutant",
       "site": "https://github.com/MarcGoudy/guru-600",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -15972,7 +15976,8 @@
       "origin": "mutant",
       "site": "https://github.com/brian-cervino/hyperlands",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -16020,14 +16025,14 @@
     {
       "name": "iklwa",
       "author": "voxmnemonic",
-      "version": "1.5.1",
+      "version": "1.6.0",
       "kind": "other",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 483892,
-      "product": "FM-1_8510501",
-      "sha256": "7a2b803c1553c6cf5a7df1a8d11144f61b3a5e9abd4e2d7c90c4c6dcb98ba19f",
+      "product": "FM-1_8510600",
+      "sha256": "ffc8c712ffca1c3e62a8b6b90cd1e2f4388a5cd762c82dbb632954a2f947dce3",
       "id": "mutant-iklwa",
-      "pkg": "https://github.com/voxmnemonic/iklwa/releases/download/v1.5.1/IKLwA-FM1-v1.5.1.fwsc",
+      "pkg": "https://github.com/voxmnemonic/iklwa/releases/download/v1.6.0/IKLwA-FM1-v1.6.0.fwsc",
       "repo": "voxmnemonic/iklwa",
       "beta": false,
       "chip": "unknown",
@@ -16785,14 +16790,14 @@
     {
       "name": "JungleBreaker",
       "author": "EmEmArBee",
-      "version": "0.14",
+      "version": "0.17",
       "kind": "other",
       "date": "2026-12-30",
       "size": 620788,
-      "product": "FM-1_5278001400",
-      "sha256": "720f76b6c92c9bdce51cb9f0bb1977c7133bd7f3cceda5b0506745da8d82b78e",
+      "product": "FM-1_5278001700",
+      "sha256": "ce925a28a246b7b37da318ac3fc5d7f53a6e335731a4cee241d4304790ed9544",
       "id": "mutant-junglebreaker",
-      "pkg": "https://github.com/EmEmArBee/JungleBreaker/releases/download/v0.14/jungle-breaker-0.14.fwsc",
+      "pkg": "https://github.com/EmEmArBee/JungleBreaker/releases/download/v0.17/jungle-breaker-0.17.fwsc",
       "repo": "EmEmArBee/JungleBreaker",
       "beta": false,
       "chip": "new",
@@ -18329,19 +18334,22 @@
     {
       "name": "LOCAL",
       "author": "Aaron Grando",
-      "version": "1.01",
+      "version": "1.01-build-9394",
       "kind": "other",
-      "date": "2026-12-29",
-      "size": 815380,
-      "product": "FM-1_9679386",
-      "sha256": "9ee828614d9603b84fa79d3744d1586d1c999f96332fc3e8613d2f79ccc4c1b4",
+      "date": "2026-12-30",
+      "size": 813076,
+      "product": "FM-1_9679394",
+      "sha256": "39dcd8dafa22fb5c0a2a07c503e9a9e80c41cd154c814568b983c95c5ac7c2c5",
       "id": "mutant-local",
-      "pkg": "https://github.com/aarongrando/LOCAL/releases/download/v1.01/LOCAL-build-9386.fwsc",
+      "pkg": "https://github.com/aarongrando/LOCAL/releases/download/v1.01-build-9394/LOCAL-build-9394.fwsc",
       "repo": "aarongrando/LOCAL",
       "beta": false,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "mutant",
-      "site": "https://github.com/aarongrando/LOCAL"
+      "site": "https://github.com/aarongrando/LOCAL",
+      "chipSources": {
+        "mutant": "new"
+      }
     },
     {
       "name": "LoFM-1",
@@ -18360,7 +18368,8 @@
       "origin": "mutant",
       "site": "https://github.com/stephencummins/fm1-lofm",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -18583,7 +18592,8 @@
       "origin": "mutant",
       "site": "https://github.com/dialAdrone/Lowrey-FM-v-1.0",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -18623,7 +18633,8 @@
       "origin": "mutant",
       "site": "https://github.com/oscillr/LRRY",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -18685,7 +18696,8 @@
       "origin": "mutant",
       "site": "https://github.com/hacha/lumagraft",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -19179,7 +19191,8 @@
       "origin": "mutant",
       "site": "https://github.com/glvno/matryoshka",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -19294,7 +19307,8 @@
       "origin": "mutant",
       "site": "https://github.com/krachmaninoff/MBV-1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -20812,7 +20826,8 @@
       "origin": "mutant",
       "site": "https://github.com/guilhermeprimata/moonambient",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -20873,7 +20888,8 @@
       "origin": "mutant",
       "site": "https://github.com/guilhermeprimata/moondnb",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -21223,7 +21239,8 @@
       "origin": "mutant",
       "site": "https://github.com/nsairus/moss-fm1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -24842,7 +24859,8 @@
       "site": "https://github.com/charlesvestal/fm1-polly",
       "card": "https://mutant.cloud/shots/polly.png?v=4ece128d",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -25443,7 +25461,8 @@
       "origin": "mutant",
       "site": "https://github.com/ryve-music/rack",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -25723,21 +25742,22 @@
     {
       "name": "RAMBLE",
       "author": "krachmaninoff",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "kind": "other",
       "date": "2026-12-30",
       "size": 616582,
       "product": "FM-1_62873104",
-      "sha256": "1291e6e091b98fe82270e8287fdd3aa1b3ec3aef3f71da5c900396954b0ab940",
+      "sha256": "2861af379c3517bd82e2f6dd7b42b1cfeef227f2056b1fd09100722f3220c561",
       "id": "mutant-ramble",
-      "pkg": "https://github.com/krachmaninoff/ramble-fm1/releases/download/v1.1.2/RAMBLE-1.1.2.fwsc",
+      "pkg": "https://github.com/krachmaninoff/ramble-fm1/releases/download/v1.2.0/RAMBLE-1.2.0.fwsc",
       "repo": "krachmaninoff/ramble-fm1",
       "beta": false,
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/krachmaninoff/ramble-fm1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -25799,7 +25819,8 @@
       "origin": "mutant",
       "site": "https://github.com/hacha/rasterbloom",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -26172,7 +26193,8 @@
       "origin": "mutant",
       "site": "https://github.com/qu0ne/RESON8",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -26238,14 +26260,14 @@
     {
       "name": "retromodern",
       "author": "brian-cervino",
-      "version": "1.1",
+      "version": "1.1.1",
       "kind": "other",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 610286,
       "product": "FM-1_1972",
-      "sha256": "8ec1b6df857f74aeefb2108fa7d1bd3abd8b4da81da18edab1ac49cf1c44c9e5",
+      "sha256": "2643dd5e4f744ad933c4c26ba5a45f0100b74e437ee94548b4d4abbb050aa941",
       "id": "mutant-retromodern",
-      "pkg": "https://github.com/brian-cervino/retromodern/releases/download/v1.1/retromodern-1.1.fwsc",
+      "pkg": "https://github.com/brian-cervino/retromodern/releases/download/v1.1.1/retromodern-1.1.1.fwsc",
       "repo": "brian-cervino/retromodern",
       "beta": false,
       "chip": "new",
@@ -26459,21 +26481,22 @@
     {
       "name": "ROCK-1",
       "author": "youlsaion",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "other",
-      "date": "2026-12-29",
-      "size": 620733,
+      "date": "2026-12-30",
+      "size": 620731,
       "product": "FM-1_821",
-      "sha256": "054167d6154f53c75857a553f26e511516ca62438c934af6e987f2778f37ae2a",
+      "sha256": "07c2c7369e5fb6ffea522d3c57442cd731459f3012eb44bb482ee06654da9493",
       "id": "mutant-rock-1",
-      "pkg": "https://github.com/youlsaion/ROCK-1/releases/download/v1.0.2/ROCK-1-1.0.2.fwsc",
+      "pkg": "https://github.com/youlsaion/ROCK-1/releases/download/v1.0.3/ROCK-1-1.0.3.fwsc",
       "repo": "youlsaion/ROCK-1",
       "beta": false,
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/youlsaion/ROCK-1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -27717,22 +27740,21 @@
     {
       "name": "SEED",
       "author": "Owi Mahn",
-      "version": "0.071",
+      "version": "0.083",
       "kind": "groove",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "size": 616099,
-      "product": "FM-1_151600",
-      "sha256": "3efade6cf5c8360f34ae4b8eab9eba2521dcffb43a301b60bdc254301228fdf4",
+      "product": "FM-1_1516000803",
+      "sha256": "7479aae64722d126679e04946dd82d319a93c606863b00b49c28c69191268b88",
       "id": "mutant-seed",
-      "pkg": "https://github.com/ascorbin/seed/releases/download/v0.071/SEED-v0.071.fwsc",
+      "pkg": "https://github.com/ascorbin/seed/releases/download/v0.083/SEED-v0.083.fwsc",
       "repo": "ascorbin/seed",
       "beta": true,
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/ascorbin/seed",
       "chipSources": {
-        "mutant": "new",
-        "tfh": "new"
+        "mutant": "new"
       }
     },
     {
@@ -27752,7 +27774,8 @@
       "origin": "mutant",
       "site": "https://github.com/svlachos91-max/SEIZE",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -28927,14 +28950,14 @@
     {
       "name": "sloop3-smk37",
       "author": "JFUnna-Ruan",
-      "version": "3.5.4-smk37",
+      "version": "3.5.8-smk37",
       "kind": "other",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "size": 650777,
       "product": "SMK-37 Pro_900",
-      "sha256": "14263583e74c09fea5ed7be940959602620addc489d7e81012f05561b5edb629",
+      "sha256": "d1d763f4461adcdd009cb9e7e9023367fc3a57b81b9239fa4efec5644b6e5574",
       "id": "mutant-sloop3-smk37-jfunna-ruan",
-      "pkg": "https://github.com/JFUnna-Ruan/sloop3-smk37/releases/download/v3.5.4-smk37/Sloop3-Smk37.fwsc",
+      "pkg": "https://github.com/JFUnna-Ruan/sloop3-smk37/releases/download/v3.5.8-smk37/Sloop3-Smk37.fwsc",
       "repo": "JFUnna-Ruan/sloop3-smk37",
       "beta": false,
       "chip": "unknown",
@@ -28944,14 +28967,14 @@
     {
       "name": "sloop3-smk37 (Elite)",
       "author": "JFUnna-Ruan",
-      "version": "3.5.4-smk37",
+      "version": "3.5.8-smk37",
       "kind": "other",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "size": 650777,
       "product": "SMK-37 Elite_900",
-      "sha256": "a61a4ec3de39311e36a911c300e3304ead564968922f09c6913021671a3d7361",
+      "sha256": "d546188b41f1ff8ff46b3d52e0e9b1a2425a036708bcd8fea21e24175e25d273",
       "id": "mutant-sloop3-smk37-jfunna-ruan-elite",
-      "pkg": "https://github.com/JFUnna-Ruan/sloop3-smk37/releases/download/v3.5.4-smk37/Sloop3-Smk37-Elite.fwsc",
+      "pkg": "https://github.com/JFUnna-Ruan/sloop3-smk37/releases/download/v3.5.8-smk37/Sloop3-Smk37-Elite.fwsc",
       "repo": "JFUnna-Ruan/sloop3-smk37",
       "beta": false,
       "chip": "unknown",
@@ -29759,7 +29782,8 @@
       "origin": "mutant",
       "site": "https://github.com/eduskii/sologan",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -30659,7 +30683,8 @@
       "origin": "mutant",
       "site": "https://github.com/markstez05/starflex-fm1",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -31170,7 +31195,8 @@
       "origin": "mutant",
       "site": "https://github.com/DPangerl/tandem-firmware",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -32382,22 +32408,21 @@
     {
       "name": "UMBRAL - Melodic Techno Groovebox",
       "author": "Alberto Roda",
-      "version": "3.36",
+      "version": "3.39",
       "kind": "groove",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 616895,
-      "product": "FM-1_54033600",
-      "sha256": "94544719f09e1099b1b2ea6938cb61cc6b467678a9219d9fc6d1b989353d8cc2",
+      "product": "FM-1_54033900",
+      "sha256": "7997e447c28a16b1061ad239f378537cff489d2bfd88a4d461252bc17d391a5b",
       "id": "mutant-umbralmelodictechnogroov",
-      "pkg": "https://github.com/albertoroda/umbral-fm1/releases/download/v3.36/umbral-3.36.fwsc",
+      "pkg": "https://github.com/albertoroda/umbral-fm1/releases/download/v3.39/umbral-3.39.fwsc",
       "repo": "albertoroda/umbral-fm1",
       "beta": false,
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/albertoroda/umbral-fm1",
       "chipSources": {
-        "mutant": "new",
-        "tfh": "new"
+        "mutant": "new"
       }
     },
     {
@@ -32417,7 +32442,8 @@
       "origin": "mutant",
       "site": "https://github.com/saeen007/Underhum-a",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -32505,21 +32531,22 @@
     {
       "name": "Uranus 16",
       "author": "JollyBob66",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "synth",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "size": 611118,
       "product": "FM-1_9161981",
-      "sha256": "5554fb4f9d83e44ac8cf49e35a45cad0b9365eff21d145076b6c3c8bfd05522c",
+      "sha256": "364fc9762443e8f60b16ad5834116721d33c3a94ebd17e681e649470c0527546",
       "id": "mutant-uranus16",
-      "pkg": "https://github.com/JollyBob66/uranus16/releases/download/v1.0.2/uranus16-1.0.2.fwsc",
+      "pkg": "https://github.com/JollyBob66/uranus16/releases/download/v1.0.3/uranus16-1.0.3.fwsc",
       "repo": "JollyBob66/uranus16",
       "beta": false,
       "chip": "new",
       "origin": "mutant",
       "site": "https://github.com/JollyBob66/uranus16",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -33798,7 +33825,8 @@
       "origin": "mutant",
       "site": "https://github.com/charlesvestal/fm1-x0x",
       "chipSources": {
-        "mutant": "new"
+        "mutant": "new",
+        "tfh": "new"
       }
     },
     {
@@ -34342,6 +34370,27 @@
       }
     },
     {
+      "name": "ACID-1",
+      "author": "Seppo L",
+      "version": "0.3",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T16:42:38Z",
+      "size": 609682,
+      "product": "FM-1_1394000300",
+      "sha256": "933656c6b630713cdce806d1ddd03ee11137717beae8bbd43fedf07a2c9cff29",
+      "id": "tfh-acid1",
+      "pkg": "https://thefirmwarehub.com/fw/acid1-0.3.fwsc",
+      "repo": "seppolanden-debug/303",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/seppolanden-debug/303",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "AGTDECK",
       "author": "Kevin Elliott",
       "version": "0.6.3",
@@ -34358,27 +34407,6 @@
       "chip": "new",
       "origin": "tfh",
       "site": "https://github.com/kevinelliott/fm-1-agent-deck",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "AISLING",
-      "author": "CU_STE",
-      "version": "1.13",
-      "kind": "synth",
-      "date": "2026-12-28",
-      "published": "2026-12-28T22:05:47Z",
-      "size": 611800,
-      "product": "FM-1_353011300",
-      "sha256": "da934cb8e154ea952bfee291c08069a0a99f6066e1cccc494a49e068e545973b",
-      "id": "tfh-aisling",
-      "pkg": "https://thefirmwarehub.com/fw/aisling-1.13.fwsc",
-      "repo": "stephencummins/fm1-aisling",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/stephencummins/fm1-aisling",
       "chipSources": {
         "tfh": "new"
       }
@@ -34418,9 +34446,33 @@
       "pkg": "https://thefirmwarehub.com/fw/amass20-1.3.fwsc",
       "repo": "krachmaninoff/amass-20",
       "beta": false,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/krachmaninoff/amass-20"
+      "site": "https://github.com/krachmaninoff/amass-20",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
+      "name": "Amber 37",
+      "author": "Marcus Padrini",
+      "version": "1.0.0-beta.4-fm1",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T14:47:30Z",
+      "size": 612268,
+      "product": "FM-1_19878",
+      "sha256": "ea851a170711dc4828388d36880139dbd4e56809743793270abe6e404b3d6660",
+      "id": "tfh-amber37",
+      "pkg": "https://thefirmwarehub.com/fw/amber37-1.0.0-beta.4-fm1.fwsc",
+      "repo": "4t59m4f784-creator/AMBER37",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/4t59m4f784-creator/AMBER37",
+      "chipSources": {
+        "tfh": "new"
+      }
     },
     {
       "name": "ARP WAV 09",
@@ -34457,9 +34509,12 @@
       "pkg": "https://thefirmwarehub.com/fw/atek303-1.7.3.fwsc",
       "repo": "animatek/FM1-Animatek",
       "beta": false,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/animatek/FM1-Animatek"
+      "site": "https://github.com/animatek/FM1-Animatek",
+      "chipSources": {
+        "tfh": "new"
+      }
     },
     {
       "name": "Skiff Atlatl",
@@ -34478,6 +34533,27 @@
       "chip": "new",
       "origin": "tfh",
       "site": "https://github.com/LIkst4/skiff-atlatl",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
+      "name": "BENCH",
+      "author": "qu0ne",
+      "version": "1.0.0",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T18:05:27Z",
+      "size": 610223,
+      "product": "FM-1_6236100",
+      "sha256": "b5704a462b62ff922ed35c66abefe050b2eb0434c1fbb9a2e82a970382da4113",
+      "id": "tfh-bench",
+      "pkg": "https://thefirmwarehub.com/fw/bench-1.0.0.fwsc",
+      "repo": "qu0ne/BENCH-FM1",
+      "beta": false,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/qu0ne/BENCH-FM1",
       "chipSources": {
         "tfh": "new"
       }
@@ -34630,45 +34706,6 @@
       }
     },
     {
-      "name": "Coracle",
-      "author": "slicetwo",
-      "version": "1.7.0",
-      "kind": "synth",
-      "date": "2026-12-30",
-      "published": "2026-12-30T14:53:48Z",
-      "size": 610429,
-      "product": "FM-1_517",
-      "sha256": "a3fb348ec46c8d2ddd12f2967176e3ff01c0b78e51f02c3ac44702ec453cb6a4",
-      "id": "tfh-coracle",
-      "pkg": "https://thefirmwarehub.com/fw/coracle-1.7.0.fwsc",
-      "repo": "slicetwo/Coracle",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "tfh",
-      "site": "https://github.com/slicetwo/Coracle"
-    },
-    {
-      "name": "cozy-fm1-games",
-      "author": "Gas (gaskb)",
-      "version": "0.11.0",
-      "kind": "other",
-      "date": "2026-12-29",
-      "published": "2026-12-29T08:06:25Z",
-      "size": 612255,
-      "product": "FM-1_02701100",
-      "sha256": "9933d60804414a60f03fd3f81c7f0c899efa283ef893034951303da24f1101ca",
-      "id": "tfh-cozyfm1games",
-      "pkg": "https://thefirmwarehub.com/fw/cozyfm1games-0.11.0.fwsc",
-      "repo": "gaskb/cozy-fm1-games",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/gaskb/cozy-fm1-games",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
       "name": "CS-1",
       "author": "twochannels",
       "version": "2026.10.22",
@@ -34690,22 +34727,22 @@
       }
     },
     {
-      "name": "CTL-1",
-      "author": "Charles Vestal",
-      "version": "1.1.1",
-      "kind": "other",
-      "date": "2026-11-29",
-      "published": "2026-11-29T16:44:39Z",
-      "size": 616816,
-      "product": "FM-1_6010101",
-      "sha256": "c72fb31f008cab4502705c170b68dcea7b5f960d5004a7ebfa446d42f4d20b8d",
-      "id": "tfh-ctl",
-      "pkg": "https://thefirmwarehub.com/fw/ctl-1.1.1.fwsc",
-      "repo": "charlesvestal/fm1-ctl",
+      "name": "CZFM-101",
+      "author": "DanielB2810",
+      "version": "1.0.0",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T17:41:50Z",
+      "size": 616895,
+      "product": "FM-1_7300",
+      "sha256": "51a353e53ad78824e7092931141cf2e7ff1efc8070be5b5d051b03a4fbebd6e3",
+      "id": "tfh-czfm101",
+      "pkg": "https://thefirmwarehub.com/fw/czfm101-1.0.0.fwsc",
+      "repo": "DanielB2810/FM1-firmware",
       "beta": false,
       "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/charlesvestal/fm1-ctl",
+      "site": "https://github.com/DanielB2810/FM1-firmware",
       "chipSources": {
         "tfh": "new"
       }
@@ -34837,6 +34874,27 @@
       }
     },
     {
+      "name": "Dragonfly",
+      "author": "GMK",
+      "version": "1.0.0",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T17:38:23Z",
+      "size": 616895,
+      "product": "FM-1_41010000",
+      "sha256": "0ebb9d32eb27f0474cc65c85368dd2ba7b9ccf3ca19688252e1f16e36591896a",
+      "id": "tfh-dragonfly",
+      "pkg": "https://thefirmwarehub.com/fw/dragonfly-1.0.0.fwsc",
+      "repo": "GMK101/Dragonfly-FM1",
+      "beta": false,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/GMK101/Dragonfly-FM1",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "DuBStatioN",
       "author": "Altess productions",
       "version": "1.3.0",
@@ -34858,6 +34916,27 @@
       }
     },
     {
+      "name": "DUELL",
+      "author": "OSCILL/R",
+      "version": "1.7.1",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T21:41:23Z",
+      "size": 615025,
+      "product": "FM-1_901",
+      "sha256": "3758026737702c6edd090dc7da03bad81fad90aaa9c6a4cdb05154df20b3c8b0",
+      "id": "tfh-duell",
+      "pkg": "https://thefirmwarehub.com/fw/duell-1.7.1.fwsc",
+      "repo": "oscillr/DUELL",
+      "beta": false,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/oscillr/DUELL",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "Dusk & Dawn",
       "author": "Xuneza",
       "version": "1.0.0",
@@ -34874,27 +34953,6 @@
       "chip": "new",
       "origin": "tfh",
       "site": "https://github.com/Xuneza/dusk-and-dawn-fm1",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "F8 Tracker",
-      "author": "KidElectric",
-      "version": "0.1.6",
-      "kind": "tracker",
-      "date": "2026-12-29",
-      "published": "2026-12-29T02:24:30Z",
-      "size": 613092,
-      "product": "FM-1_7108",
-      "sha256": "bf8ac704ca923025815b1bce55fb8e03a8df35c157c845b38f4584cb40dd9435",
-      "id": "tfh-f8tracker",
-      "pkg": "https://thefirmwarehub.com/fw/f8tracker-0.1.6.fwsc",
-      "repo": "KidElectric/f8-tracker",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/KidElectric/f8-tracker",
       "chipSources": {
         "tfh": "new"
       }
@@ -35089,22 +35147,64 @@
       }
     },
     {
-      "name": "fmini-1EWI",
-      "author": "MartinShake",
-      "version": "2.6.8-ewi.0.7",
+      "name": "FMini-1 Pro",
+      "author": "Georgiy Mogelashvili",
+      "version": "1.0.3",
       "kind": "synth",
-      "date": "2026-12-28",
-      "published": "2026-12-28T23:27:36Z",
-      "size": 610220,
-      "product": "FM-1_394000700",
-      "sha256": "39104f8ee4000c2166132ad4410f119bab6b873110b357da43a8a11889e901cd",
-      "id": "tfh-fmini1ewi",
-      "pkg": "https://thefirmwarehub.com/fw/fmini1ewi-2.6.8-ewi.0.7.fwsc",
-      "repo": "MartinShake/fmini-1EWI",
+      "date": "2026-12-15",
+      "published": "2026-12-15T23:01:12Z",
+      "size": 610237,
+      "product": "FM-1_69770100",
+      "sha256": "531fc581e94438329f6c731c7e20cc2300ff00a87c3985e4133f15f937b19214",
+      "id": "tfh-fmini1pro",
+      "pkg": "https://thefirmwarehub.com/fw/fmini1pro-1.0.3.fwsc",
+      "repo": "glamcoder/fmini-1-pro",
       "beta": false,
       "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/MartinShake/fmini-1EWI",
+      "site": "https://github.com/glamcoder/fmini-1-pro",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
+      "name": "FoMni",
+      "author": "Charles Vestal",
+      "version": "0.5.2",
+      "kind": "chords",
+      "date": "2026-12-30",
+      "published": "2026-12-30T18:13:37Z",
+      "size": 609659,
+      "product": "FM-1_8000502",
+      "sha256": "fba64884ce0f1dc57d928240e581ee4122abe7868802629e1188158c607062fe",
+      "id": "tfh-fomni",
+      "pkg": "https://thefirmwarehub.com/fw/fomni-0.5.2.fwsc",
+      "repo": "charlesvestal/fm1-fomni",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/charlesvestal/fm1-fomni",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
+      "name": "FREITAKT",
+      "author": "StripedBear",
+      "version": "1.2.0-beta",
+      "kind": "groove",
+      "date": "2026-12-30",
+      "published": "2026-12-30T05:01:02Z",
+      "size": 609649,
+      "product": "FM-1_94726",
+      "sha256": "89cbe1ed6b47c207d11367dbfecddf29aa897a5bd3f8823c17065d384b9b8f93",
+      "id": "tfh-freitakt",
+      "pkg": "https://thefirmwarehub.com/fw/freitakt-1.2.0-beta.fwsc",
+      "repo": "StripedBear/freitakt",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/StripedBear/freitakt",
       "chipSources": {
         "tfh": "new"
       }
@@ -35194,43 +35294,22 @@
       }
     },
     {
-      "name": "Guru-600",
-      "author": "Marc Massé",
-      "version": "1.9.0",
+      "name": "Gravitone Prism",
+      "author": "Roterodamus",
+      "version": "1.0.2",
       "kind": "synth",
-      "date": "2026-12-15",
-      "published": "2026-12-15T21:17:27Z",
-      "size": 695828,
-      "product": "FM-1_600600",
-      "sha256": "0d002b618d0fc19c88e2d3e121ed1b1171907d49b1b3c0a49c6c0583dcbac217",
-      "id": "tfh-guru600",
-      "pkg": "https://thefirmwarehub.com/fw/guru600-1.9.0+0d002b61.fwsc",
-      "repo": "MarcGoudy/guru-600",
+      "date": "2026-12-30",
+      "published": "2026-12-30T16:49:24Z",
+      "size": 616816,
+      "product": "FM-1_77476",
+      "sha256": "8e90634ce23a37d3a3465471f1fef19822bdaaaa9fbef139216b801aacd8604b",
+      "id": "tfh-gravitoneprism",
+      "pkg": "https://thefirmwarehub.com/fw/gravitoneprism-1.0.2.fwsc",
+      "repo": "roterodamus/Gravitone-Prism",
       "beta": false,
       "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/MarcGoudy/guru-600",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "Hyperlands",
-      "author": "Brian Cervino",
-      "version": "1.1.4",
-      "kind": "groove",
-      "date": "2026-12-28",
-      "published": "2026-12-28T17:42:18Z",
-      "size": 610286,
-      "product": "FM-1_4857",
-      "sha256": "e8bed77944483ba30ce7130733507eee8fedc5d3ea39b0a867594f886a18a908",
-      "id": "tfh-hyperlands",
-      "pkg": "https://thefirmwarehub.com/fw/hyperlands-1.1.4.fwsc",
-      "repo": "brian-cervino/hyperlands",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/brian-cervino/hyperlands",
+      "site": "https://github.com/roterodamus/Gravitone-Prism",
       "chipSources": {
         "tfh": "new"
       }
@@ -35380,6 +35459,27 @@
       }
     },
     {
+      "name": "kidfm",
+      "author": "bgfraser",
+      "version": "0.7",
+      "kind": "groove",
+      "date": "2026-12-30",
+      "published": "2026-12-30T16:03:10Z",
+      "size": 610076,
+      "product": "FM-1_54336",
+      "sha256": "2fad206e8c0cd66a441033da2bdfa86b27ca63073c1e5cd4b988e124a46534c7",
+      "id": "tfh-kidfm",
+      "pkg": "https://thefirmwarehub.com/fw/kidfm-0.7.fwsc",
+      "repo": "bgfraser/kidfm",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/bgfraser/kidfm",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "Kitten Synths",
       "author": "Black Kitten Devices",
       "version": "2.8-kitten.15",
@@ -35396,27 +35496,6 @@
       "chip": "new",
       "origin": "tfh",
       "site": "https://github.com/BlackKittenDevices/Kitten-Synths",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "LoFM-1",
-      "author": "Stephen Cummins",
-      "version": "0.5.0",
-      "kind": "other",
-      "date": "2026-12-22",
-      "published": "2026-12-22T18:19:42Z",
-      "size": 616816,
-      "product": "FM-1_357000500",
-      "sha256": "d529e5d37bc1265e66638a6ff24b873b29babc0d1de8f96681f98291a5519680",
-      "id": "tfh-lofm1",
-      "pkg": "https://thefirmwarehub.com/fw/lofm1-0.5.0.fwsc",
-      "repo": "stephencummins/fm1-lofm",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/stephencummins/fm1-lofm",
       "chipSources": {
         "tfh": "new"
       }
@@ -35443,48 +35522,6 @@
       }
     },
     {
-      "name": "Lowrey FM",
-      "author": "dialAdrone",
-      "version": "1.3-beta",
-      "kind": "synth",
-      "date": "2026-12-07",
-      "published": "2026-12-07T02:44:49Z",
-      "size": 615646,
-      "product": "FM-1_58100",
-      "sha256": "de01a4a0b9e2d10e6337c3aa121b493068e32ad037fc8c64ef5e97b4fe448b24",
-      "id": "tfh-lowreyfmv11",
-      "pkg": "https://thefirmwarehub.com/fw/lowreyfmv11-1.3-beta.fwsc",
-      "repo": "dialAdrone/Lowrey-FM-v-1.0",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/dialAdrone/Lowrey-FM-v-1.0",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "L/RRY",
-      "author": "OSCILL/R",
-      "version": "0.3.3-beta",
-      "kind": "synth",
-      "date": "2026-12-12",
-      "published": "2026-12-12T16:59:24Z",
-      "size": 616123,
-      "product": "FM-1_9177",
-      "sha256": "1f5f3fcdb88dc3ba2424e4d7b0dada2853f7ca30bc5999d25d2d979a39430cc7",
-      "id": "tfh-lrry",
-      "pkg": "https://thefirmwarehub.com/fw/lrry-0.3.3-beta.fwsc",
-      "repo": "oscillr/LRRY",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/oscillr/LRRY",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
       "name": "LUXR",
       "author": "HOLODECK AUDIOTOOLS",
       "version": "2026.12.12",
@@ -35503,48 +35540,6 @@
       "site": "https://github.com/orbitator/LUXR",
       "chipSources": {
         "tfh": "old"
-      }
-    },
-    {
-      "name": "Matryoshka",
-      "author": "michael glaviano",
-      "version": "1.46.1",
-      "kind": "synth",
-      "date": "2026-12-28",
-      "published": "2026-12-28T20:58:24Z",
-      "size": 610615,
-      "product": "FM-1_7014601",
-      "sha256": "0161ef5200f991294bfb79a9670e85cd03da4cc3b8870a4ce1a4ef3b29e6480c",
-      "id": "tfh-matryoshka",
-      "pkg": "https://thefirmwarehub.com/fw/matryoshka-1.46.1.fwsc",
-      "repo": "glvno/matryoshka",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/glvno/matryoshka",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
-      "name": "MBV-1",
-      "author": "krachmaninoff",
-      "version": "1.0.0",
-      "kind": "groove",
-      "date": "2026-12-29",
-      "published": "2026-12-29T01:52:43Z",
-      "size": 616561,
-      "product": "FM-1_917300",
-      "sha256": "28ba7cfa6a0c2c291c474df515450de586e1155cf7f49c31f46e65105dcc5aa1",
-      "id": "tfh-mbv1",
-      "pkg": "https://thefirmwarehub.com/fw/mbv1-1.0.0.fwsc",
-      "repo": "krachmaninoff/MBV-1",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/krachmaninoff/MBV-1",
-      "chipSources": {
-        "tfh": "new"
       }
     },
     {
@@ -35613,20 +35608,23 @@
     {
       "name": "MonkeyPitch",
       "author": "David Blackman",
-      "version": "0.18",
+      "version": "0.19",
       "kind": "synth",
       "date": "2026-12-30",
-      "published": "2026-12-30T15:27:08Z",
+      "published": "2026-12-30T15:35:24Z",
       "size": 610163,
       "product": "FM-1_92742",
-      "sha256": "cca52541cd2fae318cbdb0c24a035e7c06fd7bdd2bc685b08f94df9fe437216a",
+      "sha256": "87109fe64b8465808d651b2555c8f3819b270216026b8ff0e28bac2cc078da57",
       "id": "tfh-monkeypitch",
-      "pkg": "https://thefirmwarehub.com/fw/monkeypitch-0.18.fwsc",
+      "pkg": "https://thefirmwarehub.com/fw/monkeypitch-0.19.fwsc",
       "repo": "blackmad/MonkeyPitchFM1",
       "beta": true,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/blackmad/MonkeyPitchFM1"
+      "site": "https://github.com/blackmad/MonkeyPitchFM1",
+      "chipSources": {
+        "tfh": "new"
+      }
     },
     {
       "name": "MOONSUITE",
@@ -35694,20 +35692,23 @@
     {
       "name": "MUCKE FM",
       "author": "Marc Van Nuffel",
-      "version": "0.9.1",
+      "version": "0.9.2",
       "kind": "groove",
       "date": "2026-12-30",
-      "published": "2026-12-30T12:15:03Z",
+      "published": "2026-12-30T16:53:27Z",
       "size": 612223,
-      "product": "FM-1_6633000901",
-      "sha256": "0884e2334290d7619a12c46d1f2d375322349fc006f982ab1e17e5bbfe9c4aa9",
+      "product": "FM-1_6633000902",
+      "sha256": "2b1914ce2981af8a297d3492148547fa26c1b1e040b89f21f4f90895c97ca2e9",
       "id": "tfh-muckefm",
-      "pkg": "https://thefirmwarehub.com/fw/muckefm-0.9.1.fwsc",
+      "pkg": "https://thefirmwarehub.com/fw/muckefm-0.9.2.fwsc",
       "repo": "marcvannuffel/MuckeFM",
       "beta": true,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/marcvannuffel/MuckeFM"
+      "site": "https://github.com/marcvannuffel/MuckeFM",
+      "chipSources": {
+        "tfh": "new"
+      }
     },
     {
       "name": "NRDLR / The Nerdler",
@@ -35773,22 +35774,22 @@
       }
     },
     {
-      "name": "Polly",
-      "author": "Charles Vestal",
-      "version": "0.6.5",
-      "kind": "chords",
-      "date": "2026-11-29",
-      "published": "2026-11-29T16:41:26Z",
-      "size": 662036,
-      "product": "FM-1_3000605",
-      "sha256": "10bdeb9fdb7800397167fd55d068b3e1b2ddbef6c6f4378628c1ea42b039a15b",
-      "id": "tfh-polly",
-      "pkg": "https://thefirmwarehub.com/fw/polly-0.6.5.fwsc",
-      "repo": "charlesvestal/fm1-polly",
+      "name": "Pocket Pouch FM",
+      "author": "SonicAirPollution",
+      "version": "0.3.1-beta",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T16:38:03Z",
+      "size": 616816,
+      "product": "FM-1_65103100",
+      "sha256": "b2b24848fd951da8597f6dce2b5461e5eebe43b15bdcb9205902c42ba4e56666",
+      "id": "tfh-pocketpouchfm",
+      "pkg": "https://thefirmwarehub.com/fw/pocketpouchfm-0.3.1-beta.fwsc",
+      "repo": "SonicAirPollution/Pocket-Pouch-FM",
       "beta": true,
       "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/charlesvestal/fm1-polly",
+      "site": "https://github.com/SonicAirPollution/Pocket-Pouch-FM",
       "chipSources": {
         "tfh": "new"
       }
@@ -35857,6 +35858,27 @@
       }
     },
     {
+      "name": "Quantum GammaWave",
+      "author": "Guille Lauría",
+      "version": "3.6.23",
+      "kind": "groove",
+      "date": "2026-12-30",
+      "published": "2026-12-30T20:55:38Z",
+      "size": 610572,
+      "product": "FM-1_965",
+      "sha256": "7afce24aac2ff2e9761fbe2414c00eadf34678251ec1f6cecda751bcd4b4b268",
+      "id": "tfh-quantumgammawave",
+      "pkg": "https://thefirmwarehub.com/fw/quantumgammawave-3.6.23.fwsc",
+      "repo": "Guillel51/Quantum-GammaWave",
+      "beta": false,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/Guillel51/Quantum-GammaWave",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "Rainbow Mode",
       "author": "joshbartlettband-web",
       "version": "1.1.5-rb23.1",
@@ -35878,45 +35900,6 @@
       }
     },
     {
-      "name": "RAMBLE",
-      "author": "krachmaninoff",
-      "version": "1.2.0",
-      "kind": "other",
-      "date": "2026-12-30",
-      "published": "2026-12-30T14:37:09Z",
-      "size": 616582,
-      "product": "FM-1_62873104",
-      "sha256": "2861af379c3517bd82e2f6dd7b42b1cfeef227f2056b1fd09100722f3220c561",
-      "id": "tfh-ramble",
-      "pkg": "https://thefirmwarehub.com/fw/ramble-1.2.0.fwsc",
-      "repo": "krachmaninoff/ramble-fm1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "tfh",
-      "site": "https://github.com/krachmaninoff/ramble-fm1"
-    },
-    {
-      "name": "ROCK-1",
-      "author": "Nate Park",
-      "version": "1.0.1",
-      "kind": "groove",
-      "date": "2026-12-28",
-      "published": "2026-12-28T22:38:06Z",
-      "size": 620733,
-      "product": "FM-1_821",
-      "sha256": "9faad8d3be171f23e1483f0ca8a80b2cf2df357507ac188cf408570e4b67ab6d",
-      "id": "tfh-rock1",
-      "pkg": "https://thefirmwarehub.com/fw/rock1-1.0.1.fwsc",
-      "repo": "youlsaion/ROCK-1",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/youlsaion/ROCK-1",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
       "name": "Seamonster Choir",
       "author": "Gabor Varga",
       "version": "2.8.0-beta",
@@ -35933,6 +35916,27 @@
       "chip": "new",
       "origin": "tfh",
       "site": "https://github.com/cofab-apps/abyss-1",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
+      "name": "SEED",
+      "author": "Owi Mahn",
+      "version": "0.071",
+      "kind": "groove",
+      "date": "2026-12-27",
+      "published": "2026-12-27T19:25:03Z",
+      "size": 616099,
+      "product": "FM-1_151600",
+      "sha256": "3efade6cf5c8360f34ae4b8eab9eba2521dcffb43a301b60bdc254301228fdf4",
+      "id": "tfh-seed",
+      "pkg": "https://thefirmwarehub.com/fw/seed-0.071.fwsc",
+      "repo": "ascorbin/seed",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/ascorbin/seed",
       "chipSources": {
         "tfh": "new"
       }
@@ -36001,27 +36005,6 @@
       }
     },
     {
-      "name": "ST@R•FL€X",
-      "author": "Mark Stesney",
-      "version": "1.4.1",
-      "kind": "synth",
-      "date": "2026-12-27",
-      "published": "2026-12-27T12:19:35Z",
-      "size": 616895,
-      "product": "FM-1_7827010401",
-      "sha256": "500ce15784339c19f8f61a181835cfbc1b738bab36bbed88d0f7fbc214325520",
-      "id": "tfh-strflx",
-      "pkg": "https://thefirmwarehub.com/fw/strflx-1.4.1.fwsc",
-      "repo": "markstez05/starflex-fm1",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/markstez05/starflex-fm1",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
       "name": "Tessera Synth",
       "author": "Theo Dainis (Rastapopolix)",
       "version": "3.7.8",
@@ -36043,12 +36026,33 @@
       }
     },
     {
+      "name": "ThereWolf",
+      "author": "BestChickCorea",
+      "version": "0.12.0",
+      "kind": "synth",
+      "date": "2026-12-30",
+      "published": "2026-12-30T20:11:36Z",
+      "size": 616561,
+      "product": "FM-1_616001200",
+      "sha256": "68aa31b1fcf1388495e8e478ab1803f25e7493d5f5e146b89b5b332448d5c372",
+      "id": "tfh-therewolf",
+      "pkg": "https://thefirmwarehub.com/fw/therewolf-0.12.0.fwsc",
+      "repo": "BestChickCorea/ThereWolf",
+      "beta": true,
+      "chip": "new",
+      "origin": "tfh",
+      "site": "https://github.com/BestChickCorea/ThereWolf",
+      "chipSources": {
+        "tfh": "new"
+      }
+    },
+    {
       "name": "Tonitor",
       "author": "Nuno Zimas",
       "version": "2026.12.30",
       "kind": "synth",
       "date": "2026-12-30",
-      "published": "2026-12-30T07:11:34Z",
+      "published": "2026-12-30T07:11:33Z",
       "size": 610014,
       "product": "FM-1_700",
       "sha256": "c15fd7c04df1038e9247d57b2bb6c3b64559e5dbe47a4f6af2f6a441d8a38e57",
@@ -36056,9 +36060,12 @@
       "pkg": "https://thefirmwarehub.com/fw/tonitor-2026.12.30.fwsc",
       "repo": "nzimas/tonitor",
       "beta": false,
-      "chip": "unknown",
+      "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/nzimas/tonitor"
+      "site": "https://github.com/nzimas/tonitor",
+      "chipSources": {
+        "tfh": "new"
+      }
     },
     {
       "name": "Tono",
@@ -36103,22 +36110,22 @@
       }
     },
     {
-      "name": "Uranus 16",
-      "author": "JollyBob66",
-      "version": "1.0",
-      "kind": "synth",
-      "date": "2026-12-28",
-      "published": "2026-12-28T22:09:19Z",
-      "size": 611118,
-      "product": "FM-1_9161981",
-      "sha256": "51508384eeef9ae83b5f82a20f926e493b2eb5ac4a1697073a79e81724296202",
-      "id": "tfh-uranus16",
-      "pkg": "https://thefirmwarehub.com/fw/uranus16-1.0.fwsc",
-      "repo": "JollyBob66/uranus16",
+      "name": "UMBRAL - Melodic Techno Groovebox",
+      "author": "Alberto Roda",
+      "version": "3.44",
+      "kind": "groove",
+      "date": "2026-12-30",
+      "published": "2026-12-30T22:56:05Z",
+      "size": 616895,
+      "product": "FM-1_54034400",
+      "sha256": "529205734d9f8b02026f784d44fe48c1f09cf72d6fdd5cd73cd52ecaa37ddbde",
+      "id": "tfh-umbralmelodictechnogroov",
+      "pkg": "https://thefirmwarehub.com/fw/umbralmelodictechnogroov-3.44.fwsc",
+      "repo": "albertoroda/umbral-fm1",
       "beta": false,
       "chip": "new",
       "origin": "tfh",
-      "site": "https://github.com/JollyBob66/uranus16",
+      "site": "https://github.com/albertoroda/umbral-fm1",
       "chipSources": {
         "tfh": "new"
       }
@@ -36166,27 +36173,6 @@
       }
     },
     {
-      "name": "X0X",
-      "author": "Charles Vestal",
-      "version": "1.3.1",
-      "kind": "groove",
-      "date": "2026-11-29",
-      "published": "2026-11-29T16:31:49Z",
-      "size": 609682,
-      "product": "FM-1_9010301",
-      "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
-      "id": "tfh-x0x",
-      "pkg": "https://thefirmwarehub.com/fw/x0x-1.3.1.fwsc",
-      "repo": "charlesvestal/fm1-x0x",
-      "beta": false,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/charlesvestal/fm1-x0x",
-      "chipSources": {
-        "tfh": "new"
-      }
-    },
-    {
       "name": "zp12",
       "author": "zvenson",
       "version": "3.0",
@@ -36208,22 +36194,6 @@
       }
     },
     {
-      "name": "bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "author": "koolkatze",
-      "version": "blackhole-remote-v0.1.0-beta.5",
-      "published": "2026-12-25T21:26:12Z",
-      "size": 611496,
-      "id": "third-party-0497aa8ebf280efc0be6",
-      "pkg": "https://github.com/Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu/releases/download/blackhole-remote-v0.1.0-beta.5/Blackhole-Remote-Mirror-v0.1.0-beta.5-Bluetooth-USB.fwsc",
-      "repo": "Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "beta": true,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "product": "FM-1_910500",
-      "sha256": "a6f6304534fade0b8684da7116aabc1f3b42996f3ae2db394ca4dba9b83cb506"
-    },
-    {
       "name": "felucca-rainbow-no-magic",
       "author": "tdwalden",
       "version": "rainbow-19",
@@ -36238,6 +36208,41 @@
       "site": "https://github.com/tdwalden/felucca-rainbow-no-magic",
       "product": "FM-1_911",
       "sha256": "013c37c5e653384f7d0c36d8cc3da4ab779c0b0aa4d9819330143cd565bddc5e"
+    },
+    {
+      "name": "numetal-battle-vest-fm1",
+      "author": "mhellar",
+      "version": "v1.0.1",
+      "published": "2026-12-29T19:39:49Z",
+      "size": 610131,
+      "id": "third-party-0e87049d9cdf2fdcd01c",
+      "pkg": "https://github.com/mhellar/numetal-battle-vest-fm1/releases/download/v1.0.1/numetal-battle-vest-1.0.1.fwsc",
+      "repo": "mhellar/numetal-battle-vest-fm1",
+      "beta": false,
+      "chip": "new",
+      "origin": "third-party",
+      "site": "https://github.com/mhellar/numetal-battle-vest-fm1",
+      "product": "FM-1_995",
+      "sha256": "8828aab1d9d2b5fb915b486784fb7f13241caf87fe19a3cacefdbbfb80511dde",
+      "chipSources": {
+        "mutant": "new"
+      }
+    },
+    {
+      "name": "LOCAL",
+      "author": "Aaron Grando",
+      "version": "v1.01-build-9391",
+      "published": "2026-12-29T22:57:33Z",
+      "size": 813076,
+      "id": "third-party-1357f76dbb0a3985245b",
+      "pkg": "https://github.com/aarongrando/LOCAL/releases/download/v1.01-build-9391/LOCAL-build-9391.fwsc",
+      "repo": "aarongrando/LOCAL",
+      "beta": false,
+      "chip": "unknown",
+      "origin": "third-party",
+      "site": "https://github.com/aarongrando/LOCAL",
+      "product": "FM-1_9679391",
+      "sha256": "31f4935a84649961ee06ee17db6aca0d45967fcb4fa95939a29ba2024f6becc3"
     },
     {
       "name": "Knots",
@@ -36338,18 +36343,18 @@
     {
       "name": "retromodern",
       "author": "brian-cervino",
-      "version": "v1.0",
-      "published": "2026-12-28T20:57:52Z",
+      "version": "v1.1",
+      "published": "2026-12-29T22:36:23Z",
       "size": 610286,
       "id": "third-party-3524b0748de9604131fc",
-      "pkg": "https://github.com/brian-cervino/retromodern/releases/download/v1.0/retromodern-1.0.fwsc",
+      "pkg": "https://github.com/brian-cervino/retromodern/releases/download/v1.1/retromodern-1.1.fwsc",
       "repo": "brian-cervino/retromodern",
       "beta": false,
       "chip": "unknown",
       "origin": "third-party",
       "site": "https://github.com/brian-cervino/retromodern",
       "product": "FM-1_1972",
-      "sha256": "d41db95ed5f72a88b33476c368f93b68afae024a2a6784d9f42723aa78965ed0"
+      "sha256": "8ec1b6df857f74aeefb2108fa7d1bd3abd8b4da81da18edab1ac49cf1c44c9e5"
     },
     {
       "name": "jiant",
@@ -36432,6 +36437,22 @@
       "sha256": "825d7398be8e0502b6e46d04808756856f42979627d39b09b04f889051865a8b"
     },
     {
+      "name": "paw",
+      "author": "ptolemaea",
+      "version": "timeline-1.1",
+      "published": "2026-12-29T02:20:11Z",
+      "size": 610076,
+      "id": "third-party-6148dc1041e681ec7272",
+      "pkg": "https://github.com/ptolemaea/paw/releases/download/timeline-1.1/sloop-timeline-1.1.fwsc",
+      "repo": "ptolemaea/paw",
+      "beta": true,
+      "chip": "unknown",
+      "origin": "third-party",
+      "site": "https://github.com/ptolemaea/paw",
+      "product": "FM-1_900",
+      "sha256": "549b8983ade14ad488938e7250ca97b312fbfd46da2f0c35b3b4e69efa699938"
+    },
+    {
       "name": "MT-4OX",
       "author": "altessproduction",
       "version": "v0.1.2-alpha",
@@ -36512,22 +36533,6 @@
       "sha256": "79f60ad8d5358c8a8fc9125b13452247b0ebe2964fc61ae809230c2283b04b2f"
     },
     {
-      "name": "bono",
-      "author": "pietrobolcato",
-      "version": "v0.6-opt",
-      "published": "2026-12-29T04:21:04Z",
-      "size": 610093,
-      "id": "third-party-9103b0c6d6659497daa3",
-      "pkg": "https://github.com/pietrobolcato/bono/releases/download/v0.6-opt/bono-0.6-opt.fwsc",
-      "repo": "pietrobolcato/bono",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/pietrobolcato/bono",
-      "product": "FM-1_992",
-      "sha256": "3f020ff82657c9dff709dee3ca02f208051ba52b38928aa597b5d70611110916"
-    },
-    {
       "name": "duell-tide",
       "author": "pssdrnk-cmyk",
       "version": "tide-1.4.0-b24",
@@ -36574,22 +36579,6 @@
       "site": "https://github.com/behn1220/entropy-helios",
       "product": "FM-1_88010304",
       "sha256": "fd366adb9113694c9b140c418bc76632597e62ed3dc4768d679086e0a39e9215"
-    },
-    {
-      "name": "fm1-ensemble",
-      "author": "nathanturczan",
-      "version": "v0.5.1",
-      "published": "2026-12-28T08:13:21Z",
-      "size": 616895,
-      "id": "third-party-94c4a13d14fd4374e618",
-      "pkg": "https://github.com/nathanturczan/fm1-ensemble/releases/download/v0.5.1/ensemble.fwsc",
-      "repo": "nathanturczan/fm1-ensemble",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/nathanturczan/fm1-ensemble",
-      "product": "FM-1_5700",
-      "sha256": "08e3b6bf1588ec1269ac9195e5a7704477c9217ccbe4926ebebcc1a39a39d282"
     },
     {
       "name": "shard",
@@ -36784,22 +36773,6 @@
       "sha256": "b1f0c15acbdadb1c00b599c72741cdb1dea137e584b8d1eca8a2c06ba0dd8db2"
     },
     {
-      "name": "bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "author": "koolkatze",
-      "version": "blackhole-remote-v0.1.0-beta.5",
-      "published": "2026-12-25T21:26:12Z",
-      "size": 611496,
-      "id": "third-party-cccd85d95f65c012fb00",
-      "pkg": "https://github.com/Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu/releases/download/blackhole-remote-v0.1.0-beta.5/Blackhole-Remote-Mirror-v0.1.0-beta.5-USB-Only.fwsc",
-      "repo": "Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "beta": true,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/Koolkatze/Bluetooth-control-multi-firmware-m-vave-fm1-fm1-emu",
-      "product": "FM-1_910500",
-      "sha256": "5ea3f85c19de21002977a8461a7bcb677eefea1e171d1815b2091b8bbd1507b3"
-    },
-    {
       "name": "buoy",
       "author": "jaak-stjaaques",
       "version": "v0.2.2",
@@ -36914,50 +36887,21 @@
     {
       "name": "IKLwA",
       "author": "voxmnemonic",
-      "version": "v1.4.0",
-      "published": "2026-12-29T04:15:47Z",
-      "size": 492084,
+      "version": "v1.5.1",
+      "published": "2026-12-29T15:55:03Z",
+      "size": 483892,
       "id": "third-party-e94118e89a23e0c12066",
-      "pkg": "https://github.com/voxmnemonic/iklwa/releases/download/v1.4.0/IKLwA-FM1-v1.4.0.fwsc",
+      "pkg": "https://github.com/voxmnemonic/iklwa/releases/download/v1.5.1/IKLwA-FM1-v1.5.1.fwsc",
       "repo": "voxmnemonic/iklwa",
       "beta": false,
       "chip": "unknown",
       "origin": "third-party",
       "site": "https://github.com/voxmnemonic/iklwa",
-      "product": "FM-1_8510400",
-      "sha256": "662dbbcf7fc54b4a7c17cd1f1850775835b467739fcef80cd175be08cb4de70f"
-    },
-    {
-      "name": "numetal-tough-guy-vest-fm1",
-      "author": "mhellar",
-      "version": "v1.0",
-      "published": "2026-12-29T09:57:24Z",
-      "size": 610131,
-      "id": "third-party-ec0b22518fb12f996cef",
-      "pkg": "https://github.com/mhellar/numetal-tough-guy-vest-fm1/releases/download/v1.0/numetal-tough-guy-vest-1.0.fwsc",
-      "repo": "mhellar/numetal-tough-guy-vest-fm1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/mhellar/numetal-tough-guy-vest-fm1",
-      "product": "FM-1_995",
-      "sha256": "e9df41db9abd10d3fb7d2052df6aed2879e19e29defabddc12103d57f2e94114"
-    },
-    {
-      "name": "diacid-fm1",
-      "author": "besermenji",
-      "version": "v1.10",
-      "published": "2026-12-17T06:12:03Z",
-      "size": 609654,
-      "id": "third-party-edb41aea4866e46fd460",
-      "pkg": "https://github.com/Besermenji/diacid-fm1/releases/download/v1.10/diacid-1.10.fwsc",
-      "repo": "Besermenji/diacid-fm1",
-      "beta": false,
-      "chip": "unknown",
-      "origin": "third-party",
-      "site": "https://github.com/Besermenji/diacid-fm1",
-      "product": "FM-1_8011000",
-      "sha256": "7f0e91e83fa00c9e133f3d0285782974e462524ecafc82626c8ed3a8a4b32727"
+      "product": "FM-1_8510501",
+      "sha256": "7a2b803c1553c6cf5a7df1a8d11144f61b3a5e9abd4e2d7c90c4c6dcb98ba19f",
+      "chipSources": {
+        "mutant": "any"
+      }
     },
     {
       "name": "fm1-ctl",
