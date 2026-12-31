@@ -20,13 +20,11 @@
       "beta": false,
       "published": "2026-12-13T01:38:52Z",
       "chipSources": {
-        "mutant": "new",
         "tfh": "new"
       }
     }
   ],
   "sources": {
-    "mutant": "https://mutant.cloud/",
     "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
   }
 }
