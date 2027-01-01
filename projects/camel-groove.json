@@ -1,0 +1,46 @@
+{
+  "id": "camel-groove",
+  "name": "Camel Groove",
+  "author": "JiannisCamel",
+  "summary": "Five-part generative groovebox for techno, rebetiko and breakbeat.",
+  "categories": ["groove", "synth", "drums"],
+  "links": {
+    "site": "https://github.com/JiannisCamel/camel-groove",
+    "editor": "https://camel-groove.netlify.app/emu/"
+  },
+  "license": "GPL-3.0",
+  "updated": "2027-01-01T10:10:29Z",
+  "recommended": {
+    "release": "v0.2.71-beta",
+    "artifact": "default"
+  },
+  "releases": [
+    {
+      "id": "v0.2.71-beta",
+      "version": "0.2.71-beta",
+      "channel": "beta",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.71-beta/camel-groove-0.2.71-beta.fwsc",
+          "size": 609857,
+          "sha256": "531c2473588e813810a5b9cebf617c8fe00e868913fd1cacf7e6373151ec1d98",
+          "product": "FM-1_302",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "JiannisCamel/camel-groove",
+            "tag": "v0.2.71-beta",
+            "assetId": "942142659"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "docs/camel-groove-verification.md"
+          ]
+        }
+      ]
+    }
+  ]
+}

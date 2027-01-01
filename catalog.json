@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:49:08Z",
+  "updated": "2027-01-01T10:10:29Z",
   "firmwares": [
     {
       "id": "acid-1",
@@ -184,6 +184,29 @@
       "chipSources": {
         "mutant": "old"
       }
+    },
+    {
+      "id": "camel-groove",
+      "name": "Camel Groove",
+      "author": "JiannisCamel",
+      "kind": [
+        "groove",
+        "synth",
+        "drums"
+      ],
+      "what": "Five-part generative groovebox for techno, rebetiko and breakbeat.",
+      "version": "0.2.71-beta",
+      "site": "https://github.com/JiannisCamel/camel-groove",
+      "editor": "https://camel-groove.netlify.app/emu/",
+      "repo": "JiannisCamel/camel-groove",
+      "tag": "v0.2.71-beta",
+      "asset": "942142659",
+      "pkg": null,
+      "product": "FM-1_302",
+      "size": 609857,
+      "sha256": "531c2473588e813810a5b9cebf617c8fe00e868913fd1cacf7e6373151ec1d98",
+      "chip": "unknown",
+      "beta": true
     },
     {
       "id": "choralroot",
@@ -404,7 +427,7 @@
       "name": "SAMPLA",
       "author": "DanZai",
       "kind": "groove",
-      "what": "USB audio sampler with slicing, sequencing and song chaining.",
+      "what": "USB audio sampler with slicing, sequencing and song chaining. The installer includes a browser studio.",
       "site": "https://danzaimusic.com/firmware/sampla/",
       "install": "https://danzaimusic.com/firmware/sampla/SAMPLA-1.6.1-Installer.html",
       "pkg": null,

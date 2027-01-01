@@ -64,7 +64,8 @@ The Git tree stores catalog metadata. Publishers host the packages, including th
 | FM-1 | [ARBI MPE](https://github.com/theprinterlightstudio-lab/MPE-Firmware), MIDI Polyphonic Expression firmware | The Printer Light Studio | [Raw firmware](https://raw.githubusercontent.com/theprinterlightstudio-lab/MPE-Firmware/bdc244a3dc88373aaa042735e342594bad7e84a8/site/firmware/ARBI-MPE-1-V1.0.fwsc) |
 | FM-1 | [EXS/MT4](https://exsiderurgica.github.io/turing-groovebox-site/mt4/), four-voice generative groovebox | Exsiderurgica | [Verification](docs/exs-mt4-verification.md) |
 | FM-1 | [BANG BANG](https://danzaimusic.com/firmware/bangbang/), generative groovebox | DanZai | [Verification](docs/danzai-verification.md) |
-| FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6.1-Installer.html) |
+| FM-1 | [SAMPLA](https://danzaimusic.com/firmware/sampla/), USB audio sampler | DanZai | [Browser installer and studio](https://danzaimusic.com/firmware/sampla/SAMPLA-1.6.1-Installer.html) · [Manual](https://danzaimusic.com/firmware/sampla/readme/) |
+| FM-1 | [Camel Groove](https://github.com/JiannisCamel/camel-groove), generative techno and rebetiko groovebox (beta) | JiannisCamel | [Browser emulator](https://camel-groove.netlify.app/emu/) · [Catalog](catalogs/camel-groove.json) |
 | FM-1 | [SUPER16](https://danzaimusic.com/firmware/super16/), 16-bit console-inspired groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/super16/SUPER16-1.0.2-Installer.html) |
 | FM-1 | [NES](https://danzaimusic.com/firmware/nes/), NES-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/nes/NES-1.0-Installer.html) |
 | FM-1 | [SMS2](https://danzaimusic.com/firmware/sms2/), Master System II-style chiptune groovebox | DanZai | [Browser installer](https://danzaimusic.com/firmware/sms2/SMS2-1.0-Installer.html) |
