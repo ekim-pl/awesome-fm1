@@ -16,15 +16,9 @@
       "product": "FM-1_9540",
       "size": 612280,
       "sha256": "17724f28fec093f7a21a126a535b46126c6e090ed98a0b8bc83751493201f6a3",
-      "chip": "new",
+      "chip": "unknown",
       "beta": false,
-      "published": "2026-12-13T01:38:52Z",
-      "chipSources": {
-        "tfh": "new"
-      }
+      "published": "2026-12-13T01:38:52Z"
     }
-  ],
-  "sources": {
-    "tfh": "The Firmware Hub – https://thefirmwarehub.com/ (CC BY 4.0)"
-  }
+  ]
 }
