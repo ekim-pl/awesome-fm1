@@ -9,9 +9,9 @@
     "editor": "https://camel-groove.netlify.app/emu/"
   },
   "license": "GPL-3.0",
-  "updated": "2027-01-01T10:10:29Z",
+  "updated": "2027-01-01T10:18:58Z",
   "recommended": {
-    "release": "v0.2.71-beta",
+    "release": "v0.2.72-beta",
     "artifact": "default"
   },
   "releases": [
@@ -39,6 +39,38 @@
           "evidence": [
             "docs/camel-groove-verification.md"
           ]
+        }
+      ]
+    },
+    {
+      "id": "v0.2.72-beta",
+      "version": "0.2.72-beta",
+      "channel": "beta",
+      "publishedAt": "2026-12-31T08:05:21Z",
+      "artifacts": [
+        {
+          "id": "default",
+          "format": "fwsc",
+          "url": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.72-beta/camel-groove-0.2.72-beta.fwsc",
+          "size": 609857,
+          "sha256": "bf5150293efdf1d18cea132c40aceb92521cc77dbc17ecac5cab36c1d1186008",
+          "product": "FM-1_302",
+          "legacyChip": "unknown",
+          "upstream": {
+            "type": "github-release",
+            "repository": "JiannisCamel/camel-groove",
+            "tag": "v0.2.72-beta",
+            "assetId": "976779269"
+          },
+          "mutable": false,
+          "available": true,
+          "evidence": [
+            "docs/camel-groove-verification.md"
+          ],
+          "inspection": {
+            "checkedAt": "2027-01-01T10:18:58Z",
+            "method": "fwsc-structure-crc"
+          }
         }
       ]
     }

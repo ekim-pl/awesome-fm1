@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:10:29Z",
+  "updated": "2027-01-01T10:18:58Z",
   "firmwares": [
     {
       "id": "camel-groove",
@@ -11,18 +11,25 @@
         "drums"
       ],
       "what": "Five-part generative groovebox for techno, rebetiko and breakbeat.",
-      "version": "0.2.71-beta",
+      "version": "0.2.72-beta",
       "site": "https://github.com/JiannisCamel/camel-groove",
       "editor": "https://camel-groove.netlify.app/emu/",
       "repo": "JiannisCamel/camel-groove",
-      "tag": "v0.2.71-beta",
-      "asset": "942142659",
+      "tag": "v0.2.72-beta",
+      "asset": "976779269",
       "pkg": null,
       "product": "FM-1_302",
       "size": 609857,
-      "sha256": "531c2473588e813810a5b9cebf617c8fe00e868913fd1cacf7e6373151ec1d98",
-      "chip": "unknown",
-      "beta": true
+      "sha256": "bf5150293efdf1d18cea132c40aceb92521cc77dbc17ecac5cab36c1d1186008",
+      "chip": "new",
+      "beta": true,
+      "published": "2026-12-31T08:05:21Z",
+      "chipSources": {
+        "mutant": "new"
+      }
     }
-  ]
+  ],
+  "sources": {
+    "mutant": "https://mutant.cloud/"
+  }
 }

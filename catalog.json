@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:10:29Z",
+  "updated": "2027-01-01T10:18:58Z",
   "firmwares": [
     {
       "id": "acid-1",
@@ -195,18 +195,22 @@
         "drums"
       ],
       "what": "Five-part generative groovebox for techno, rebetiko and breakbeat.",
-      "version": "0.2.71-beta",
+      "version": "0.2.72-beta",
       "site": "https://github.com/JiannisCamel/camel-groove",
       "editor": "https://camel-groove.netlify.app/emu/",
       "repo": "JiannisCamel/camel-groove",
-      "tag": "v0.2.71-beta",
-      "asset": "942142659",
+      "tag": "v0.2.72-beta",
+      "asset": "976779269",
       "pkg": null,
       "product": "FM-1_302",
       "size": 609857,
-      "sha256": "531c2473588e813810a5b9cebf617c8fe00e868913fd1cacf7e6373151ec1d98",
-      "chip": "unknown",
-      "beta": true
+      "sha256": "bf5150293efdf1d18cea132c40aceb92521cc77dbc17ecac5cab36c1d1186008",
+      "chip": "new",
+      "beta": true,
+      "published": "2026-12-31T08:05:21Z",
+      "chipSources": {
+        "mutant": "new"
+      }
     },
     {
       "id": "choralroot",
@@ -4507,30 +4511,6 @@
       "chip": "unknown",
       "origin": "mutant",
       "site": "https://github.com/andrewrasta/bytemania"
-    },
-    {
-      "name": "camel-groove",
-      "author": "JiannisCamel",
-      "version": "0.2.72-beta",
-      "kind": [
-        "groove",
-        "synth",
-        "drums"
-      ],
-      "date": "2026-12-31",
-      "size": 609857,
-      "product": "FM-1_302",
-      "sha256": "bf5150293efdf1d18cea132c40aceb92521cc77dbc17ecac5cab36c1d1186008",
-      "id": "mutant-camel-groove",
-      "pkg": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.72-beta/camel-groove-0.2.72-beta.fwsc",
-      "repo": "JiannisCamel/camel-groove",
-      "beta": true,
-      "chip": "new",
-      "origin": "mutant",
-      "site": "https://github.com/JiannisCamel/camel-groove",
-      "chipSources": {
-        "mutant": "new"
-      }
     },
     {
       "name": "Capy",
@@ -37125,27 +37105,6 @@
       "site": "https://github.com/Erbubar23/bubba-machine",
       "chipSources": {
         "tfh": "any"
-      }
-    },
-    {
-      "name": "Camel Groove",
-      "author": "JiannisCamel",
-      "version": "0.2.70-beta",
-      "kind": "groove",
-      "date": "2026-12-24",
-      "published": "2026-12-24T18:03:10Z",
-      "size": 609857,
-      "product": "FM-1_302",
-      "sha256": "b86222d962b267576932d01e03717b0caaff7d110455ab48b198c22cf94be28e",
-      "id": "tfh-camelgroove",
-      "pkg": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.70-beta/camel-groove-0.2.70-beta.fwsc",
-      "repo": "JiannisCamel/camel-groove",
-      "beta": true,
-      "chip": "new",
-      "origin": "tfh",
-      "site": "https://github.com/JiannisCamel/camel-groove",
-      "chipSources": {
-        "tfh": "new"
       }
     },
     {
