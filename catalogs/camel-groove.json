@@ -21,15 +21,9 @@
       "product": "FM-1_302",
       "size": 609857,
       "sha256": "bf5150293efdf1d18cea132c40aceb92521cc77dbc17ecac5cab36c1d1186008",
-      "chip": "new",
+      "chip": "unknown",
       "beta": true,
-      "published": "2026-12-31T08:05:21Z",
-      "chipSources": {
-        "mutant": "new"
-      }
+      "published": "2026-12-31T08:05:21Z"
     }
-  ],
-  "sources": {
-    "mutant": "https://mutant.cloud/"
-  }
+  ]
 }
